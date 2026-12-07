@@ -2445,16 +2445,16 @@
     "title": "Technical Art Digest 13",
     "recommendations": [
       {
-        "title": "AMD GenSS 的 0.25 spp 路径追踪实验",
-        "reason": "同时公开了稀疏输入、重建结果和路径追踪参考，能逐帧检查画面接近参考的程度。"
+        "title": "《MONGIL: STAR DIVE》用材质编辑器打磨二次元角色",
+        "reason": "能对照角色材质中的内描边、透感和高光，也给出了移动端的取舍。"
       },
       {
-        "title": "《Rayman Legends Retold》的动画与落点验收",
-        "reason": "展示二维改三维时，玩法轨迹相同仍可能因透视和光影改变而更难读。"
+        "title": "Inlightan 巨型蘑菇树用叶片透光与雾塑造发光感",
+        "reason": "叶片透光、轮廓光和雾可以逐层关掉对照，适合复用到异形植被和其他发光场景资产。"
       },
       {
-        "title": "Oday Abuzaeed 的交互马赛克",
-        "reason": "把连续遮罩转成按砖块和花朵生效的规则，适合复用于有颗粒感的交互场景。"
+        "title": "AMD GenSS 用场景法线与稀疏光线约束生成式超采样",
+        "reason": "公开了稀疏输入、重建结果和路径追踪参考，能逐帧检查高光、几何边界与遮挡恢复。"
       }
     ],
     "items": [
@@ -2494,9 +2494,9 @@
         "editorialType": "技术深读",
         "topic": "渲染",
         "category": "技术美术",
-        "summary": "AMD 研究将采样足迹的 LOD、长宽比和方向送入特征金字塔解码器，按各向异性足迹的长短轴处理纹理。会议摘要的容量对比基线是未启用各向异性过滤的 BC7。",
-        "value": "针对倾斜地板、道路和近距离布纹，补充游走镜头、斜角高频细节和解码耗时测试。",
-        "weeklyJudgment": "与 GenSS 对照，两项研究分别作用于纹理采样和最终帧生成。四分之一容量是指定比较条件下的结果，不能外推为替换项目现有 BC7 与各向异性过滤后的收益。",
+        "summary": "AF-NTC 把采样足迹的方向、长宽比和 LOD 纳入神经纹理解码，重点改善斜视角的采样。",
+        "value": "用倾斜路面或布纹做同轨迹对照，检查远处的闪烁和细节损失。",
+        "weeklyJudgment": "论文的 BC7 容量对照未启用各向异性过滤，落地判断仍需对照项目现有设置及解码开销。",
         "imageSource": "https://devcommunity.amd.com/t/siggraph-asia-in-kuala-lumpur/1606",
         "selectionType": "本周新进展",
         "retrospective": false
@@ -2524,48 +2524,44 @@
         "weeklyJudgment": "比日报多核对了一层驱动交付。AMD 正式版覆盖 RX 7000、RX 9000 等部分型号，说明 SDK 可交付与所有目标机器能跑是两项验收。先核对驱动条件，再决定是否开放该路径。"
       },
       {
-        "id": 4,
+        "id": 17,
         "module": "综合 TA",
-        "title": "Google Labs Pillowfort 支持画面圈选修改与项目导出",
-        "published": "2026-12-04",
-        "publishedTime": "2026-12-04T02:00:00+08:00",
-        "dateNote": "北京时间 UTC+8，谷歌公告元数据",
-        "source": "Elliott Breece／Google Labs",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png",
-        "imageCaption": "Google Labs 的 Pillowfort 发布图。",
-        "imageSource": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+        "title": "《异环》在 PC 与手机上分配城市动态阴影预算",
+        "published": "2026-12-01",
+        "dateNote": "Unreal Fest Tokyo 讲义公开日期，页面仅标日期。",
+        "source": "Jinwei Shi、Zheng Shengwen／Unreal Fest Tokyo",
+        "url": "https://www.docswell.com/s/EpicGamesJapan/58NX2L-NTE_UFTOKYO26",
+        "image": "https://bcdn.docswell.com/page/Y76M2611EV.jpg",
+        "imageCaption": "官方讲义第 40 页用同一街景机位对比太阳与光照变化。",
+        "editorialType": "技术深读",
+        "summary": "《异环》的 PC 阴影策略组合缓存级联阴影与 SDF 阴影，移动端用近景 CSM 配合远景分层阴影缓存。远景缓存可在相机旋转时复用，并把需要更新的区域拆成多个子视锥，分帧重绘。",
+        "value": "适合存在昼夜变化、长视距和密集建筑的 UE 开放场景。沿固定路径分别测试旋转、位移和太阳转动，记录阴影更新峰值及远景稳定性。",
+        "weeklyJudgment": "MegaLights 案例讲如何用局部面光塑造画面，《异环》讲如何给跨平台的城市方向光阴影设预算。讲义描述项目级实现，采用前应先核对目标平台的远景覆盖、更新延迟与峰值成本。",
+        "imageSource": "https://www.docswell.com/s/EpicGamesJapan/58NX2L-NTE_UFTOKYO26",
+        "topic": "渲染",
+        "category": "技术美术",
         "selectionType": "本周新进展",
-        "retrospective": false,
-        "editorialType": "重要进展",
-        "topic": "AI 工作流",
-        "category": "AI 游戏制作",
-        "related": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
-        "summary": "谷歌允许用草图、文字或已有作品构建可玩网页原型。原型可在画面上直接标注修改，也可分享、派生副本和导出项目 ZIP。",
-        "value": "用同一草图测试两轮玩法调整，记录能否精确改碰撞和视觉提示，以及导出后的资产与逻辑能否单独迭代。",
-        "weeklyJudgment": "比日报补上原型移交标准。把浏览器内的可玩效果、项目导出后的可维护性和进入常用引擎的改造工时分开测。合作工作室案例说明能做出原型，尚不能推导团队的生产开销。"
+        "retrospective": false
       },
       {
-        "id": 5,
-        "module": "综合 TA",
-        "title": "SuperSplat 3.10 的景深与运动模糊可在导出前预览",
-        "published": "2026-12-02",
-        "publishedTime": "2026-12-02T02:12:25+08:00",
-        "dateNote": "北京时间 UTC+8，GitHub v3.10.0",
-        "source": "PlayCanvas／GitHub",
-        "url": "https://github.com/playcanvas/supersplat/releases/tag/v3.10.0",
-        "related": "https://developer.playcanvas.com/user-manual/supersplat/editor/rendering/",
-        "image": "https://developer.playcanvas.com/assets/images/render-window-4ed2c4547f7dc9b43ed9285da098de83.webp",
-        "imageCaption": "PlayCanvas 文档展示的 Render Window 和镜头、采样设置。",
-        "imageSource": "https://github.com/playcanvas/supersplat/releases/tag/v3.10.0",
-        "selectionType": "本周新进展",
-        "retrospective": false,
-        "editorialType": "可实践项目／教程",
-        "topic": "工具",
+        "id": 14,
+        "module": "角色",
+        "title": "《MONGIL: STAR DIVE》用材质编辑器打磨二次元角色",
+        "published": "2026-12-01",
+        "dateNote": "Unreal Fest Tokyo 讲义公开日期，页面仅标日期。",
+        "source": "Won Chul Ahn／Netmarble／Unreal Fest Tokyo",
+        "url": "https://www.docswell.com/s/EpicGamesJapan/K3JXGY-MONGIL_UFTOKYO26",
+        "image": "https://bcdn.docswell.com/page/L739KQ4P75.jpg",
+        "imageCaption": "官方讲义第 28 页的角色材质效果，展示不同服装上袜面的透感和高光。",
+        "editorialType": "技术深读",
+        "summary": "Netmarble 在 UE 材质编辑器里用切线方向控制袜面的各向异性高光，再用 Custom Primitive Data 表达屈膝时的透感变化。另一组实验把闲置的粗糙度通道用于提取内描边，缓解外描边与抖动透明叠加时轮廓过重的问题。",
+        "value": "适合角色风格已经定型、需要局部提升画面的项目。用同一段转身与淡出动画检查服装光泽、线宽和透明过渡。",
+        "weeklyJudgment": "和 HEXADRIVE 的移动水彩方案搭配看，一边验证大面积色块的风格，一边验证角色局部材质的可读性。该项目的移动端只保留外描边，跨平台时应分别确认屏幕效果和预算。",
+        "imageSource": "https://www.docswell.com/s/EpicGamesJapan/K3JXGY-MONGIL_UFTOKYO26",
+        "topic": "渲染",
         "category": "技术美术",
-        "summary": "SuperSplat 的预览和图像、视频导出共用同一参考渲染器。镜头与采样配置可以保存，改变景深和快门后仍能在编辑器中继续构图。",
-        "value": "中级。对 WebGPU 上的高斯扫描镜头，可以拍摄一段穿过前景细杆的相机横移，再比较静帧、视频和预览。",
-        "weeklyJudgment": "比日报补充三种输出的对照用例。统一参考渲染路径有利于交付一致，性能预算仍需测运行时 Viewer。导出的慢速积累画面不应被用来代替交互帧率测试。"
+        "selectionType": "本周新进展",
+        "retrospective": false
       },
       {
         "id": 6,
@@ -2610,6 +2606,27 @@
         "weeklyJudgment": "比日报补上静态和动态的验收分工。先锁相机比较 Maya 与 UE 的发束轮廓，再在转身和远机位排查裁切。修改 Bounds Scale 会影响剔除范围，需和帧成本一起检查。"
       },
       {
+        "id": 15,
+        "module": "场景",
+        "title": "Inlightan 巨型蘑菇树用叶片透光与雾塑造发光感",
+        "published": "2026-12-01",
+        "publishedTime": "2026-12-01T21:12:00+08:00",
+        "dateNote": "作者原创拆解的北京时间。",
+        "source": "Ilya Stogov／80 Level",
+        "url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+        "image": "https://cdn.80.lv/api/upload/meta/51245/images/6b0ea02429fd7/contain_1200x630.jpeg",
+        "imageCaption": "作者的 UE5 成片，透光叶片、轮廓光和雾共同突出异形树冠。",
+        "editorialType": "技术深读",
+        "summary": "作者用 ZBrush 雕刻可平铺的树干细节，在 UE5 复用三种叶片网格并用顶点色打散重复。叶片次表面散射、偏强的轮廓光与雾共同营造主体在暗处发亮的感觉。",
+        "value": "适合菌类、珊瑚和巨型植被的外观开发。固定机位和曝光，逐项关闭叶片透光、轮廓光和雾，比较近景细节与远景剪影。",
+        "weeklyJudgment": "12 月 3 日日报已介绍资产做法。周报补充预算判断，优先保住远景树冠的明暗分离，再根据近景占屏面积决定是否保留完整透光与雾。原案例以成片展示为目标，实际关卡仍要测 GPU 开销和运动镜头下的表现。",
+        "imageSource": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+        "topic": "渲染",
+        "category": "技术美术",
+        "selectionType": "本周新进展",
+        "retrospective": false
+      },
+      {
         "id": 8,
         "module": "场景",
         "title": "用 MegaLights、Rect Light 和体积雾塑造室内空气感",
@@ -2651,6 +2668,27 @@
         "summary": "在 Unreal 的马赛克中，作者根据遮罩覆盖率决定整块砖是否受光。狐狸使用 Flipbook 和独立位置与速率参数，角色世界坐标又通过遮罩驱动程序散布的花朵逐朵开放。",
         "value": "进阶。适合浮雕、地画、印花等需要元素级响应的互动表面。",
         "weeklyJudgment": "比日报补充时域检验。先让扫光缓慢经过单砖，再沿同路线快速穿越，检查阈值附近最容易闪动的位置。可以测试进入和退出用不同阈值，确认可读性收益是否值得增加状态记录。"
+      },
+      {
+        "id": 16,
+        "module": "特效",
+        "title": "Unity URP 全息 Shader 用法线和屏幕颜色做双重描边",
+        "published": "2026-12-01",
+        "publishedTime": "2026-12-01T21:48:00+08:00",
+        "dateNote": "作者原创拆解的北京时间。",
+        "source": "Kaz Chang／80 Level",
+        "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph",
+        "image": "https://cdn.80.lv/api/upload/meta/51218/images/6b09934cbcfa0/contain_1200x630.jpg",
+        "imageCaption": "作者演示的全屏全息场景，展示轮廓、点阵与地面网格。",
+        "editorialType": "可实践项目/教程",
+        "summary": "Kaz Chang 用世界空间位置与法线生成投影坐标，用于程序化点阵和扫描线。全屏描边分别比较相邻像素的法线和屏幕颜色，再用阈值、物体遮罩和 Bloom 调节边缘密度与辉光。",
+        "value": "中级 Shader Graph 教程。适用于 Unity URP 的扫描仪、战术视图和全息切换，能学到如何将描边、遮罩和扫描拆成可单独调节的模块。",
+        "weeklyJudgment": "12 月 2 日日报已收做法。周报补充对照实验，分别用同色硬边和彩色平面测试法线与颜色通道，再在高对比背景下检查误描边，同步记录全屏 Pass 的开销。",
+        "imageSource": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph",
+        "topic": "渲染",
+        "category": "技术美术",
+        "selectionType": "本周新进展",
+        "retrospective": false
       },
       {
         "id": 10,
@@ -2718,6 +2756,27 @@
         "weeklyJudgment": "比日报把两篇访谈合读，落点问题应在角色形变、镜头和平台灯光仍可同步改动时解决。对动作玩法，建议把同轨迹的盲测成功率和落点可见性作为画面评审证据。"
       },
       {
+        "id": 18,
+        "module": "动画",
+        "title": "风格化追车把受光笔触、车身拖尾和背景拉抹分开",
+        "published": "2026-12-03",
+        "publishedTime": "2026-12-03T01:20:00+08:00",
+        "dateNote": "原文页面显示 12 月 2 日，发布元数据为 12 月 2 日 17:20 UTC。",
+        "source": "Theodore Daley／80 Level",
+        "url": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders",
+        "image": "https://cdn.80.lv/api/upload/meta/51276/images/6b10537a48fe6/contain_1200x630.jpg",
+        "imageCaption": "作者追车短片的画面，车身轮廓保持可读，拖尾沿运动方向展开。",
+        "editorialType": "技术深读",
+        "summary": "作者用物体空间法线让 Octane 材质的笔触参与受光，再用 Cinema 4D 的低模代理生成车身运动拖迹。独立的渲染通道给 After Effects 提供位移与模糊输入，背景拉抹则由相机运动单独驱动。",
+        "value": "适合设计游戏过场、高速位移和风格化特效的画面层次。可以把主体、拖尾和背景各出一版，确认速度感来自哪一层。",
+        "weeklyJudgment": "和《雷曼传奇》的落点可读性放在一起看，追车示例给出可直接对照的办法，放大次要区域的运动感，同时保护主体轮廓。原作是离线流程，实时复现前需要重新验证屏幕空间遮挡和后处理预算。",
+        "imageSource": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders",
+        "topic": "渲染",
+        "category": "技术美术",
+        "selectionType": "本周新进展",
+        "retrospective": false
+      },
+      {
         "id": 13,
         "module": "动画",
         "title": "Chiffon 为 UE 5.8 提供开源 GPU 布料与发梢摆动",
@@ -2740,9 +2799,9 @@
         "weeklyJudgment": "比日报补充制作路线的比较。早期原型可先验证形状保持和花在设置上的时间，复杂接触、动作剧烈时再测不同方案。最终以所需碰撞和 GPU 余量决定能否放进大规模角色关卡。"
       }
     ],
-    "trend": "本周的论文和制作案例都把画面验收拆到了具体的阶段。GenSS 要分开验证几何、光照与帧间稳定性，毛发和流体分别验证 DCC 到引擎的迁移及缓存成本。AI 原型也可以沿用同一标准，以导出后能否继续迭代、复跑和审阅衡量制作价值。",
-    "practice": "UE5 交互马赛克。中级，约 1 小时。用一张测试砖块图和一束移动光，先做整块响应与连续遮罩的对照，录同一轨迹的慢速和快速扫光。预期找出阈值导致的闪动区间，并确定哪些细节需要在整块上保持。 UE 5.8 Chiffon。中级，约 1～2 小时。用同一角色的转身、急停和下蹲三段动作测试一件衣摆，分别记录穿插、静止恢复与 GPU 开销。预期判断二级运动预设能否覆盖当前镜头，并留下可复跑样片。",
-    "watch": "生成式重建的时序稳定性。AMD GenSS 有公开对照，但快速遮挡、细小轮廓和不同比例的镜面材质仍缺生产级验证。 神经纹理的实际成本。AF-NTC 明确处理斜角采样，将来要对照启用各向异性过滤的现有资产，并测相同显存预算下的运行时开销。 AI 原型交接。Pillowfort 已有可玩和导出样例，仍缺关于版本迭代、资源替换与迁移工时的独立案例。",
+    "trend": "本周的画面案例把表现拆成可独立验证的层。MONGIL 按角色材质功能调节描边与高光，Inlightan 通过透光与雾塑造轮廓，风格化追车把主体和背景的拖影分开。跨平台案例进一步说明，保住同一种画面意图，需要按平台安排阴影更新、描边与后处理预算。",
+    "practice": "Unity URP 全息描边。中级，约 1～2 小时。搭建同色硬边物体、平面色块和彩色背景，分别启用法线描边与颜色描边，记录阈值、漏描与误描情况。预期得到可复用的轮廓选择方案。 UE5 发光植被。中级，约 1 小时。以现成的叶片网格搭一个小场景，锁定曝光和同一镜头，依次对照叶片透光、轮廓光和雾，并记下 GPU 开销。预期确定哪一层最能维持近远景的轮廓辨识。",
+    "watch": "生成式重建的时序稳定性。AMD GenSS 有公开对照，但快速遮挡、细小轮廓和不同比例的镜面材质仍缺生产级验证。 神经纹理的实际成本。AF-NTC 明确处理斜角采样，将来要对照启用各向异性过滤的现有资产，并测相同显存预算下的运行时开销。 开放城市的动态阴影预算。《异环》提供了远景缓存与分帧更新案例，快速移动和连续改变太阳角度时的视觉滞后仍值得在各平台分别验证。",
     "backfill": false
   }
 ]
