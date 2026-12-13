@@ -1,0 +1,1110 @@
+[
+  {
+    "month": "2026-12",
+    "title": "12 月材质与渲染月报",
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "cover": "content/monthly/2026-12/e05bc2b111ecc3e3.webp",
+    "intro": "扩查 X、Pinterest、YouTube 和实时特效社区后，本期精选 12 个材质案例。首发和拆解日期分别标注。看图时可以留意光源转向后哪些细节会变，镜头拉远后哪些特征还在，以及哪些参数值得交给美术单独控制。",
+    "count": 12,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Mouth｜手绘笔触在换光后仍能读出来",
+        "topic": "角色着色",
+        "metadata": "Andres Castañeda · 12 月 2 日首发 · Unreal Engine 5 · 带节点图",
+        "summary": "牙齿、红色肉面和灰蓝外皮保持各自的画笔质感。作者让材质参与实时受光与投影，再叠加 MatCap、假轮廓光和描边。",
+        "image": "content/monthly/2026-12/4c85decc4ae30e30.webp"
+      },
+      {
+        "id": "02",
+        "title": "Blender Eevee 逐灯 Toon｜硬主光和柔补光各自可调",
+        "topic": "角色着色",
+        "metadata": "SouthernShotty · 12 月 6 日 · Blender 5.3 Eevee · 入门到中级",
+        "summary": "作者在 X 发布效果演示，并在完整教程中用 Light Evaluation 和 Light Accumulation 等节点给每盏灯独立设定阴影软硬，还能往单路灯光里叠网点或笔触。同一角色既可以维持清楚的主光色块，也可以在另一侧保留柔和过渡。",
+        "image": "content/monthly/2026-12/919bb1df9cd5d0ea.webp"
+      },
+      {
+        "id": "03",
+        "title": "Cliffside Beach｜给岩块的边缘、裂缝和苔藓分层",
+        "topic": "场景表面",
+        "metadata": "Siarra Garza · 11 月 21 日作品首发，12 月 8 日作者拆解 · UE5／Substance",
+        "summary": "作者在 Painter 打包曲率、AO 和厚度，再用这些信息控制边缘、裂缝与裸岩的材质变化。苔藓有基于世界位置的控制，复制岩块时还会更换宏观法线，减少大轮廓相同带来的重复感。",
+        "image": "content/monthly/2026-12/7d74347e4455e98f.webp"
+      },
+      {
+        "id": "04",
+        "title": "《双城之战》风格环境｜让笔触密度随场景远近变化",
+        "topic": "场景表面",
+        "metadata": "Juyeon Lee · 12 月 11 日作者采访 · Unreal Engine",
+        "summary": "作者从 PBR 贴图出发，在 Photoshop 手绘 diffuse 的笔触和明暗形状，再用细节法线补足前景石面。中远景逐步压低材质对比和细节密度，植被则用色相和分阶受光维持插画轮廓。",
+        "image": "content/monthly/2026-12/35c00315a98f5d3c.webp"
+      },
+      {
+        "id": "05",
+        "title": "Paper Ocean｜用纸层剪影做水下纵深",
+        "topic": "场景表面",
+        "metadata": "Sydney Saphira · 12 月 5 日作者演示 · Substance Designer → Unreal Engine 5",
+        "summary": "作者把一组 Designer 材质放入 UE5 做成循环动画。画面把海草、珊瑚与游鱼排成层层纸雕，亮色薄边与蓝色层级一起指向深处。视频确认了作者的制作与渲染流程，分层和色彩取舍可从成片观察。",
+        "image": "content/monthly/2026-12/b65799b56a69eb9f.webp"
+      },
+      {
+        "id": "06",
+        "title": "Flooded Willows｜让静水在接触物体时有反应",
+        "topic": "水面与湿润",
+        "metadata": "Karyna Trychyk · 12 月 10 日拆解发布 · Unreal Engine · 带参数对照",
+        "summary": "场景用可叠加的材质函数和 PCG 组织静水表现。图中把接触泡沫的宽度、边缘软硬和纹理平铺分开演示，让静态水面在树根或漂浮物附近也有交界变化。",
+        "image": "content/monthly/2026-12/cc0efb6011ac2ec4.webp"
+      },
+      {
+        "id": "07",
+        "title": "Drippy｜用几何做前景雨滴，用贴图接管湿痕",
+        "topic": "水面与湿润",
+        "metadata": "Cornelius Dämmrich · 12 月 3 日作者演示 · Blender、Cinema 4D、Houdini",
+        "summary": "工具在表面生成流动、汇合和悬挂的水滴，并提供几何以及按 UV 烘出的湿润度、法线、高度和遮罩。金属、皮肤或玻璃表面的水滴，可以按景别决定保留多少真实轮廓。",
+        "image": "content/monthly/2026-12/07d22638a6d8afa0.webp"
+      },
+      {
+        "id": "08",
+        "title": "Elie Paquiet 的两种岩石｜圆钝海岸岩与有方向的红峡谷岩",
+        "topic": "程序化表面与硬表面",
+        "metadata": "Elie Paquiet · 12 月 2 日、12 月 9 日首发 · Substance Designer → Unreal Engine",
+        "summary": "作者用全程序化材质分别制作海岸岩与红峡谷岩。成品可对照海岸岩的暗色凹坑和较圆的侵蚀外观，以及红峡谷岩偏暖的色带和清楚的斜向层理。原帖确认制作工具，视觉拆分来自成品观察。",
+        "image": "content/monthly/2026-12/c0c19d75f717c9d9.webp"
+      },
+      {
+        "id": "09",
+        "title": "Alabaster｜让云状矿纹保持柔和",
+        "topic": "程序化表面与硬表面",
+        "metadata": "Konrad Cempiel · 12 月 7 日作者拆解 · Substance 3D Designer · 中级",
+        "summary": "作者讲解了雪花石膏材质的程序化节点图，以及由纹理结构走到最终外观的选择。画面里大块灰白像云一样在石面内过渡，和同栏岩石强调表层裂缝、层理的做法形成一组观察样本。",
+        "image": "content/monthly/2026-12/8ece64e98279ab81.webp"
+      },
+      {
+        "id": "10",
+        "title": "Ford Focus Rally Martini｜让车漆继续发亮，同时读得到磨损",
+        "topic": "程序化表面与硬表面",
+        "metadata": "Oskar Trochimowicz · 12 月 5 日作者拆解 · Substance Painter／Marmoset Toolbag 5",
+        "summary": "作者先做车漆底层的颜色、粗糙度和边缘变化，再把涂装路线、标识贴花、AO 积尘和车身下沿的渐变浮尘分开处理。渲染时为镜头分别配置灯光，利用掠射高光检查划痕和粗糙度。",
+        "image": "content/monthly/2026-12/186cf69cf64c36cc.webp"
+      },
+      {
+        "id": "11",
+        "title": "Wobble Potion｜用可倾斜的液面让玻璃瓶看起来有重量",
+        "topic": "透明介质与卡面特效",
+        "metadata": "salamis52 · 12 月 8 日作者拆解 · Unreal Engine 5 · 中级",
+        "summary": "作者用玻璃外壳和独立液芯呈现瓶中液体，材质里的倾斜裁切平面控制液位和液面方向，Blueprint 提供运动输入。演示也拆了怎样分别调折射玻璃、泡沫边和上升气泡。",
+        "image": "content/monthly/2026-12/ab862bd9d5f77c44.webp"
+      },
+      {
+        "id": "12",
+        "title": "TCG VFX｜让卡片像一扇有深度的窗",
+        "topic": "透明介质与卡面特效",
+        "metadata": "Rose Capelletti · 12 月 7 日首发 · Unreal Engine · 概念演示",
+        "summary": "作者用 Stencil 把三维动画裁在卡面范围内，再让粒子、发光和时间节奏传达卡牌稀有度。画面同时有卡框、卡内纵深和卡外爆发，可以分别观察三层的遮挡关系。",
+        "image": "content/monthly/2026-12/e4fd18b06a897390.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-11",
+    "title": "11 月材质与渲染月报",
+    "start": "2026-10-15",
+    "end": "2026-11-14",
+    "cover": "content/monthly/2026-11/ebc566f3c57b62b9.webp",
+    "intro": "本期把皮肤、积雪、枯枝地表、瀑布和晶体特效放在一起，重点看经过美术选择的表面层次怎样保留在角色转面、环境换季和远近镜头中。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Sumzap Toon SSS｜用同一个角色比较四种皮肤散射",
+        "topic": "角色皮肤与服装",
+        "metadata": "Sumzap 工程团队 · Unity URP／Unity Toon Shader · 进阶对照 · 2026-10-20 09:00（北京时间）原文发布",
+        "summary": "团队对比屏幕空间模糊、纹理空间扩散、预积分和基于厚度的近似透射，再用遮罩和分阶强度让散射贴合 Toon 画面。遮罩能把透感限制在耳缘、面颊等需要的部位，保留清楚的明暗边界。",
+        "image": "content/monthly/2026-11/d28fc634a757e4d9.webp"
+      },
+      {
+        "id": "02",
+        "title": "Substrate Skin｜把皮肤散射、两层反射和绒毛拆开",
+        "topic": "角色皮肤与服装",
+        "metadata": "Ben Cloward · UE Substrate · 作者 X 技术帖 · 2026-10-22 23:03（北京时间）原文发布",
+        "summary": "作者在 X 说明教程把皮肤外观分成表面下散射、双瓣反射和 Fuzz。双瓣反射有利于分别控制比较集中的亮部与宽柔的光泽，微绒进一步调节掠射角表现。",
+        "image": "content/monthly/2026-11/68a3b9c192fe8696.webp"
+      },
+      {
+        "id": "03",
+        "title": "Galatea｜用月光同时验收皮肤、蕾丝与织物",
+        "topic": "角色皮肤与服装",
+        "metadata": "Alex Borkovskiy · Painter／Marmoset／Arnold · 作者拆解 · 2026-11-10 13:47（北京时间）拆解发布",
+        "summary": "作者把发卡、蕾丝 alpha 和不同表面分开管理，皮肤的颜色与粗糙度按 Arnold 中的 SSS 表现调整。从月光角色的多个视角可以对照发丝剪影、细密蕾丝和亮色皮肤怎样共存。",
+        "image": "content/monthly/2026-11/14fc2b86912dc056.webp"
+      },
+      {
+        "id": "04",
+        "title": "森林地表｜让根长出分支，再平铺泥土和落叶",
+        "topic": "场景表面与季节",
+        "metadata": "Zeqi Mu · Substance Designer／UE · 作者拆解 · 2026-10-19 21:03（北京时间）拆解发布",
+        "summary": "作者用 Scatter Splines on Splines 形成树根的分叉，叠加多种土壤与植物层，控制过于醒目的形状以减轻重复。展示阶段可对照材质球，并在 UE 中加入 Nanite 位移及苜蓿叶散射遮罩。",
+        "image": "content/monthly/2026-11/57856ecdc353047c.webp"
+      },
+      {
+        "id": "05",
+        "title": "覆盖材质｜让同一资产积雪、长苔并随物体局部融化",
+        "topic": "场景表面与季节",
+        "metadata": "RafaSC · UE5 · 作者演示 · 2026-10-24 17:11（北京时间）原文发布",
+        "summary": "作者展示把积雪、苔藓或落叶叠到现有表面，并提供运行时天气与跟随物体的融化区。小屋与树林的演示适合对照覆盖厚度、面积和局部变化的关系。",
+        "image": "content/monthly/2026-11/02f1234687169085.webp"
+      },
+      {
+        "id": "06",
+        "title": "Shar Temple｜用一组紫石、金嵌线和贴花扩成整座神殿",
+        "topic": "场景表面与季节",
+        "metadata": "Mandar Warde · UE5／Substance Designer · 作者拆解 · 2026-11-13 19:35（北京时间）拆解发布",
+        "summary": "作者用少量平铺材质、Trim 与 Decal 构造大部分场景，只对关键资产保留独特纹理。紫色石材、地面金线、大圆形构件和红色植被从材质与布景两方面维持视觉识别。",
+        "image": "content/monthly/2026-11/304c0b11c761f47d.webp"
+      },
+      {
+        "id": "07",
+        "title": "Physics Scatter｜先让碎石真正堆起来，再烘成材质",
+        "topic": "场景表面与季节",
+        "metadata": "Gilad3D · Substance Designer · 中级教程 · 2026-11-09 02:18（北京时间）拆解发布",
+        "summary": "教程从导入不同岩石和纹理开始，用散布和物理模拟让碎片在地面堆积，之后烘焙结果回 Designer。后半部分还展示堆叠节点、散布遮罩和逐对象变化。",
+        "image": "content/monthly/2026-11/2ee5f61c5659068f.webp"
+      },
+      {
+        "id": "08",
+        "title": "Adorable Adventures｜用交叉面片做有体积的瀑布",
+        "topic": "水火与结晶特效",
+        "metadata": "Simon Trümpler · 实时游戏特效 · 作者迭代记录 · 2026-10-21（北京时间）原文发布",
+        "summary": "瀑布主体用交叉面片与滚动纹理取得厚度感，落水点用环形水波和飞溅补表现，穿行时再加镜头水滴。作者展示不同观察距离的迭代，并讨论控制 overdraw。",
+        "image": "content/monthly/2026-11/8308bfedec8f9587.webp"
+      },
+      {
+        "id": "09",
+        "title": "Crystal Rose｜让晶体烟和发光束各有轮廓",
+        "topic": "水火与结晶特效",
+        "metadata": "Denierux · Maya／Amplify Shader Editor · 社区作者拆解 · 2026-10-27 21:55（北京时间）拆解发布",
+        "summary": "作者用滚动纹理搭主体，把附加纹理与溶解结合成晶体烟，并在其他招式里控制晶面的朝向、显隐和扭曲。原帖能并排查看技能目标、分层与最终颜色。",
+        "image": "content/monthly/2026-11/59c75d8ee0bc01ee.webp"
+      },
+      {
+        "id": "10",
+        "title": "Gears of War: E-Day｜用分区组织火焰、烟与余烬",
+        "topic": "水火与结晶特效",
+        "metadata": "Christian Harding · 实时环境特效 · 作者作品 · 2026-11-14（北京时间）原文发布",
+        "summary": "作者展示大面积火焰、烟雾和余烬的环境画面，并记录发射器数量与过绘的成本。团队用分区工具组织火区，作者说明这样可以减少大量冗余发射器。",
+        "image": "content/monthly/2026-11/29162400bb8d82c2.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-10",
+    "title": "10 月材质与渲染月报",
+    "start": "2026-09-15",
+    "end": "2026-10-14",
+    "cover": "content/monthly/2026-10/50b07c3a8acdb218.webp",
+    "intro": "这期把画面里的几种光分开看：一块块亮起的马赛克、逐像素绘制的夜景高光、发光却不该承担所有间接光的灯具，以及表面纹理下的冰晶层次。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Serie｜在角色源文件里追踪手绘贴图到最终着色",
+        "topic": "角色材质与服装",
+        "metadata": "Mani Salguero · Blender／Substance Painter · LookDev 文件分享 · 2026-10-07 18:06（北京时间）资料报道",
+        "summary": "作者以《葬送的芙莉莲》的 Serie 为例，发布了含 Shader 的 Blender 文件、Painter 工程与讲解。资料把绘制过程和最终着色分开呈现，适合对照眼部、头发、皮肤各自的色调与明暗边缘。",
+        "image": "content/monthly/2026-10/d0fa682f569799fc.webp"
+      },
+      {
+        "id": "02",
+        "title": "KPop Demon Hunters｜让舞台高光读出刺绣的走线",
+        "topic": "角色材质与服装",
+        "metadata": "Sony Pictures Imageworks／Adobe · Substance 3D · 团队采访 · 2026-10-02（原文标注日期）团队采访",
+        "summary": "团队对韩服和舞台装使用 Sampler 的刺绣滤镜，把各向异性高光方向图与法线、高度、粗糙度及颜色交给着色。群演服装以程序化流程复用底层结构，再扩出颜色和纹样变体。",
+        "image": "content/monthly/2026-10/d9220bb3f91cae73.webp"
+      },
+      {
+        "id": "03",
+        "title": "Living Mural｜让光按整块马赛克跳变",
+        "topic": "风格化表面与灯光",
+        "metadata": "Oday Abuzaeed · Unreal Engine／Substance 3D · 作者作品 · 2026-10-11（北京时间）原文发布",
+        "summary": "作者让平面马赛克具有三轴受光。当光斑覆盖瓷片达到约 25% 时，整块才变亮，让光扫过画面时保持瓷片的整体感。地面花朵也按块做开合互动。",
+        "image": "content/monthly/2026-10/32552f973bdcd34f.webp"
+      },
+      {
+        "id": "04",
+        "title": "Painted Edges｜沿网格边缘画一条可磨损的色带",
+        "topic": "风格化表面与灯光",
+        "metadata": "RafaSC · Unreal Engine 5 · 作者演示 · 2026-09-21 23:30（北京时间）原文发布",
+        "summary": "作者把手绘感边带封成可叠到现有材质上的材质函数，宽度、颜色和磨损可单独调。示例依赖倒角或平滑法线，作者注明 Path Tracer 不兼容。",
+        "image": "content/monthly/2026-10/d145ba59e3b36f1f.webp"
+      },
+      {
+        "id": "05",
+        "title": "Glitch Hunt｜给像素画手绘高光与 Bloom 的信息",
+        "topic": "风格化表面与灯光",
+        "metadata": "Early Sun · Unity · 开发日志 · 2026-10-01 01:01（北京时间）原文发布",
+        "summary": "团队为赛博朋克像素场景单独制作动态照明，同时逐像素手绘高光和 Bloom 数据。亮面形状可以随美术表达调整，夜景中的招牌与受光表面也能分别控制。",
+        "image": "content/monthly/2026-10/600963c2c7dc8518.webp"
+      },
+      {
+        "id": "06",
+        "title": "Lumen 室内降噪｜把视觉发光与照明贡献拆开",
+        "topic": "风格化表面与灯光",
+        "metadata": "Aleksander Goryachev · UE5／Lumen · 作者拆解 · 2026-10-02 01:04（北京时间）拆解发布",
+        "summary": "案例从自发光面亮度和面积排查噪声，并把窗外发光平面和负责布光的局部灯分开。作者讨论了屏幕空间追踪怎样继续读取画面里很亮的像素，并演示窗框阴影与顶灯的调整。",
+        "image": "content/monthly/2026-10/cb6b0a44d26ed9a2.webp"
+      },
+      {
+        "id": "07",
+        "title": "Vintage Tin Canister｜用粗糙度让旧印花金属成立",
+        "topic": "表面细节与透明介质",
+        "metadata": "Hosun Lee · Substance Designer／Painter／Marmoset · 作者拆解 · 2026-10-09 04:08（北京时间）拆解发布",
+        "summary": "作者先在 Designer 建立遮罩，再到 Painter 叠加底材、印花和受环境影响的磨损。文章用底色与粗糙度的直方图监控范围，避免色彩与反光变化堆在同一层。",
+        "image": "content/monthly/2026-10/43cbf84577f220ec.webp"
+      },
+      {
+        "id": "08",
+        "title": "风格化 Substrate 冰晶｜从晶簇铺到冰湖",
+        "topic": "表面细节与透明介质",
+        "metadata": "Marco Rangel · UE5.8 Substrate／Houdini · 作者演示 · 2026-09-30 23:46（北京时间）原文发布",
+        "summary": "作者展示用 Substrate 搭建的实时冰材质，样片包括由 Houdini 生成的晶体与冰湖。晶簇图能看到亮轮廓、冷色内部和裂纹之间的分工，公布内容以效果与实时控制为主。",
+        "image": "content/monthly/2026-10/e3451431d2c6c031.webp"
+      },
+      {
+        "id": "09",
+        "title": "Unity Planet Shader｜用材质表现行星的球面和边缘",
+        "topic": "表面细节与透明介质",
+        "metadata": "Emperon · Unity Shader Graph · 中级教程 · 2026-10-06 07:12（北京时间）拆解发布",
+        "summary": "作者在 Shader Graph 中搭建行星材质，提供演示使用的星球贴图入口。成片里亮面地表、暗面与掠射角边缘三处可分别观察，适合入手做远景星球的第一版外观。",
+        "image": "content/monthly/2026-10/72d8e745416f50dd.webp"
+      },
+      {
+        "id": "10",
+        "title": "Houdini 写实瀑布｜把主水流、白水与水雾分出去调",
+        "topic": "表面细节与透明介质",
+        "metadata": "Arbaz Malik · Houdini／Solaris／Karma · 进阶工程拆解 · 2026-10-12 20:42（北京时间）原文发布",
+        "summary": "作者公开了包含不同特效层以及 Solaris、Karma 渲染设置的 HIP 工程。可对照主瀑布的水束、落水后的白水和不同位置的水雾，再看这些层在最终镜头里怎样交叠。",
+        "image": "content/monthly/2026-10/faf7487f9ef4292d.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-09",
+    "title": "9 月材质与渲染月报",
+    "start": "2026-08-15",
+    "end": "2026-09-14",
+    "cover": "content/monthly/2026-09/eb2bc9105c410e83.webp",
+    "intro": "从手绘画面的色块、可追踪的机械眼到会留下痕迹的雪地，这期最值得对照的是材质怎样在空间、光照和镜头距离变化时保持辨识度。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "风格化角色渲染重建｜将逐材质受光放到角色前向 Pass",
+        "topic": "角色着色",
+        "metadata": "Trace Yang · Unreal Engine · 进阶原文 · 2026-09-08 03:21（北京时间）原文发布",
+        "summary": "作者让普通场景继续用延迟着色，角色颜色在单独的前向 Pass 合成。脸部 SDF 根据主光在脸部空间的方向查表，发丝高光还需要视线和发束方向，因此保留这些数据直到真正求值。",
+        "image": "content/monthly/2026-09/3e6e95462fc06434.webp"
+      },
+      {
+        "id": "02",
+        "title": "Harvey｜粗麻、皮肤和羽毛怎样放进同一角色",
+        "topic": "角色着色",
+        "metadata": "Anna Cerutti · Substance Painter／Marmoset · 作者拆解 · 2026-08-20 04:20（北京时间）拆解发布",
+        "summary": "作者用织纹 alpha 和细薄噪声把粗麻纤维做进雕刻层，在 Painter 里用旧麻袋得到的遮罩表现破边，并在小孔处补出皮肤。脸部底色依靠手绘血色层，材质之间仍能保留鲜明区分。",
+        "image": "content/monthly/2026-09/251ae97bcbc38ec0.webp"
+      },
+      {
+        "id": "03",
+        "title": "灯芯绒英雄外套｜校色扫描与纤维高度各负责一层",
+        "topic": "角色着色",
+        "metadata": "Joseph Deese／Render Ready · UE5／Substance Painter · 作者制作记录 · 2026-08-22 03:40（北京时间）原文发布",
+        "summary": "团队用与 UE5 标准角色尺寸匹配的可摆姿实体模特拍摄外套，并以白平衡后的漫反射图给材质做颜色基准。灯芯绒的纵向绒道和接缝另外建立高分辨率高度，并烘焙纤维微阴影。",
+        "image": "content/monthly/2026-09/680d39417b2dcc49.webp"
+      },
+      {
+        "id": "04",
+        "title": "沙漠绿洲｜让水位、植被分布和风沙状态一致",
+        "topic": "环境状态与实时特效",
+        "metadata": "Mark Kistanov · Houdini／Unreal Engine · 作品拆解 · 2026-08-30（北京时间）原文发布",
+        "summary": "作者在 Houdini 生成地形，UE PCG 按水距、坡度和高度散布绿洲植被。潮汐、沙暴、风和雾进入同一环境控制，原帖记录了河岸水网格逐帧重建的取舍。",
+        "image": "content/monthly/2026-09/09b48f06c5d5ac03.webp"
+      },
+      {
+        "id": "05",
+        "title": "交互雪地｜先写积雪痕迹，再加扬起的雪粉",
+        "topic": "环境状态与实时特效",
+        "metadata": "Gee Zyy Games · Unity／VFX Graph · 作者演示 · 2026-08-18 18:51（北京时间）原文发布",
+        "summary": "作者把角色接触写入 Render Texture，再由雪地材质响应轨迹。VFX Graph 补上角色着地时的雪粉，工程同时提供不同网格密度的雪地演示。",
+        "image": "content/monthly/2026-09/83fd1ff1c6042420.webp"
+      },
+      {
+        "id": "06",
+        "title": "风格化海战水体｜把发光水面和攻击飞溅分开",
+        "topic": "环境状态与实时特效",
+        "metadata": "Jinsung Chun · Unreal Engine／Niagara · 在制作品 · 2026-08-18 09:27（北京时间）原文发布",
+        "summary": "作者在同一系列里研究海面波峰、虹彩折射与水下焦散。水体由自定义 Shader 表达，战斗中的飞溅、涟漪和环境水泡用 Niagara 独立组织。",
+        "image": "content/monthly/2026-09/398a6d4313212021.webp"
+      },
+      {
+        "id": "07",
+        "title": "Celtic Ornaments｜让铜绿停在该有的位置",
+        "topic": "程序化表面与道具",
+        "metadata": "Daniil Kazantsev · Substance Designer／ZBrush／Blender · 作者拆解 · 2026-08-30 15:16（北京时间）拆解发布",
+        "summary": "凯尔特结的高低关系先按主形、次级浮雕和缺口组织，再加细噪声及微损伤。作者把颜色保持在相近亮度，用更高的氧化区粗糙度和比较干净的凸缘突出铜绿与基材。",
+        "image": "content/monthly/2026-09/bd15f87e081ace24.webp"
+      },
+      {
+        "id": "08",
+        "title": "Slash Pine｜松树皮的深沟和细碎边缘",
+        "topic": "程序化表面与道具",
+        "metadata": "Jolly Grove · Substance Designer · 中级节点拆解 · 2026-08-24 22:30（北京时间）拆解发布",
+        "summary": "作者用自己的 Designer 图说明松树皮纹理怎样搭起来。样张最清楚的特征是纵向深沟与大小不一的碎片边缘，可以作为地表、树干材质里区分大形与微细节的参照。",
+        "image": "content/monthly/2026-09/1e0ef089a2cf764d.webp"
+      },
+      {
+        "id": "09",
+        "title": "Blender 绘画感材质｜在 Shader 里保留大色块",
+        "topic": "程序化表面与道具",
+        "metadata": "SouthernShotty · Blender Shader Editor · 中级教程 · 2026-09-05 23:30（北京时间）拆解发布",
+        "summary": "教程做了一个受 Kuwahara 类滤波启发的程序化材质，把细碎纹理压成较大的色块，同时保留可识别的形状。效果放在材质节点内，可单独给某个对象使用。",
+        "image": "content/monthly/2026-09/11eca6d6f75a913e.webp"
+      },
+      {
+        "id": "10",
+        "title": "Mecha’Thun｜可追视的无贴图机械眼",
+        "topic": "程序化表面与道具",
+        "metadata": "Antony Naumovic · Unreal Engine／Substance Painter · 进阶拆解 · 2026-09-12 22:39（北京时间）原文发布",
+        "summary": "机械眼用 SDF 和数学噪声产生内部图案，自建 UV 与虚拟平面用来取得深度感。平面根据材质参数传入的世界位置转向目标。外壳则通过不同明度层的粗糙度分区保留绘画感。",
+        "image": "content/monthly/2026-09/d2eff9b6710ace03.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-08",
+    "title": "8 月材质与渲染月报",
+    "start": "2026-07-15",
+    "end": "2026-08-14",
+    "cover": "content/monthly/2026-08/2c67bf7e9ebc9410.webp",
+    "intro": "本期关注有状态变化的表面。植被生长、屋顶换季和积雪位移用到可独立验收的控制数据，透明玻璃和虹彩卡面则能看出材质如何随观察角改变常规色彩。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "After Us｜把高速生长与风动信息烘进树的顶点",
+        "topic": "场景材质与生长",
+        "metadata": "Edu Galan · Houdini／UE · 作者拆解 · 2026-08-03（北京时间）拆解发布",
+        "summary": "作者为树木高速生长制作表面与顶点 Shader，把生长和风的信息烘到顶点色与 UV，再从 Houdini HDA 接入引擎蓝图。远景的树叶用 impostor 与 LOD 控制成本。",
+        "image": "content/monthly/2026-08/e36a9d0816f5937a.webp"
+      },
+      {
+        "id": "02",
+        "title": "WoodLand Pizzeria｜让手绘材质跟着场景换季",
+        "topic": "场景材质与生长",
+        "metadata": "EanWinnie · Substance Designer／Unreal Engine · 作者案例 · 2026-08-04（北京时间）原文发布",
+        "summary": "作者在 Designer 中把手绘材质参数化，以 UE PCG、三向投射和雪 Shader 搭建冬季版本。作品同时展示昼夜和季节变化，可观察屋顶、植被与地面的颜色如何联动。",
+        "image": "content/monthly/2026-08/8b55f9cfc688da15.webp"
+      },
+      {
+        "id": "03",
+        "title": "Withered Tree Vine｜用多种树皮给缠绕枯藤做连续变化",
+        "topic": "场景材质与生长",
+        "metadata": "Xiao Ming · SpeedTree／Painter／Marmoset · 作者拆解 · 2026-08-04 14:27（北京时间）拆解发布",
+        "summary": "作者先通过交错的木质结构建立缠绕感，在 Marmoset 烘焙 AO 等基础图，再用多种扫描树皮打破平铺重复。颜色用来保持粗藤内外侧、纹理过渡和枯死表面的辨识度。",
+        "image": "content/monthly/2026-08/fb55eaa0b72adfa9.webp"
+      },
+      {
+        "id": "04",
+        "title": "实时积雪｜把位移面、被搬运的雪和腾起的雪雾分开",
+        "topic": "场景材质与生长",
+        "metadata": "Dima Serebrennikov · Unity URP／HLSL · 社区技术拆解 · 2026-07-30 21:44（北京时间）原文发布",
+        "summary": "作者在 URP Shader 中用细分和遮罩位移表现雪面，并加了法线处理和闪粉。雪粒搬运和雾云则作为不同层，和被压低的雪面一起构成动态反馈。",
+        "image": "content/monthly/2026-08/e3e881e2184a424d.webp"
+      },
+      {
+        "id": "05",
+        "title": "Grimwood District｜用嵌入污垢、表层积尘和新污迹分出年代",
+        "topic": "建筑材质与表面磨损",
+        "metadata": "Mario Fernández · Unreal／Painter／Designer · 作者拆解 · 2026-07-28 04:13（北京时间）拆解发布",
+        "summary": "作者按底色、嵌入污垢、表层污垢和近期污迹组织道具表面。建筑模块共用可调底色、粗糙度、程序遮罩和逐实例变化的主材质，重复结构用 Trim Sheet。",
+        "image": "content/monthly/2026-08/321304fdaf511b6e.webp"
+      },
+      {
+        "id": "06",
+        "title": "Stucco｜把抹刀痕与细砂噪点分配给不同尺度",
+        "topic": "建筑材质与表面磨损",
+        "metadata": "Zant · Substance Designer · 中级节点拆解 · 2026-08-03 18:00（北京时间）拆解发布",
+        "summary": "作者逐节点解释水泥抹面的高度混合，分开构建有方向的抹刀痕、大块噪声、斑点与细条纹。最后从高度生成法线，再单独组织底色渐变。",
+        "image": "content/monthly/2026-08/367d3cd9f01ae410.webp"
+      },
+      {
+        "id": "07",
+        "title": "Diablo 风格 UI 法球｜让界面容器读出液面与纵深",
+        "topic": "透明介质与特效",
+        "metadata": "Alex Sterneckert · UI 效果拆解 · 2026-07-30（北京时间）原文发布",
+        "summary": "作者用 Diablo 风格法球展示界面效果，适合观察容器内的体积、边缘高亮与填充变化。评价时可以把一眼能认出的外形与近距离可见的内部运动分开。",
+        "image": "content/monthly/2026-08/5f24a414a890c0da.webp"
+      },
+      {
+        "id": "08",
+        "title": "Prismatic Card｜让防伪色带随观察角度移动",
+        "topic": "透明介质与特效",
+        "metadata": "Egor Parfenov · Unity URP／HDRP · 设置教程 · 2026-07-22 02:12（北京时间）拆解发布",
+        "summary": "教程展示给卡面、标签和其他平面道具应用全息与虹彩材质。示例适合检查背景色、角度显色与卡面图案的分工。",
+        "image": "content/monthly/2026-08/37f44cb737711aa4.webp"
+      },
+      {
+        "id": "09",
+        "title": "风格化玻璃｜用 Fresnel 三段色移勾出透明轮廓",
+        "topic": "透明介质与特效",
+        "metadata": "Whatever I Want Channel · UE 材质图 · 效果演示 · 2026-08-04 12:17（北京时间）原文发布",
+        "summary": "作者通过三段 Fresnel 色移突出玻璃边缘，用自发光切换到更亮的风格。透明区域和轮廓可分别观察，便于控制主体形状与色彩重心。",
+        "image": "content/monthly/2026-08/443677b6acf75f3b.webp"
+      },
+      {
+        "id": "10",
+        "title": "Niagara Dynamic Mesh｜让粒子驱动连续的能量面",
+        "topic": "透明介质与特效",
+        "metadata": "Nguyen Tan Sang · UE5／Niagara · 作者实验 · 2026-08-14（北京时间）原文发布",
+        "summary": "作者在 Niagara 中演示粒子运动驱动网格顶点，让表面随粒子连续变形。适合观察需要一整片面参与变形的能量膜或波面。",
+        "image": "content/monthly/2026-08/dff755f625518f8f.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-07",
+    "title": "7 月材质与渲染月报",
+    "start": "2026-06-15",
+    "end": "2026-07-14",
+    "cover": "content/monthly/2026-07/e6d3163f49413ffe.webp",
+    "intro": "本期从火山夜景、海岛与港镇到卡通角色，选择了能同时说明表面处理和整体视觉组织的案例。重点看材质在尺度变化和运动中还有哪些信息可读。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "风格化皮肤｜在 Unity URP 里保住面部明暗分界",
+        "topic": "角色着色",
+        "metadata": "Yuzi Chu · Unity URP · 作者效果展示 · 2026-07-09（北京时间）原文发布",
+        "summary": "作者公开了 Unity URP 的风格化皮肤效果。画面适合观察主光越过脸颊和鼻梁时的分界，以及肤色变化是否保持角色表情清楚。",
+        "image": "content/monthly/2026-07/22b00c687efbc9c9.webp"
+      },
+      {
+        "id": "02",
+        "title": "Substrate Toon｜按材质控制影色、边缘高光和阴影排线",
+        "topic": "角色着色",
+        "metadata": "Proj Prod · UE5.8 Substrate · 中级演示 · 2026-06-16 16:00（北京时间）原文发布",
+        "summary": "作者使用实验性 Toon 节点编辑漫反射与高光 Ramp、Fresnel 混合及各向异性，并用 Toon Profile 讨论曲线、纹理与阴影排线。角色示例可以对照扁平受光与增加高光细节的两种方向。",
+        "image": "content/monthly/2026-07/3a3979c58d14515a.webp"
+      },
+      {
+        "id": "03",
+        "title": "风格化树风场｜给树冠和枝干不同运动权重",
+        "topic": "场景表面与形变",
+        "metadata": "Nikki Lemon · UE5 · 作者演示 · 2026-06-16（北京时间）原文发布",
+        "summary": "作者展示风格化树木的实时风动。视频适合从画面区分整体摆动和树冠局部晃动，再看风增强时轮廓能否保持。",
+        "image": "content/monthly/2026-07/37ca669f0bb25465.webp"
+      },
+      {
+        "id": "04",
+        "title": "Port Town｜用可变体建筑保住港镇的色块层次",
+        "topic": "场景表面与形变",
+        "metadata": "Jakub Bazyluk · Blender Geometry Nodes · 作者案例 · 2026-07-01（北京时间）原文发布",
+        "summary": "作者把加勒比风格小镇从日练扩成完整环境，并用 Geometry Nodes 尝试生成建筑与场景变化。成品可观察墙、屋顶和小道具颜色怎样维持统一主调。",
+        "image": "content/monthly/2026-07/a55c761a7b41265d.webp"
+      },
+      {
+        "id": "05",
+        "title": "Unknown Island｜用手绘的植物底色补足简单草叶几何",
+        "topic": "场景表面与形变",
+        "metadata": "Lili Bruijn · UE5／Designer／3DCoat · 作者拆解 · 2026-06-20 15:10（北京时间）拆解发布",
+        "summary": "作者复用 Designer 的平铺砂地与苔藓，通过 alpha 面片表现草叶。先在 Painter 里做植物底色，再在 3DCoat 手绘阴影和小细节，反复回到 UE 核对。",
+        "image": "content/monthly/2026-07/d4777466519a41cf.webp"
+      },
+      {
+        "id": "06",
+        "title": "The Crimson Path｜用统一材质叠层复用破损石构件",
+        "topic": "场景表面与形变",
+        "metadata": "David Szieber · UE／Substance Designer · 作者拆解 · 2026-07-09 14:14（北京时间）拆解发布",
+        "summary": "作者给破损边缘分组，便于输出石料损伤遮罩，并以平铺纹理和 RGB 遮罩维持整个环境的一致性。材质提供自上而下的投影沙层及各贴图调节。",
+        "image": "content/monthly/2026-07/e6699a861f466a44.webp"
+      },
+      {
+        "id": "07",
+        "title": "写实崖壁材质｜先定大形再扩出可共用的石材变体",
+        "topic": "场景表面与形变",
+        "metadata": "Vincent Dérozier／The Gnomon Workshop · Designer／UE · 教程公开介绍 · 2026-07-10 00:59（北京时间）拆解发布",
+        "summary": "课程用 Designer 标准节点从零组织写实崖壁，并将基础材质扩成统一的变体合集。公开演示强调大形、层次与细节的比例，完整培训包含更详细的节点步骤。",
+        "image": "content/monthly/2026-07/0a948e266f456c9e.webp"
+      },
+      {
+        "id": "08",
+        "title": "Frostpunk 2 火山｜给熔岩、烟和落灰不同的运动层",
+        "topic": "实时材质特效",
+        "metadata": "Adam Dyląg · Unreal Engine／Niagara · 作者拆解 · 2026-07-10（北京时间）拆解发布",
+        "summary": "主 Niagara 系统分出熔岩飞溅、翻滚烟雾、碎屑源与飘带，热扭曲和城镇落灰也各自控制。作者注明火山网格与熔岩材质由团队其他成员制作。",
+        "image": "content/monthly/2026-07/e9f2a7692954a54c.webp"
+      },
+      {
+        "id": "09",
+        "title": "Unity 2D 像素水｜让水线在物体入水时有局部响应",
+        "topic": "实时材质特效",
+        "metadata": "SpeedTutor · Unity URP · 教程演示 · 2026-07-07 23:37（北京时间）拆解发布",
+        "summary": "作者演示 2D 像素水的表面变化和物体浮在水上的响应。这类做法适用于平台游戏里的水、岩浆和酸池，水线与碰撞反馈可以一起验收。",
+        "image": "content/monthly/2026-07/1728427b76022bf1.webp"
+      },
+      {
+        "id": "10",
+        "title": "Mario 道具箱｜让透明壳、内部圆点和 Fresnel 各占一层",
+        "topic": "实时材质特效",
+        "metadata": "Rengifs · UE5／3ds Max · 社区拆解 · 2026-07-09 18:19（北京时间）原文发布",
+        "summary": "作者复刻道具箱时翻转部分面以显示内侧，并把内部点阵、Fresnel 描边和展示标识分开控制。原帖有拆解步骤和 Shader Complexity 检视。",
+        "image": "content/monthly/2026-07/802191a12431cdb9.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-06",
+    "title": "6 月材质与渲染月报",
+    "start": "2026-05-15",
+    "end": "2026-06-14",
+    "cover": "content/monthly/2026-06/e3509836d11df58c.webp",
+    "intro": "六月这批把纹理和着色的职责分得很清楚：砖面靠高度和粗糙度，卡通角色靠可控的明暗形状，天空裂隙则靠 UV 扭曲与独立的粒子亮度。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Arlinoe｜先用灰模区分金属重量、布料与皮肤",
+        "topic": "角色材质与绘画笔触",
+        "metadata": "Nikita Vasilkov · UE5／Substance Painter／XGen · 作者拆解 · 2026-05-23 14:18（北京时间）拆解发布",
+        "summary": "作者把角色转入 UE5 呈现，用九套纹理集试验细节分配，同时用 XGen 制作散开的头发。制作高模时先在灰模里判断金属、皮革与布料的体积，较细的损伤留给 Painter。",
+        "image": "content/monthly/2026-06/dbd1aef03d495c0e.webp"
+      },
+      {
+        "id": "02",
+        "title": "Guilty Gear 着色学习｜在 3D 转面中保留 2D 阴影形状",
+        "topic": "角色材质与绘画笔触",
+        "metadata": "Noggi · Blender／NPR · 作者技术研究 · 2026-05-18 00:00（北京时间）研究视频发布",
+        "summary": "作者参照 Arc System Works 的公开分享和社区已复现的 Shader，在 Blender 中分析角色看起来像 2D 的原因。对照角色在不同角度的明暗和剪影，可判断哪些换光变化应该服从风格设定。",
+        "image": "content/monthly/2026-06/ee41840690bd4601.webp"
+      },
+      {
+        "id": "03",
+        "title": "Painterly Normals｜把手绘色块转成受光的表面细节",
+        "topic": "角色材质与绘画笔触",
+        "metadata": "Aysu Hoscan · Substance Painter · 作者工具演示 · 2026-06-08 01:27（北京时间）原文发布",
+        "summary": "工具从底色信息产生切线空间法线细节，也允许手动绘出笔触再转为法线。自动与手动画法的结果可用强度、软硬和底色影响来调节。",
+        "image": "content/monthly/2026-06/0e028ed1f9674eab.webp"
+      },
+      {
+        "id": "04",
+        "title": "The Kingdom Below｜把地表混合和空间亮暗一起验收",
+        "topic": "场景表面与光照",
+        "metadata": "Lea Seiler · Houdini／环境材质 · 团队场景 · 2026-05-15（北京时间）原文发布",
+        "summary": "作者负责团队挑战中的地表材质叠层、部分程序化资产、特效和灯光。项目可作为现成对照，研究如何用材质分区支持场景的路径与主要造型。",
+        "image": "content/monthly/2026-06/1713c20c448ade02.webp"
+      },
+      {
+        "id": "05",
+        "title": "后苏联街区材质｜让平铺地面与碎砖过渡自然",
+        "topic": "场景表面与光照",
+        "metadata": "Elias Chirkov · Houdini／UE5 · 材质研究 · 2026-05-19（北京时间）原文发布",
+        "summary": "作者为街区制作了一组可平铺 PBR 材质，部分基于个人摄影测量。碎砖和散落物由 Houdini 工具生成，并在 UE5 中和配套地表混合。",
+        "image": "content/monthly/2026-06/dc4651340678813a.webp"
+      },
+      {
+        "id": "06",
+        "title": "Dorado｜用风格化材质和照明组织可行走街区",
+        "topic": "场景表面与光照",
+        "metadata": "Victor Castaño González · UE5 · 作者案例 · 2026-05-26（北京时间）原文发布",
+        "summary": "作者为可行走街区自制模块化建筑、植被、材质和 Shader，并用照明强化《守望先锋》式色彩与可读性。成品可以从街区尺度看墙面、屋瓦与路面的图形层次。",
+        "image": "content/monthly/2026-06/5ef61f2014d06aad.webp"
+      },
+      {
+        "id": "07",
+        "title": "Emerald Tiles｜让釉面破裂后仍读得出整块砖",
+        "topic": "程序化表面与流动",
+        "metadata": "Max Eno · Substance Designer／Unreal Engine · 作者拆解 · 2026-05-16 18:09（北京时间）拆解发布",
+        "summary": "作者根据砂浆、砖面裂纹与碎片散布构造程序化高度，使用曲率、AO 和噪声得到粗糙度。完成后在 UE 中叠加扭曲和可调节的遮罩。",
+        "image": "content/monthly/2026-06/ee94cdd73ca8a66f.webp"
+      },
+      {
+        "id": "08",
+        "title": "Flow Map｜给贴图的流向一张可以涂绘的控制图",
+        "topic": "程序化表面与流动",
+        "metadata": "MeshBites · Painter／Krita／UE5 · 中级教程 · 2026-06-07 11:41（北京时间）拆解发布",
+        "summary": "作者演示在 Painter 和 Krita 中制作流向图，并说明切线、UV、贴图精度和导入配置的关系。相同方法可以控制液体、水面反射或能量纹理沿指定方向运动。",
+        "image": "content/monthly/2026-06/5640f352b5ed051d.webp"
+      },
+      {
+        "id": "09",
+        "title": "Moss 2 天空裂隙｜在 VR 中用 UV 扭曲组织天空材质",
+        "topic": "程序化表面与流动",
+        "metadata": "jlazzaro／Polyarc · 实时 VR 渲染 · 作者拆解 · 2026-06-09 07:52（北京时间）拆解发布",
+        "summary": "作者把天空扭曲放到天空盒的 UV 里，并把大部分裂隙视觉元素留在独立面片上，避免全屏都承担额外复杂度。漂浮碎片用 Unlit 网格粒子，由 Shader 补亮面和阴影，朝裂隙靠近时变亮。",
+        "image": "content/monthly/2026-06/aeb391a3d2741b5d.webp"
+      },
+      {
+        "id": "10",
+        "title": "Flamethrower｜用 Designer 贴图与 Shader 取得火焰喷射感",
+        "topic": "程序化表面与流动",
+        "metadata": "Aap · Unreal Engine 5／Substance Designer · 社区作品 · 2026-05-26 22:24（北京时间）原文发布",
+        "summary": "受制作条件限制，作者只用 Designer 纹理和 Shader 构建火焰效果。演示中喷射主体有清晰的方向性，外围余火和深色烟团在后段散开。",
+        "image": "content/monthly/2026-06/a4731bfd5301afeb.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-05",
+    "title": "5 月材质与渲染月报",
+    "start": "2026-04-15",
+    "end": "2026-05-14",
+    "cover": "content/monthly/2026-05/692e12a8c4a00c95.webp",
+    "intro": "本期围绕三种容易拉开画面质量的表面控制展开：让手绘场景共用材质，让玻璃与冰保留内部深度，以及让车漆与刺绣在换光时维持各自的反射特征。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Ember Sanctum｜让火光突出岩体与石路层次",
+        "topic": "场景表面与光照",
+        "metadata": "Safal Uplavikar · Houdini／Solaris／Karma · 作者案例 · 2026-04-22（北京时间）原文发布",
+        "summary": "作者用 VDB 塑形，用自建步道与铺石 HDA 组装场景，最后在 Solaris 和 Karma 渲染。画面适合看火光下的岩体大形、人工石路与前景暗面怎么分开。",
+        "image": "content/monthly/2026-05/047fb861171742e9.webp"
+      },
+      {
+        "id": "02",
+        "title": "Abandoned Dacha｜用环境遮罩给同一套房屋做不同老化",
+        "topic": "场景表面与光照",
+        "metadata": "Stanislav Petrushin · UE5／Lumen · 作者拆解 · 2026-04-29（北京时间）拆解发布",
+        "summary": "作者描述了灰尘、灰烬与剥落墙纸的环境遮罩，以及三到四层材质的混合。原游戏用模块库组合多种房屋，配图来自作者用更高材质规格和 Lumen 重做的展示版本。",
+        "image": "content/monthly/2026-05/02bf4331eee352d8.webp"
+      },
+      {
+        "id": "03",
+        "title": "The Scarlet Pocket｜把传送门的红光做成场景定位点",
+        "topic": "场景表面与光照",
+        "metadata": "Peter Dimitrov · Blender／UE5 · 作者作品 · 2026-05-03（北京时间）原文发布",
+        "summary": "作者 4 月 20 日的制作日志用有立体起伏的蛇形金边取代平绘饰边，并做出不同长度的变体来框住入口。5 月 3 日的成品中，亮红门体、邻近晶体和外围暗色植被共同指向入口。",
+        "image": "content/monthly/2026-05/1a11606eec8a182b.webp"
+      },
+      {
+        "id": "04",
+        "title": "Whispy Medieval House｜让木、瓦和苔藓共用一套手绘语言",
+        "topic": "场景表面与光照",
+        "metadata": "Josephine Svärd · UE／Substance · 作者拆解 · 2026-05-03 15:26（北京时间）拆解发布",
+        "summary": "作者先烘 Trim Sheet 与平铺贴图，用程序遮罩取得基础明暗，再手绘关键边缘。UE 材质层读取 RGBA splat map 来安排不同的覆盖效果。",
+        "image": "content/monthly/2026-05/f3e666347566a031.webp"
+      },
+      {
+        "id": "05",
+        "title": "Arcane 风格角色｜从雕刻表面过渡到动画镜头",
+        "topic": "角色表面与织物",
+        "metadata": "J Hill · ZBrush／Blender · 制作分享 · 2026-05-06 21:45（北京时间）原文发布",
+        "summary": "作者用 ZBrush 制作风格化角色，接着在 Blender 里完成动画镜头。作为 LookDev 案例，适合对照同一脸部在转头和侧光下的色块、笔触和轮廓。",
+        "image": "content/monthly/2026-05/c0138632a64dab8e.webp"
+      },
+      {
+        "id": "06",
+        "title": "程序化刺绣｜把文字和图案转换成有方向的针脚",
+        "topic": "角色表面与织物",
+        "metadata": "Sydney Saphira · Substance Designer · 入门教程 · 2026-04-25 02:00（北京时间）拆解发布",
+        "summary": "作者把字形和自定义图案做成面料刺绣，在自动 Mask to Paths 与手工样条之间选择。该过程允许图案和针脚方向独立调整，便于复用到不同面料。",
+        "image": "content/monthly/2026-05/993024591140166f.webp"
+      },
+      {
+        "id": "07",
+        "title": "移动端车漆｜把颗粒、环境反射和 Fresnel 分层",
+        "topic": "透明介质与表面反射",
+        "metadata": "Peter Hann · Unity 6 URP／Amplify Shader Editor · 作者实验 · 2026-04-16 05:26（北京时间）原文发布",
+        "summary": "作者把漆面颗粒、立方反射贴图、Fresnel 与可选底色接进同一个移动端 Carpaint Shader。可观察正视时的涂装色与斜视时的亮边怎样各自保留。",
+        "image": "content/monthly/2026-05/37ed8a29ba725104.webp"
+      },
+      {
+        "id": "08",
+        "title": "Glass Block｜用立方反射采样给玻璃砖做透视深度",
+        "topic": "透明介质与表面反射",
+        "metadata": "Mihai Adrian Dragan · UE5／Substance Designer · 进阶拆解 · 2026-04-21 13:58（北京时间）原文发布",
+        "summary": "作者用法线扰动视线向量，分别采样砖块侧壁、背面与遮罩的 Texture Cube，给玻璃砖制造透视和扭曲。砖缝和外缘从面内区域分离，避免位移延伸过去。",
+        "image": "content/monthly/2026-05/9c8e42cfcf18292b.webp"
+      },
+      {
+        "id": "09",
+        "title": "Substrate 冰湖｜分别调反光顶层与下方裂纹",
+        "topic": "透明介质与表面反射",
+        "metadata": "DigitalRealm · UE5.7 Substrate · 中级教程 · 2026-05-12 19:27（北京时间）拆解发布",
+        "summary": "演示把透明冰面和下方视差层分开，使用透射颜色、Mean Free Path、表面粗糙度与高度信息控制厚度感。裂隙和反光按各自的尺度组织。",
+        "image": "content/monthly/2026-05/cc78c8af6462cd1f.webp"
+      },
+      {
+        "id": "10",
+        "title": "粒子母材质｜单独调接触软化、纹理和背面颜色",
+        "topic": "透明介质与表面反射",
+        "metadata": "Denierux · Unity · 社区教学材质 · 2026-04-22 15:34（北京时间）原文发布",
+        "summary": "作者公开个人使用的 VFX 母材质，整合 Depth Fade、纹理偏移与旋转、正反面颜色以及自定义顶点数据。原帖明确这是练习用 Shader，适合单项理解和拆解。",
+        "image": "content/monthly/2026-05/d733b9ea05cae8e7.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-04",
+    "title": "4 月材质与渲染月报",
+    "start": "2026-03-15",
+    "end": "2026-04-14",
+    "cover": "content/monthly/2026-04/7c31dc4d9c471787.webp",
+    "intro": "本期的冰晶、榕树、旧瓷砖与怪物绒毛，分别展示怎样做可控的环境表面、局部磨损和近景质感。着重看素材在美术改动和镜头切换后是否仍有辨识度。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "The Crystal Shrine｜让战斗空间在冷色冰晶中保住焦点",
+        "topic": "冰晶与植被",
+        "metadata": "Guy AKADET · UE5／Lumen · 作者作品 · 2026-03-20（北京时间）原文发布",
+        "summary": "作者独立搭建可游玩的冰晶 Boss 场景，并制作冰材质与晶体 Shader。Lumen 下的冷色布景可用于研究冰晶亮边怎样凸显活动区域。",
+        "image": "content/monthly/2026-04/6a65b40a82bc89c4.webp"
+      },
+      {
+        "id": "02",
+        "title": "Banyan Tree｜让榕树皮上的苔藓与地衣分层生长",
+        "topic": "冰晶与植被",
+        "metadata": "Aadil Sharif · SpeedTree／Unreal Engine · 作者拆解 · 2026-03-26（北京时间）拆解发布",
+        "summary": "叶簇采用全几何方案以适配 Nanite，树皮、苔藓与地衣由分层 Shader 表现。作者同时展示主角树和用于控制成本的优化版本。",
+        "image": "content/monthly/2026-04/f5ff458a547c6906.webp"
+      },
+      {
+        "id": "03",
+        "title": "Fake Translucent Ice｜用不透明材质表现物体冻在冰里",
+        "topic": "冰晶与植被",
+        "metadata": "Claire Monaghan · 实时材质效果 · 作者作品 · 2026-03-27（北京时间）原文发布",
+        "summary": "作者展示用不透明材质伪造半透明冰体，画面中恐龙看起来被包在冰网格内部。重点是外壳高光、冰层颜色与内物剪影能否在同一角度成立。",
+        "image": "content/monthly/2026-04/7125babbe103e723.webp"
+      },
+      {
+        "id": "04",
+        "title": "Azulejo Tiles｜在 UE 按方向控制每片瓷砖的裂损",
+        "topic": "材质叠层与磨损",
+        "metadata": "Oday Abuzaeed · Designer／UE · 作者进阶拆解 · 2026-04-04 02:50（北京时间）原文发布",
+        "summary": "作者从高度图开始，在 Designer 用 Flood Fill 和渐变编码砖片的 X、Y 位置。UE 根据方向生成损伤遮罩，驱动多个贴图状态之间的混合，再单独调整釉面粗糙度。",
+        "image": "content/monthly/2026-04/2d263a4eac2f4664.webp"
+      },
+      {
+        "id": "05",
+        "title": "程序化木屋｜将 HDA 数据接到引擎里的分层木材",
+        "topic": "材质叠层与磨损",
+        "metadata": "ARGO 3D · Houdini HDA／UE5 · 作者案例 · 2026-04-08 11:58（北京时间）原文发布",
+        "summary": "作者在 UE 中用 Layered Materials 非破坏地控制木材种类、涂层和风化。磨损、颜色变体和积尘受世界空间影响，模型和材质参数由 HDA 对齐。",
+        "image": "content/monthly/2026-04/9b00381adc1aa924.webp"
+      },
+      {
+        "id": "06",
+        "title": "Fisherman’s Sword｜让风格化道具表面的手绘细节顺着造型走",
+        "topic": "材质叠层与磨损",
+        "metadata": "Anca Batica · Substance Painter／Marmoset · 作者拆解 · 2026-04-12 17:50（北京时间）拆解发布",
+        "summary": "作者从形状和表面参考出发，在 ZBrush 组织表现细节，再用 Painter 做手绘材质。最终用边缘灯突出关键区域，适合对照成品亮点与手绘细节的位置。",
+        "image": "content/monthly/2026-04/81ca8fccc3654f2f.webp"
+      },
+      {
+        "id": "07",
+        "title": "Steppe Nomad｜把皮毛、羽毛与毡布放在同一角色里验收",
+        "topic": "角色衣料与毛发",
+        "metadata": "Hee-mang Park · ZBrush／Painter／UE5 · 作者拆解 · 2026-03-20 15:23（北京时间）拆解发布",
+        "summary": "作者从高原服饰参考中提炼多层衣料、毛发与羽毛，使用独立纹理集控制皮肤、毛发和纤维区域。在 UE5 实时呈现后，可以对照相近颜色的物料怎样依靠高光与剪影维持差异。",
+        "image": "content/monthly/2026-04/ac48db8786054ef7.webp"
+      },
+      {
+        "id": "08",
+        "title": "Monster Fur｜从 Blender Groom 到 UE 的轮廓与密度",
+        "topic": "角色衣料与毛发",
+        "metadata": "Stephan Rüb · Blender／UE5 · 中级教程 · 2026-03-25 23:00（北京时间）拆解发布",
+        "summary": "作者以音乐视频中的怪物为例，从 Blender 毛发梳理、Alembic 导出讲到 UE5 中的 Groom 绑定与渲染。也说明怎样在维持可信轮廓时控制毛发数量。",
+        "image": "content/monthly/2026-04/ce39f7f47a5052a6.webp"
+      },
+      {
+        "id": "09",
+        "title": "Unity Metaball｜让独立粒子融成连续液面",
+        "topic": "实时表面效果",
+        "metadata": "Sasquatch B Studios · Unity Render Feature／Shader Graph · 中级教程 · 2026-03-16 20:01（北京时间）拆解发布",
+        "summary": "作者用 Render Feature 和 Shader Graph 展示粒子在画面上融合成液体或黏液形状的效果。可以先控制融合后的轮廓与接触比例，再做水或者黏液的风格色。",
+        "image": "content/monthly/2026-04/5c7618422621dba8.webp"
+      },
+      {
+        "id": "10",
+        "title": "IlluGen 实时特效案例｜在同一流程产出贴图、网格和 Niagara 输入",
+        "topic": "实时表面效果",
+        "metadata": "Fenix · JangaFX Elemental Suite／UE5 · 社区制作记录 · 2026-04-06 19:43（北京时间）原文发布",
+        "summary": "作者记录团队用 EmberGen、IlluGen 和 LiquiGen 生产不同的特效纹理、网格与 Niagara 资产，并分享 IlluGen 入门入口。文章说明该团队迭代和交接上的收益，未给出统一的性能测试。",
+        "image": "content/monthly/2026-04/3a1be7ed7b0f0fd4.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-03",
+    "title": "3 月材质与渲染月报",
+    "start": "2026-02-15",
+    "end": "2026-03-14",
+    "cover": "content/monthly/2026-03/2e1a64ad0e82a7df.webp",
+    "intro": "从植被叶簇和岸线到茅草屋顶、发束与海浪，本期选了能看出尺度控制的案例。草木的形状要在远处成立，细纹理和表面反射则要在靠近后发挥作用。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "卡通发束｜让绘制方向和模型分束保持一致",
+        "topic": "角色与表面细节",
+        "metadata": "Asuto · Blender／Ucupaint · 作者制作拆解 · 2026-02-24 18:59（北京时间）原文发布",
+        "summary": "作者从建模、Ucupaint 纹理绘制到网格优化说明一种卡通发束制作方法。样张可以对照发组的大形与表面笔触，观察颜色怎样支持转面。",
+        "image": "content/monthly/2026-03/9f7ba5c8804df917.webp"
+      },
+      {
+        "id": "02",
+        "title": "Jumanji Board｜用真实旧物参考底材和凹槽积尘",
+        "topic": "角色与表面细节",
+        "metadata": "Marie Boisnard · Substance Painter／道具制作 · 作者拆解 · 2026-02-21 16:01（北京时间）拆解发布",
+        "summary": "作者从古董市场采集参考，把较细划痕和凹槽裂纹留给纹理层，较大的造型仍由几何决定。棋盘最强的粗糙度变化放在容易积尘的裂缝和刻槽，部分遮罩从底色层复用。",
+        "image": "content/monthly/2026-03/34bf2c587edc9cfb.webp"
+      },
+      {
+        "id": "03",
+        "title": "PAR｜把昼夜色、树冠透射与靠岸波浪交给各自材质",
+        "topic": "场景表面、植被与天空",
+        "metadata": "Viacheslav Gedich · Unreal Engine 5 · 作者技术美术整理 · 2026-02-25（北京时间）原文发布",
+        "summary": "作者公开了程序化太阳星空、树冠透射、海浪和地面融合等方法，还整理了远近变化时的分级描边。案例适合看同一视觉设定如何贯穿天空、植被和岸线。",
+        "image": "content/monthly/2026-03/2f6054627c549729.webp"
+      },
+      {
+        "id": "04",
+        "title": "Highguard｜让可破坏树木的叶簇参照 Nanite 几何成本",
+        "topic": "场景表面、植被与天空",
+        "metadata": "Jobye-Kyle Karmaker · Houdini／UE／Nanite · 作者拆解 · 2026-02-17（北京时间）拆解发布",
+        "summary": "树木用多个状态实现破坏，叶簇则用 Houdini 把透明图案切成可作为不透明几何的形状。作者还介绍了 Nanite 与阴影代理的分工，以及按树组复用来控制制作量。",
+        "image": "content/monthly/2026-03/06f6251734123d86.webp"
+      },
+      {
+        "id": "05",
+        "title": "Dream Lake｜在地表材质里给大规模 PCG 明确分区",
+        "topic": "场景表面、植被与天空",
+        "metadata": "Xiaopeng Shen／Lucy · Gaea／UE5 PCG · 作者案例 · 2026-03-12（北京时间）原文发布",
+        "summary": "山体起伏来自 Gaea，高比例场景资产由 PCG 散布。作者用材质 ID 分开四张 PCG 图，植被与石块经过重新贴图，再用样条贴花整理最终的地面交界。",
+        "image": "content/monthly/2026-03/93409e0f5654cfa1.webp"
+      },
+      {
+        "id": "06",
+        "title": "GPU Infinite Grass｜给草地扩展 Terrain 与曲面遮罩",
+        "topic": "场景表面、植被与天空",
+        "metadata": "RED_SIM · Unity Terrain／实时植被 · X 版本记录 · 2026-02-25 01:27（北京时间）v1.1.0 更新",
+        "summary": "v1.1.0 增加 Unity Terrain 支持，改进 Surface Mask Shader 和表面配置，并允许在不同朝向的表面绘制草地。作者的样张可用于观察坡面、边缘和地形密度变化。",
+        "image": "content/monthly/2026-03/f82f1062d24a24a5.webp"
+      },
+      {
+        "id": "07",
+        "title": "程序化茅草屋顶｜先控制铺设方向和层距",
+        "topic": "场景表面、植被与天空",
+        "metadata": "OONiel · Substance Designer · 中级节点分享 · 2026-03-06 23:00（北京时间）原文发布",
+        "summary": "作者用 Designer 做第一套茅草屋顶并分享关键节点。材质球和屋面样片中，沿屋檐的叠层、参差边缘和细密草纤维可以分开观察。",
+        "image": "content/monthly/2026-03/3599aed9689d3a4e.webp"
+      },
+      {
+        "id": "08",
+        "title": "Ghibli 风格云｜用材质实例调晴天与日落云层",
+        "topic": "场景表面、植被与天空",
+        "metadata": "GraphicLine · UE5 · 中级场景材质教程 · 2026-02-25 17:18（北京时间）拆解发布",
+        "summary": "教程从天空与云材质开始，不使用现成的商城素材，之后用材质实例展示晴天和日落状态。可以对照云底形状、层间亮度与暖色天光的关系。",
+        "image": "content/monthly/2026-03/aff51209853eb111.webp"
+      },
+      {
+        "id": "09",
+        "title": "风格化海浪｜分开调边缘衰减与水体密度",
+        "topic": "水体与动态效果",
+        "metadata": "Rinban Academy · 风格化实时水效果 · 教学演示 · 2026-03-13（北京时间）原文发布",
+        "summary": "作者用色相和饱和度组织冷暖变化，并通过边缘颜色衰减及透明度、密度曲线保持半写实水体的厚度。效果同时保留清楚的浪形与运动节奏。",
+        "image": "content/monthly/2026-03/941b8e20f20a5db5.webp"
+      },
+      {
+        "id": "10",
+        "title": "Captain’s Fate｜把水旋涡和悬空剑能量的着色分开",
+        "topic": "水体与动态效果",
+        "metadata": "ZZmei · UE5／Niagara · 社区效果展示 · 2026-03-06 22:55（北京时间）原文发布",
+        "summary": "作者用 Niagara 与自定义 Shader 制作悬剑周围的魔法能量、环绕水带和下方旋涡。成片把旋涡底座与上方亮色效果保持在不同位置，能作为多效叠层的对照。",
+        "image": "content/monthly/2026-03/1e676087cc5be91d.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-02",
+    "title": "2 月材质与渲染月报",
+    "start": "2026-01-15",
+    "end": "2026-02-14",
+    "cover": "content/monthly/2026-02/3781b8529a64e2cd.webp",
+    "intro": "这期的半透明塑料、动态照明玻璃、绒面和卡通排线适合并读。相似的体积观感可能来自表面节点、几何结构或透视关系，测试时要固定灯光和相机从不同角度对照。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Arcane 风格皮肤｜用程序节点把笔触与色温组织进皮肤",
+        "topic": "角色皮肤与风格纹理",
+        "metadata": "Comfee Mug · Blender · 中级节点教程 · 2026-01-23 01:30（北京时间）拆解发布",
+        "summary": "作者逐个解释用于皮肤的纹理节点组，以及怎样在视口合成中预览效果。整个皮肤外观用程序材质建立，可在不同模型上调整色块和细节。",
+        "image": "content/monthly/2026-02/59b8778f64b499ba.webp"
+      },
+      {
+        "id": "02",
+        "title": "Epic 漫画墨线｜用单向与交叉排线组织阴影",
+        "topic": "角色皮肤与风格纹理",
+        "metadata": "Unreal Engine Animation Hub · UE 材质 · 中级官方教程 · 2026-01-24 01:01（北京时间）拆解发布",
+        "summary": "教程沿用系列此前构建的风格化材质，加入用于单向排线与交叉排线的纹理。不同的线密度能在保留物体形状的同时表达明暗变化。",
+        "image": "content/monthly/2026-02/3c2ac3a742c33c2b.webp"
+      },
+      {
+        "id": "03",
+        "title": "Fluffy Shader｜用视差股线给绒面做近景层次",
+        "topic": "角色皮肤与风格纹理",
+        "metadata": "Robin Janowsky／MrRolord · Blender · 作者实验 · 2026-01-30 16:43（北京时间）原文发布",
+        "summary": "作者的 Parallax Strand Shader 在材质中模拟成束的绒毛，并在毯子、座椅和包覆织物上演示。正面能读到纤维密度，侧面适合观察厚度错觉和轮廓边界。",
+        "image": "content/monthly/2026-02/44265c9f20a09ae7.webp"
+      },
+      {
+        "id": "04",
+        "title": "Atomic Purple Game Boy Color｜给半透紫壳保住注塑与磨砂细节",
+        "topic": "硬表面与装饰材质",
+        "metadata": "Thibault Miniou · Painter／Designer／Marmoset · 作者拆解 · 2026-02-01 20:28（北京时间）拆解发布",
+        "summary": "作者用自制 alpha 与 Designer 节点做壳体法线，叠加合模线、注塑痕迹和细颗粒。多次试验后只为塑料壳输出法线与粗糙度贴图，和其他表面分别管理。",
+        "image": "content/monthly/2026-02/00f2d1d8300f8b4a.webp"
+      },
+      {
+        "id": "05",
+        "title": "Japanese Mosaic｜让图案嵌进灰泥的连续表面",
+        "topic": "硬表面与装饰材质",
+        "metadata": "Elizaveta Ivanova · Substance Designer／Blender · 作者拆解 · 2026-02-09 23:36（北京时间）拆解发布",
+        "summary": "作者先用主遮罩和边缘检测做镶嵌形状，再结合 Bevel、Height Blend 与 Flood Fill 梯度调整灰泥和边缘高低。花岗岩感颗粒在底色层中降低图案的平整感。",
+        "image": "content/monthly/2026-02/e442cd9106d6991a.webp"
+      },
+      {
+        "id": "06",
+        "title": "Stylized Rock Study｜用 Unlit 预览审视手绘石块的大色面",
+        "topic": "硬表面与装饰材质",
+        "metadata": "Gen Amos · Marmoset Toolbag · 作者材质研究 · 2026-01-30 04:55（北京时间）原文发布",
+        "summary": "作者用一组风格化岩石练习手绘材质，采用 Marmoset 的 Unlit 预览来检查底色表现。成品可观察石面转折如何通过形体与色面相互支持。",
+        "image": "content/monthly/2026-02/eefe70a10c9b5328.webp"
+      },
+      {
+        "id": "07",
+        "title": "Unity 受光玻璃｜用动态灯光检查折射的辨识度",
+        "topic": "硬表面与装饰材质",
+        "metadata": "Mirza Beig · Unity 6.2 URP · X 作者示例与图文教程 · 2026-01-29 10:41（北京时间）拆解发布",
+        "summary": "作者在 X 发布受光玻璃与折射演示，并附逐步图文。样例采用动态照明，适合看亮边和背后的颜色如何随灯与几何位置改变。",
+        "image": "content/monthly/2026-02/922fa6ad8ea7d070.webp"
+      },
+      {
+        "id": "08",
+        "title": "Stylized Water Explorations｜同一套水体在动漫、热带和沼泽间换风格",
+        "topic": "水体与动态特效",
+        "metadata": "Anthony D. · Unreal Engine／Blueprint · 作者研究 · 2026-02-12（北京时间）原文发布",
+        "summary": "作者为河流、瀑布与网格湖海探索 Blueprint 和样条控制，并提供多种包括动漫、热带和沼泽的材质变化。2 月 12 日发布的是原作，后续补传的视频另有日期。",
+        "image": "content/monthly/2026-02/6141f6f8dd6fdf50.webp"
+      },
+      {
+        "id": "09",
+        "title": "Magic Fire｜用蓝色自发光让森林里的火焰保持层次",
+        "topic": "水体与动态特效",
+        "metadata": "Lëwan Charreyron · Houdini／Karma／Nuke · 作者作品 · 2026-01-17（北京时间）原文发布",
+        "summary": "作者制作森林里的魔法火焰，用 Karma 渲染并在 Nuke 中合成。成品把集中发亮的蓝色火芯、地面淡蓝受光和外围森林暗部分开安排。",
+        "image": "content/monthly/2026-02/f3cb463367defd68.webp"
+      },
+      {
+        "id": "10",
+        "title": "Distortion Shield｜让扭曲与分层亮线共同界定球面",
+        "topic": "水体与动态特效",
+        "metadata": "Elias Ayberk · 实时材质效果 · 社区原帖 · 2026-02-14 05:14（北京时间）原文发布",
+        "summary": "作者展示以扭曲为基础的护盾效果，并说明可调整为声波或气泡。样片的亮线、半透明球面与背景扭曲可以分别识别，适合做防护类效果的视觉参照。",
+        "image": "content/monthly/2026-02/b643b832d41a36bb.webp"
+      }
+    ]
+  },
+  {
+    "month": "2026-01",
+    "title": "1 月材质与渲染月报",
+    "start": "2025-12-15",
+    "end": "2026-01-14",
+    "cover": "content/monthly/2026-01/e616181bd3b6f75d.webp",
+    "intro": "本期从水下关卡的材质与照明，看到马赛克、锤纹金属和二维风格光影。各案例用不同的手段分出大块明暗和表面细节，适合放在一起对照。",
+    "count": 10,
+    "cases": [
+      {
+        "id": "01",
+        "title": "Kelp Forest｜让藻叶、鱼流和水下光共享一个方向",
+        "topic": "环境材质与水下光",
+        "metadata": "Audrey Brooks · Houdini · 作者作品 · 2025-12-18（北京时间）原文发布",
+        "summary": "作者在 Houdini 制作海藻林，复用原有藻类材质与 Megascans。鱼从镜头外发射并沿曲线转向，鱼群走向和前景藻叶的密度能分别调整。",
+        "image": "content/monthly/2026-01/651d80f5439aa10c.webp"
+      },
+      {
+        "id": "02",
+        "title": "Mysterious Forest House｜用树冠、岩面和屋内亮区分出林间层次",
+        "topic": "环境材质与水下光",
+        "metadata": "Estelle Martin · Houdini／SpeedTree／Unreal Engine · 作者作品 · 2025-12-21（北京时间）原文发布",
+        "summary": "作者用 Houdini 制作房屋、用 SpeedTree 制作树木，在 UE 中结合散布植被和 Megascans 岩石完成布景与灯光。成图适合观察林下暗色、岩面反光与屋前亮区各自的比例。",
+        "image": "content/monthly/2026-01/a6d6e87b5a08dc09.webp"
+      },
+      {
+        "id": "03",
+        "title": "The Deep: Beyond the Reef｜用主材质和全局灯光组织水下关卡",
+        "topic": "环境材质与水下光",
+        "metadata": "Emmalyn Rynard · Meta Quest 实时场景 · 作者拆解 · 2026-01-07（北京时间）拆解发布",
+        "summary": "作者负责水下环境从搭建到最终布光，说明了主材质、全局照明 Blueprint、鱼群与 WPO 动态系统的关系。团队用 RenderDoc 检查性能，角色附近和远处的水下画面可以沿同一规则控制。",
+        "image": "content/monthly/2026-01/151467c73a7ac2f9.webp"
+      },
+      {
+        "id": "04",
+        "title": "UE Toon｜把眉毛、发束高光和轮廓光拆开",
+        "topic": "角色与风格化着色",
+        "metadata": "Songji · UE5.6 · 中级 Shader 拆解 · 2025-12-22 23:01（北京时间）原文发布",
+        "summary": "作者用自定义 Toon Shader 演示眉毛、头发高光、发影和轮廓光。示例通过 MPC 传灯光和头部旋转，又指出多角色可用 DMI 单独传每人的头部方向，或者评估 Custom Primitive Data 的批量表现。",
+        "image": "content/monthly/2026-01/d1bffa627ba87fd1.webp"
+      },
+      {
+        "id": "05",
+        "title": "Painterly Shader｜让颜色以笔触形状跨过曲面",
+        "topic": "角色与风格化着色",
+        "metadata": "Maya Khalil · UE5 · 作者实验 · 2025-12-19 04:51（北京时间）原文发布",
+        "summary": "作者参考 Gabriel De Laubier 的拆解，展示 Unreal 中的绘画式着色与材质图。样例可以观察笔触造成的边缘变化如何叠到球体的大块受光上。",
+        "image": "content/monthly/2026-01/1ec05beb564b5d8d.webp"
+      },
+      {
+        "id": "06",
+        "title": "Cat Mosaic Tile｜让每块瓷片各有高低、朝向和破损",
+        "topic": "程序化与写实表面",
+        "metadata": "Katai Ishi · Substance Designer／Marmoset · 作者拆解 · 2025-12-20 18:02（北京时间）拆解发布",
+        "summary": "作者以图案 alpha 建立砖形，再用 Flood Fill、梯度与 Bevel 赋予各片倾斜、厚度和缺角。裂纹只分布在部分砖块上，最终用 Height Blend 建立泥土与砖面的关系。",
+        "image": "content/monthly/2026-01/9299013a46690f95.webp"
+      },
+      {
+        "id": "07",
+        "title": "Japanese Knife｜用同一锤纹遮罩驱动颜色与粗糙度",
+        "topic": "程序化与写实表面",
+        "metadata": "Oriol Salom · Substance Painter／Marmoset · 作者拆解 · 2026-01-07 00:47（北京时间）拆解发布",
+        "summary": "作者从 Voronoi 形状经模糊得到可调整的刀面锤纹，并用锚点在颜色和粗糙度中重新取用同一遮罩。木柄另做底色、受损和表面反光。",
+        "image": "content/monthly/2026-01/a216233da01418a6.webp"
+      },
+      {
+        "id": "08",
+        "title": "Unity 2D Outline｜给透明图案统一描边",
+        "topic": "实时材质特效",
+        "metadata": "Mirza Beig · Unity 6.2 URP／Shader Graph · X 与 GitHub · 2025-12-22 17:16（北京时间）示例仓库创建",
+        "summary": "作者 12 月 15 日在 X 展示 Shader Graph 的描边结果，12 月 22 日公开了适用于透明图像与纹理的示例仓库。适合用来验收不规则图案的内外边缘和细小空洞。  ·",
+        "image": "content/monthly/2026-01/2ed87e4c9618b6ba.webp"
+      },
+      {
+        "id": "09",
+        "title": "Unity 伪体积烟｜用六向光照给面片烟加明暗",
+        "topic": "实时材质特效",
+        "metadata": "PolyToots · Unity 6 Shader Graph／Blender · 中级教程 · 2025-12-15 21:30（北京时间）拆解发布",
+        "summary": "作者用六向着色让粒子面片产生接近体积受光的观感，随后演示从 Blender 烟雾模拟烘焙相应贴图。能对照灯光方向、Sprite 形状和烟雾整体厚度。",
+        "image": "content/monthly/2026-01/8ab48cbcd0e98ca6.webp"
+      },
+      {
+        "id": "10",
+        "title": "Impact Frames｜把高反差剪影控制在命中的短时段",
+        "topic": "实时材质特效",
+        "metadata": "Lush／Veffects · Unreal Engine · 社区拆解 · 2026-01-13 23:25（北京时间）原文发布",
+        "summary": "作者参考社区的黑白冲击帧，并在工具中加入径向冲击波、LUT、反相、对比度和亮度调整。帖中 Unreal 版已有演示，Unity 版本当时仍在准备。",
+        "image": "content/monthly/2026-01/59c2c1a9c38cc5eb.webp"
+      }
+    ]
+  }
+]

@@ -1,0 +1,260 @@
+{
+  "month": "2026-04",
+  "title": "4 月材质与渲染月报",
+  "start": "2026-03-15",
+  "end": "2026-04-14",
+  "intro": "本期的冰晶、榕树、旧瓷砖与怪物绒毛，分别展示怎样做可控的环境表面、局部磨损和近景质感。着重看素材在美术改动和镜头切换后是否仍有辨识度。",
+  "cover": "content/monthly/2026-04/7c31dc4d9c471787.webp",
+  "gallery": "content/monthly/2026-04/8871a05e150b6af6.webp",
+  "recommendations": [
+    {
+      "title": "冰封恐龙 · 伪半透明",
+      "reason": "不透明的冰网格仍能给人内部有物体的错觉，适合研究高光和内物剪影。",
+      "itemId": "03"
+    },
+    {
+      "title": "Azulejo · 可控釉面破损",
+      "reason": "从 Designer 的每块砖数据到 UE 可转方向的损伤遮罩，便于在场景里调破损。",
+      "itemId": "04"
+    },
+    {
+      "title": "榕树 · 树皮、苔藓与地衣",
+      "reason": "同一榕树展示全几何叶簇、树皮覆盖层和主角树／优化版的取舍。",
+      "itemId": "02"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "The Crystal Shrine｜让战斗空间在冷色冰晶中保住焦点",
+      "label": "Crystal Shrine · 冰晶与可读性",
+      "topic": "冰晶与植被",
+      "metadata": "Guy AKADET · UE5／Lumen · 作者作品 · 2026-03-20（北京时间）原文发布",
+      "summary": "作者独立搭建可游玩的冰晶 Boss 场景，并制作冰材质与晶体 Shader。Lumen 下的冷色布景可用于研究冰晶亮边怎样凸显活动区域。",
+      "value": "先在场景里放一个暗色角色和一个亮色目标，用预期战斗距离调节晶体高光和整体曝光，检查人物会不会和背景混在一起。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/Zly5lZ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者冰晶圣殿的实时成品。",
+          "source": "https://www.artstation.com/artwork/Zly5lZ",
+          "src": "content/monthly/2026-04/6a65b40a82bc89c4.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Banyan Tree｜让榕树皮上的苔藓与地衣分层生长",
+      "label": "榕树 · 树皮、苔藓与地衣",
+      "topic": "冰晶与植被",
+      "metadata": "Aadil Sharif · SpeedTree／Unreal Engine · 作者拆解 · 2026-03-26（北京时间）拆解发布",
+      "summary": "叶簇采用全几何方案以适配 Nanite，树皮、苔藓与地衣由分层 Shader 表现。作者同时展示主角树和用于控制成本的优化版本。",
+      "value": "拿一段分叉的树干，先在灰底上检查苔藓、地衣的覆盖位置与尺度，再在两种距离比较主角网格与优化网格。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/EzB4gN"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者制作的榕树与其表面分层。",
+          "source": "https://www.artstation.com/artwork/EzB4gN",
+          "src": "content/monthly/2026-04/f5ff458a547c6906.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Fake Translucent Ice｜用不透明材质表现物体冻在冰里",
+      "label": "冰封恐龙 · 伪半透明",
+      "topic": "冰晶与植被",
+      "metadata": "Claire Monaghan · 实时材质效果 · 作者作品 · 2026-03-27（北京时间）原文发布",
+      "summary": "作者展示用不透明材质伪造半透明冰体，画面中恐龙看起来被包在冰网格内部。重点是外壳高光、冰层颜色与内物剪影能否在同一角度成立。",
+      "value": "把同一个物件分别放进三种厚度的冰块，改变视点并检查遮挡关系。进入大角度时重点核对内物剪影是否出现浮贴感。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/98Wwba"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的冰封恐龙材质演示。",
+          "source": "https://www.artstation.com/artwork/98Wwba",
+          "src": "content/monthly/2026-04/7125babbe103e723.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Azulejo Tiles｜在 UE 按方向控制每片瓷砖的裂损",
+      "label": "Azulejo · 可控釉面破损",
+      "topic": "材质叠层与磨损",
+      "metadata": "Oday Abuzaeed · Designer／UE · 作者进阶拆解 · 2026-04-04 02:50（北京时间）原文发布",
+      "summary": "作者从高度图开始，在 Designer 用 Flood Fill 和渐变编码砖片的 X、Y 位置。UE 根据方向生成损伤遮罩，驱动多个贴图状态之间的混合，再单独调整釉面粗糙度。",
+      "value": "先用四片测试砖验证左右两侧的损伤分布，转动方向参数让崩边跟着变化，再切掠射灯光检查新旧状态反光差别。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/ceramic-azulejo-tiles/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者拍摄的蓝白瓷砖纹样与边缘磨损。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/04/oday-abuzaeed-tbrender-main-camera-1.jpg",
+          "src": "content/monthly/2026-04/2d263a4eac2f4664.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "程序化木屋｜将 HDA 数据接到引擎里的分层木材",
+      "label": "程序化木屋 · 木材和污迹",
+      "topic": "材质叠层与磨损",
+      "metadata": "ARGO 3D · Houdini HDA／UE5 · 作者案例 · 2026-04-08 11:58（北京时间）原文发布",
+      "summary": "作者在 UE 中用 Layered Materials 非破坏地控制木材种类、涂层和风化。磨损、颜色变体和积尘受世界空间影响，模型和材质参数由 HDA 对齐。",
+      "value": "用同一 HDA 生成两栋比例不同的房屋，只改木材层和坡度遮罩。看门框、横板和墙根有没有不必要的跨件重复。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=byQUuQx-tVU"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的木条材质、屋面模块与调参界面。",
+          "source": "https://i.ytimg.com/vi/byQUuQx-tVU/maxresdefault.jpg",
+          "src": "content/monthly/2026-04/9b00381adc1aa924.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Fisherman’s Sword｜让风格化道具表面的手绘细节顺着造型走",
+      "label": "Fisherman’s Sword · 手绘材质",
+      "topic": "材质叠层与磨损",
+      "metadata": "Anca Batica · Substance Painter／Marmoset · 作者拆解 · 2026-04-12 17:50（北京时间）拆解发布",
+      "summary": "作者从形状和表面参考出发，在 ZBrush 组织表现细节，再用 Painter 做手绘材质。最终用边缘灯突出关键区域，适合对照成品亮点与手绘细节的位置。",
+      "value": "只挑一个带骨片和皮绳的局部，分别让明暗分区和高频笔触贴着造型走。换一次主光验证不同表面的边缘是否仍能区分。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/fishermans-sword/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的手绘道具材质和局部轮廓。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/04/00_thumb.jpg",
+          "src": "content/monthly/2026-04/81ca8fccc3654f2f.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Steppe Nomad｜把皮毛、羽毛与毡布放在同一角色里验收",
+      "label": "Steppe Nomad · 服饰与纤维",
+      "topic": "角色衣料与毛发",
+      "metadata": "Hee-mang Park · ZBrush／Painter／UE5 · 作者拆解 · 2026-03-20 15:23（北京时间）拆解发布",
+      "summary": "作者从高原服饰参考中提炼多层衣料、毛发与羽毛，使用独立纹理集控制皮肤、毛发和纤维区域。在 UE5 实时呈现后，可以对照相近颜色的物料怎样依靠高光与剪影维持差异。",
+      "value": "先用灰色布光看整件服装的形体，再给皮、布和毛设置不同粗糙度与明暗。用近景和半身镜头两次核对色彩与光泽是否过于相似。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/steppe-nomad/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的高原游牧角色与分层服装。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/03/1-1.jpg",
+          "src": "content/monthly/2026-04/ac48db8786054ef7.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Monster Fur｜从 Blender Groom 到 UE 的轮廓与密度",
+      "label": "毛绒怪物 · Groom 与密度",
+      "topic": "角色衣料与毛发",
+      "metadata": "Stephan Rüb · Blender／UE5 · 中级教程 · 2026-03-25 23:00（北京时间）拆解发布",
+      "summary": "作者以音乐视频中的怪物为例，从 Blender 毛发梳理、Alembic 导出讲到 UE5 中的 Groom 绑定与渲染。也说明怎样在维持可信轮廓时控制毛发数量。",
+      "value": "分别在轮廓区和躯干平面比较高低两种密度，调相同的边缘光。先记录哪处影响剪影，再决定哪些区域需要保留更多发丝。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=B-i_R6P3_Gs"
+        }
+      ],
+      "images": [
+        {
+          "caption": "教程的怪物角色在添加绒毛前后对照。",
+          "source": "https://i.ytimg.com/vi/B-i_R6P3_Gs/maxresdefault.jpg",
+          "src": "content/monthly/2026-04/ce39f7f47a5052a6.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Unity Metaball｜让独立粒子融成连续液面",
+      "label": "Unity · Metaball 液体",
+      "topic": "实时表面效果",
+      "metadata": "Sasquatch B Studios · Unity Render Feature／Shader Graph · 中级教程 · 2026-03-16 20:01（北京时间）拆解发布",
+      "summary": "作者用 Render Feature 和 Shader Graph 展示粒子在画面上融合成液体或黏液形状的效果。可以先控制融合后的轮廓与接触比例，再做水或者黏液的风格色。",
+      "value": "用两个圆体慢慢接近和分离，逐档测试融合范围。优先让接触瞬间连续成形，再放到复杂背景里核对轮廓。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=Z6o-rTDLJh0"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的连续 Metaball 液面示意。",
+          "source": "https://i.ytimg.com/vi/Z6o-rTDLJh0/maxresdefault.jpg",
+          "src": "content/monthly/2026-04/5c7618422621dba8.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "IlluGen 实时特效案例｜在同一流程产出贴图、网格和 Niagara 输入",
+      "label": "IlluGen · 实时特效资产",
+      "topic": "实时表面效果",
+      "metadata": "Fenix · JangaFX Elemental Suite／UE5 · 社区制作记录 · 2026-04-06 19:43（北京时间）原文发布",
+      "summary": "作者记录团队用 EmberGen、IlluGen 和 LiquiGen 生产不同的特效纹理、网格与 Niagara 资产，并分享 IlluGen 入门入口。文章说明该团队迭代和交接上的收益，未给出统一的性能测试。",
+      "value": "用一个旋涡或冲击贴图做小规模对照，记录重做纹理、替换网格、进引擎调色各花多少力气，并保留原始工程验证可编辑性。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/illugen-in-a-live-aaa-pipeline-textures-meshes-niagara-systems-in-one-workflow/30729"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者贴出的可用于实时材质与 Niagara 的效果资产示例。",
+          "source": "https://realtimevfx.com/uploads/default/optimized/3X/f/5/f5244fc6e9a46b6d4505c31418e6ceef6a692844_2_690x371.jpeg",
+          "src": "content/monthly/2026-04/3a1be7ed7b0f0fd4.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "最方便迁移的办法是把主形与状态变化分开。瓷砖以位置数据找损伤方向，榕树用覆盖层表达苔藓与地衣，毛发先按轮廓需要分配密度。各自用一个样件和两个观察距离验证，能让细节和可编辑性同时保留下来。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "本期查阅了既有 ArtStation 作品记录、Games Artist 作者拆解、YouTube 和 Real Time VFX。X 部分历史搜索遇到限流，Pinterest 没有核实到本期原作。ArtStation 部分历史详情本次受限，对应条目沿用了此前核实的日期和本地图片。",
+      "sources": []
+    }
+  ]
+}

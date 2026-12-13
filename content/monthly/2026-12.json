@@ -1,0 +1,404 @@
+{
+  "month": "2026-12",
+  "title": "12 月材质与渲染月报",
+  "start": "2026-12-01",
+  "end": "2026-12-13",
+  "intro": "扩查 X、Pinterest、YouTube 和实时特效社区后，本期精选 12 个材质案例。首发和拆解日期分别标注。看图时可以留意光源转向后哪些细节会变，镜头拉远后哪些特征还在，以及哪些参数值得交给美术单独控制。",
+  "cover": "content/monthly/2026-12/e05bc2b111ecc3e3.webp",
+  "gallery": "content/monthly/2026-12/b35be3f45934029a.webp",
+  "recommendations": [
+    {
+      "title": "Mouth 的实时手绘角色材质",
+      "reason": "成品和节点图可以对照，适合研究材质如何保住笔触，同时接收灯光和投影。",
+      "itemId": "01"
+    },
+    {
+      "title": "Paper Ocean 的纸雕海景",
+      "reason": "层层纸边、剪影和蓝色递进就能建立水下空间，适合参考插画式场景怎么减少表面噪声。",
+      "itemId": "05"
+    },
+    {
+      "title": "Cliffside Beach 的海崖叠层",
+      "reason": "有完整场景和遮罩前后对比，能看出同一套岩石如何随着摆放位置和表面条件产生变化。",
+      "itemId": "03"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Mouth｜手绘笔触在换光后仍能读出来",
+      "label": "Mouth · 手绘受光",
+      "topic": "角色着色",
+      "metadata": "Andres Castañeda · 12 月 2 日首发 · Unreal Engine 5 · 带节点图",
+      "summary": "牙齿、红色肉面和灰蓝外皮保持各自的画笔质感。作者让材质参与实时受光与投影，再叠加 MatCap、假轮廓光和描边。",
+      "value": "固定曝光，对同一个头雕轮流打正光与侧逆光。先关掉 MatCap 和假轮廓光看贴图与阴影，再逐层恢复，检查高光有没有盖住关键笔触。",
+      "sources": [
+        {
+          "label": "作品原帖",
+          "url": "https://www.artstation.com/artwork/vDR5Aa"
+        }
+      ],
+      "images": [
+        {
+          "caption": "成品中牙齿、肉面与外皮的笔触和边缘。",
+          "source": "https://cdnb.artstation.com/p/assets/images/images/104/486/281/large/andres-castaneda-mouthdemon-main.webp?1796129667",
+          "src": "content/monthly/2026-12/4c85decc4ae30e30.webp"
+        },
+        {
+          "caption": "作者公布的 UE 材质图，可对照节点组与材质球效果。",
+          "source": "https://cdna.artstation.com/p/assets/images/images/104/486/634/large/andres-castaneda-unrealenginematerialgraph.jpg?1796130640",
+          "src": "content/monthly/2026-12/e2e9db385cbf72fc.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Blender Eevee 逐灯 Toon｜硬主光和柔补光各自可调",
+      "label": "Eevee · 逐灯 Toon",
+      "topic": "角色着色",
+      "metadata": "SouthernShotty · 12 月 6 日 · Blender 5.3 Eevee · 入门到中级",
+      "summary": "作者在 X 发布效果演示，并在完整教程中用 Light Evaluation 和 Light Accumulation 等节点给每盏灯独立设定阴影软硬，还能往单路灯光里叠网点或笔触。同一角色既可以维持清楚的主光色块，也可以在另一侧保留柔和过渡。",
+      "value": "同一个头雕搭硬主光和柔补光，只给其中一路叠网点。和 Mouth 并看，可以对照逐灯着色和在实时受光上叠加风格化补光的区别。",
+      "sources": [
+        {
+          "label": "X 作者原帖",
+          "url": "https://x.com/SouthernShotty/status/2129251955499536773"
+        },
+        {
+          "label": "完整教程",
+          "url": "https://www.youtube.com/watch?v=JHPXzxubWag"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 X 发布的 Eevee 着色演示封面。",
+          "source": "https://pbs.twimg.com/amplify_video_thumb/2129242941700841472/img/Qxb9AnWCZHHzI9XO?format=webp&name=large",
+          "src": "content/monthly/2026-12/919bb1df9cd5d0ea.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Cliffside Beach｜给岩块的边缘、裂缝和苔藓分层",
+      "label": "Cliffside Beach · 海崖叠层",
+      "topic": "场景表面",
+      "metadata": "Siarra Garza · 11 月 21 日作品首发，12 月 8 日作者拆解 · UE5／Substance",
+      "summary": "作者在 Painter 打包曲率、AO 和厚度，再用这些信息控制边缘、裂缝与裸岩的材质变化。苔藓有基于世界位置的控制，复制岩块时还会更换宏观法线，减少大轮廓相同带来的重复感。",
+      "value": "摆三块同模岩石，分别比较只用基础纹理、叠宏观法线、再加入局部苔藓三种状态。先在远景检查重复，再走近判断裂缝和边缘细节是否仍自然。",
+      "sources": [
+        {
+          "label": "作品原帖",
+          "url": "https://www.artstation.com/artwork/Z0P8Qx"
+        },
+        {
+          "label": "作者拆解",
+          "url": "https://gamesartist.co.uk/cliffside-beach/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "海崖成品，岩壁大轮廓在雾里依然有层次。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-mainshot.jpg",
+          "src": "content/monthly/2026-12/7d74347e4455e98f.webp"
+        },
+        {
+          "caption": "原文提供的 RGB 遮罩混合前后对照。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/12/before-vs-after-RGB-mask-blends.png",
+          "src": "content/monthly/2026-12/7df74c4226891639.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "《双城之战》风格环境｜让笔触密度随场景远近变化",
+      "label": "《双城之战》风格环境",
+      "topic": "场景表面",
+      "metadata": "Juyeon Lee · 12 月 11 日作者采访 · Unreal Engine",
+      "summary": "作者从 PBR 贴图出发，在 Photoshop 手绘 diffuse 的笔触和明暗形状，再用细节法线补足前景石面。中远景逐步压低材质对比和细节密度，植被则用色相和分阶受光维持插画轮廓。",
+      "value": "近景给笔触，远景给色块。用相同岩石做三种细节密度，固定构图对照白天和傍晚，看看哪些画进去的暗部会和实时阴影叠得过重。",
+      "sources": [
+        {
+          "label": "作者采访",
+          "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine"
+        }
+      ],
+      "images": [
+        {
+          "caption": "拆解中的日间场景，可对照近处岩面与远处建筑的细节密度。",
+          "source": "https://cdn.80.lv/api/upload/meta/51407/images/6b1bfb3c6ac7e/contain_1200x630.jpg",
+          "src": "content/monthly/2026-12/35c00315a98f5d3c.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Paper Ocean｜用纸层剪影做水下纵深",
+      "label": "Paper Ocean · 纸雕海景",
+      "topic": "场景表面",
+      "metadata": "Sydney Saphira · 12 月 5 日作者演示 · Substance Designer → Unreal Engine 5",
+      "summary": "作者把一组 Designer 材质放入 UE5 做成循环动画。画面把海草、珊瑚与游鱼排成层层纸雕，亮色薄边与蓝色层级一起指向深处。视频确认了作者的制作与渲染流程，分层和色彩取舍可从成片观察。",
+      "value": "用三层纸片和两组蓝色先拼出一幅海景。让中间一层缓慢移动，检查远近层的速度差和边缘亮度能否同时讲清空间。",
+      "sources": [
+        {
+          "label": "作者视频",
+          "url": "https://www.youtube.com/watch?v=pzXCk39n3mo"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示封面，展示不同纸层的剪影和水下色彩。",
+          "source": "https://i.ytimg.com/vi/pzXCk39n3mo/maxresdefault.jpg",
+          "src": "content/monthly/2026-12/b65799b56a69eb9f.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Flooded Willows｜让静水在接触物体时有反应",
+      "label": "Flooded Willows · 交界泡沫",
+      "topic": "水面与湿润",
+      "metadata": "Karyna Trychyk · 12 月 10 日拆解发布 · Unreal Engine · 带参数对照",
+      "summary": "场景用可叠加的材质函数和 PCG 组织静水表现。图中把接触泡沫的宽度、边缘软硬和纹理平铺分开演示，让静态水面在树根或漂浮物附近也有交界变化。",
+      "value": "同一浅水面放圆石和树干，分别调泡沫宽度与纹理尺度。先看接触轮廓是否贴住几何，再决定是否需要额外漂浮物与湿边。",
+      "sources": [
+        {
+          "label": "作者拆解",
+          "url": "https://www.artstation.com/artwork/b0VRNm"
+        },
+        {
+          "label": "场景原帖",
+          "url": "https://www.artstation.com/artwork/Wdlrmy"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的泡沫与漂浮物拆解板，左侧为不同参数下的接触效果。",
+          "source": "https://cdna.artstation.com/p/assets/images/images/104/742/960/large/karyna-trychyk-foam-breakdown.jpg?1796894263",
+          "src": "content/monthly/2026-12/cc0efb6011ac2ec4.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Drippy｜用几何做前景雨滴，用贴图接管湿痕",
+      "label": "Drippy · 雨夜水滴",
+      "topic": "水面与湿润",
+      "metadata": "Cornelius Dämmrich · 12 月 3 日作者演示 · Blender、Cinema 4D、Houdini",
+      "summary": "工具在表面生成流动、汇合和悬挂的水滴，并提供几何以及按 UV 烘出的湿润度、法线、高度和遮罩。金属、皮肤或玻璃表面的水滴，可以按景别决定保留多少真实轮廓。",
+      "value": "用同一组雨夜侧光分别测连续湿膜、贴图水滴和几何水滴。先看掠射高光和轮廓，再决定哪一层值得留给近景。",
+      "sources": [
+        {
+          "label": "作者演示",
+          "url": "https://www.youtube.com/watch?v=kbJEhgwPKgo"
+        },
+        {
+          "label": "工具文档",
+          "url": "https://corneliusdammrich.gumroad.com/l/drippy"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的雨夜示例，水滴在冷暖侧光下有不同的高光。",
+          "source": "https://public-files.gumroad.com/lo0dz918ef920qj0e77q0tkwthhj",
+          "src": "content/monthly/2026-12/07d22638a6d8afa0.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Elie Paquiet 的两种岩石｜圆钝海岸岩与有方向的红峡谷岩",
+      "label": "红峡谷岩 · 程序化层理",
+      "topic": "程序化表面与硬表面",
+      "metadata": "Elie Paquiet · 12 月 2 日、12 月 9 日首发 · Substance Designer → Unreal Engine",
+      "summary": "作者用全程序化材质分别制作海岸岩与红峡谷岩。成品可对照海岸岩的暗色凹坑和较圆的侵蚀外观，以及红峡谷岩偏暖的色带和清楚的斜向层理。原帖确认制作工具，视觉拆分来自成品观察。",
+      "value": "先用灰材质只看凹坑和层理的尺度、方向与间距，再添加色带。最后转动同一盏面光，验证两种岩性在灰度下还能否区分。",
+      "sources": [
+        {
+          "label": "海岸岩原帖",
+          "url": "https://www.artstation.com/artwork/o0xDoz"
+        },
+        {
+          "label": "红峡谷岩原帖",
+          "url": "https://www.artstation.com/artwork/JwDkkm"
+        }
+      ],
+      "images": [
+        {
+          "caption": "海岸岩材质球，表面呈暗色凹坑与较平滑的磨蚀边缘。",
+          "source": "https://cdna.artstation.com/p/assets/covers/images/104/373/892/large/elie-paquiet-elie-paquiet-00-thumbnail.jpg?1795722381",
+          "src": "content/monthly/2026-12/c0c19d75f717c9d9.webp"
+        },
+        {
+          "caption": "红峡谷岩材质球，斜层随轮廓和高光连续展开。",
+          "source": "https://cdna.artstation.com/p/assets/covers/images/104/563/820/large/elie-paquiet-elie-paquiet-00-vignette.jpg?1796330904",
+          "src": "content/monthly/2026-12/3634af8bf008427a.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Alabaster｜让云状矿纹保持柔和",
+      "label": "Alabaster · 雪花石膏",
+      "topic": "程序化表面与硬表面",
+      "metadata": "Konrad Cempiel · 12 月 7 日作者拆解 · Substance 3D Designer · 中级",
+      "summary": "作者讲解了雪花石膏材质的程序化节点图，以及由纹理结构走到最终外观的选择。画面里大块灰白像云一样在石面内过渡，和同栏岩石强调表层裂缝、层理的做法形成一组观察样本。",
+      "value": "先分离大尺度云纹和小尺度表面噪声。再用正光、背光对照，决定哪些纹理留给颜色，哪些进入高度或粗糙度。适合做矿物、石雕和半透装饰的材质练习。",
+      "sources": [
+        {
+          "label": "作者拆解",
+          "url": "https://www.youtube.com/watch?v=jF4JMjQtKYc"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的材质演示帧，可看灰白的云状纹理与掠射高光。",
+          "source": "https://i.ytimg.com/vi/jF4JMjQtKYc/hq3.jpg",
+          "src": "content/monthly/2026-12/8ece64e98279ab81.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Ford Focus Rally Martini｜让车漆继续发亮，同时读得到磨损",
+      "label": "Ford Focus · 车漆与磨损",
+      "topic": "程序化表面与硬表面",
+      "metadata": "Oskar Trochimowicz · 12 月 5 日作者拆解 · Substance Painter／Marmoset Toolbag 5",
+      "summary": "作者先做车漆底层的颜色、粗糙度和边缘变化，再把涂装路线、标识贴花、AO 积尘和车身下沿的渐变浮尘分开处理。渲染时为镜头分别配置灯光，利用掠射高光检查划痕和粗糙度。",
+      "value": "先用同一条带状高光检查干净车漆，再分别开启划痕、积尘和下沿浮尘。能保持涂装连续、又能看出使用痕迹，就有了一套可复用的道具验收条件。",
+      "sources": [
+        {
+          "label": "作者拆解",
+          "url": "https://gamesartist.co.uk/ford-focus-rally-martini/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "拉力赛车漆成品，车身上缘仍有完整反光，下沿留有磨损变化。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/12/Article_Render01.jpg",
+          "src": "content/monthly/2026-12/186cf69cf64c36cc.webp"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Wobble Potion｜用可倾斜的液面让玻璃瓶看起来有重量",
+      "label": "Wobble Potion · 倾斜液面",
+      "topic": "透明介质与卡面特效",
+      "metadata": "salamis52 · 12 月 8 日作者拆解 · Unreal Engine 5 · 中级",
+      "summary": "作者用玻璃外壳和独立液芯呈现瓶中液体，材质里的倾斜裁切平面控制液位和液面方向，Blueprint 提供运动输入。演示也拆了怎样分别调折射玻璃、泡沫边和上升气泡。",
+      "value": "先只做一只玻璃瓶和一个可倾斜的液面，给瓶子做一次急停。看液面方向、回摆幅度和玻璃折射能否在简单场景里读清，再加发光和气泡。",
+      "sources": [
+        {
+          "label": "作者视频",
+          "url": "https://www.youtube.com/watch?v=dPcrXOcs7RI"
+        },
+        {
+          "label": "作者 Fab 文档",
+          "url": "https://www.fab.com/listings/965fc431-ecf0-4491-ae22-8d3a8cfdf98f"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 Fab 展示的不同药水，画面可对照瓶身和倾斜液面。",
+          "source": "https://media.fab.com/image_previews/gallery_images/ddc83833-0831-4aaf-9ecb-374a100dde0e/c5651b60-54d5-43c7-b9fa-d4772c852b5d.jpg",
+          "src": "content/monthly/2026-12/ab862bd9d5f77c44.webp"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "TCG VFX｜让卡片像一扇有深度的窗",
+      "label": "TCG VFX · 卡面纵深",
+      "topic": "透明介质与卡面特效",
+      "metadata": "Rose Capelletti · 12 月 7 日首发 · Unreal Engine · 概念演示",
+      "summary": "作者用 Stencil 把三维动画裁在卡面范围内，再让粒子、发光和时间节奏传达卡牌稀有度。画面同时有卡框、卡内纵深和卡外爆发，可以分别观察三层的遮挡关系。",
+      "value": "先用移动平面与单个粒子发射器验证卡内裁切，再测试不同卡面尺寸与多卡重叠。高亮特效开启时，卡框冷暖和卡牌轮廓还应容易识别。",
+      "sources": [
+        {
+          "label": "作品原帖",
+          "url": "https://www.artstation.com/artwork/JwDgoz"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原帖展示的卡牌和外围发光，适合回看动图中的出场节奏。",
+          "source": "https://cdnb.artstation.com/p/assets/images/images/104/544/035/large/rose-capelletti-highresscreenshot00002.jpg?1796285663",
+          "src": "content/monthly/2026-12/e4fd18b06a897390.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "手绘着色需要换光验收。 角色的假轮廓光和场景贴图里的手绘明暗都能保住风格。用转台或昼夜两组光照，尽早发现在暗处被压掉的笔触和重复叠加的阴影。",
+      "sources": [
+        {
+          "label": "Mouth",
+          "url": "https://www.artstation.com/artwork/vDR5Aa"
+        },
+        {
+          "label": "Juyeon Lee",
+          "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine"
+        }
+      ]
+    },
+    {
+      "text": "按镜头距离分配表面细节。 海崖远看靠轮廓和大尺度变化，近看才需要裂缝遮罩。雨滴在特写中需要几何轮廓，中远景可以把主要湿润变化交给贴图。",
+      "sources": [
+        {
+          "label": "Cliffside Beach",
+          "url": "https://gamesartist.co.uk/cliffside-beach/"
+        },
+        {
+          "label": "Drippy",
+          "url": "https://corneliusdammrich.gumroad.com/l/drippy"
+        }
+      ]
+    },
+    {
+      "text": "最容易复用的是能单独验收的控制。 交界泡沫可以单独调宽度和软硬，车漆可以单独调粗糙度与浮尘。做原型时先固定镜头和灯光，每次只改一个量，保存一张前后对照。",
+      "sources": [
+        {
+          "label": "Flooded Willows",
+          "url": "https://www.artstation.com/artwork/b0VRNm"
+        },
+        {
+          "label": "Ford Focus",
+          "url": "https://gamesartist.co.uk/ford-focus-rally-martini/"
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "text": "检索范围。 抽查了 ArtStation 公开 Trending 的 16 个分页，按北京日期筛选、按作品 ID 去重后有 770 个 12 月样本。另查了 X 公开创作者时间线与原帖、Pinterest 图钉出站链接、YouTube 近期视频、Real Time VFX 社区、作者博客和原创拆解。ArtStation 部分项目详情返回 403，可核对的项目使用公开作者描述和原帖配图。卡牌沿用此前核实的原帖记录，本期再次检查了配图。  ·  · 此前 ArtStation 月报",
+      "sources": [
+        {
+          "label": "ArtStation 样本入口",
+          "url": "https://www.artstation.com/projects.json?page=1&sorting=trending&dimension=all&per_page=50"
+        },
+        {
+          "label": "Real Time VFX",
+          "url": "https://realtimevfx.com/"
+        }
+      ]
+    },
+    {
+      "text": "Pinterest 查到的线索。 角色皮肤图钉追到 2016 年的作者视频，UE 自定义材质表达式图钉追到 2024 年的教程，水晶图钉标注的更新时间为 2021 年，指向的作品页本次访问受限。这批图钉没有可核实的 12 月新作进入正文。  ·",
+      "sources": [
+        {
+          "label": "皮肤图钉对应原视频",
+          "url": "https://www.youtube.com/watch?v=5DrB8Xv8-_Q"
+        },
+        {
+          "label": "材质表达式图钉对应原视频",
+          "url": "https://www.youtube.com/watch?v=MJdLX1Zvmek"
+        },
+        {
+          "label": "水晶图钉",
+          "url": "https://www.pinterest.com/pin/515451119859107032/"
+        }
+      ]
+    }
+  ]
+}

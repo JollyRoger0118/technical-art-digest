@@ -16,11 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Validate monthly issues
+        run: node tools/sync-monthly.mjs --check
       - name: Prepare static files
         run: |
           mkdir -p dist/content
-          cp index.html issue.html styles.css app.js dist/
+          cp index.html issue.html monthly.html styles.css app.js monthly.js dist/
           cp content/issues.json dist/content/
+          cp -r content/monthly dist/content/
           touch dist/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

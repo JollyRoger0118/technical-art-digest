@@ -1,0 +1,264 @@
+{
+  "month": "2026-05",
+  "title": "5 月材质与渲染月报",
+  "start": "2026-04-15",
+  "end": "2026-05-14",
+  "intro": "本期围绕三种容易拉开画面质量的表面控制展开：让手绘场景共用材质，让玻璃与冰保留内部深度，以及让车漆与刺绣在换光时维持各自的反射特征。",
+  "cover": "content/monthly/2026-05/692e12a8c4a00c95.webp",
+  "gallery": "content/monthly/2026-05/c922bbcd30d0bba0.webp",
+  "recommendations": [
+    {
+      "title": "Glass Block · 砖内伪深度",
+      "reason": "用立方体贴图模拟玻璃砖背面的空间，适合大量重复窗砖。",
+      "itemId": "08"
+    },
+    {
+      "title": "Substance Designer · 刺绣",
+      "reason": "针脚路径可从遮罩重建，也能手工接管复杂线段。",
+      "itemId": "06"
+    },
+    {
+      "title": "Scarlet Pocket · 红色门户",
+      "reason": "红门、近处受光和外围暗色植被共同指向场景焦点。",
+      "itemId": "03"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Ember Sanctum｜让火光突出岩体与石路层次",
+      "label": "Ember Sanctum · 岩体与火光",
+      "topic": "场景表面与光照",
+      "metadata": "Safal Uplavikar · Houdini／Solaris／Karma · 作者案例 · 2026-04-22（北京时间）原文发布",
+      "summary": "作者用 VDB 塑形，用自建步道与铺石 HDA 组装场景，最后在 Solaris 和 Karma 渲染。画面适合看火光下的岩体大形、人工石路与前景暗面怎么分开。",
+      "value": "用一盏局部暖光和固定曝光对照粗轮廓与密集石材细节。先确保出口和路面形状在暗处仍能读，再补近景噪声。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/WXAwZE"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作品中用于对照火光、石材和空间深度的场景图。",
+          "source": "https://www.artstation.com/artwork/WXAwZE",
+          "src": "content/monthly/2026-05/047fb861171742e9.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Abandoned Dacha｜用环境遮罩给同一套房屋做不同老化",
+      "label": "Abandoned Dacha · 旧墙遮罩",
+      "topic": "场景表面与光照",
+      "metadata": "Stanislav Petrushin · UE5／Lumen · 作者拆解 · 2026-04-29（北京时间）拆解发布",
+      "summary": "作者描述了灰尘、灰烬与剥落墙纸的环境遮罩，以及三到四层材质的混合。原游戏用模块库组合多种房屋，配图来自作者用更高材质规格和 Lumen 重做的展示版本。",
+      "value": "拿两块同模墙板分别加积尘、纸面露底，并切换室内外光源。观察遮罩跟随几何还是世界位置，以及在哪些镜头首先露出重复。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/8BAOPE"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 UE5 重新布光呈现的废弃乡间建筑。",
+          "source": "https://www.artstation.com/artwork/8BAOPE",
+          "src": "content/monthly/2026-05/02bf4331eee352d8.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Scarlet Pocket｜把传送门的红光做成场景定位点",
+      "label": "Scarlet Pocket · 红色门户",
+      "topic": "场景表面与光照",
+      "metadata": "Peter Dimitrov · Blender／UE5 · 作者作品 · 2026-05-03（北京时间）原文发布",
+      "summary": "作者 4 月 20 日的制作日志用有立体起伏的蛇形金边取代平绘饰边，并做出不同长度的变体来框住入口。5 月 3 日的成品中，亮红门体、邻近晶体和外围暗色植被共同指向入口。",
+      "value": "先用大幅红色发光面和低饱和背景搭风格稿，分别切换门体自发光与附近补光。缩到缩略图大小，确认第一眼仍能找到入口。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/XJmvm0"
+        },
+        {
+          "label": "作者制作日志",
+          "url": "https://petedimitrovart.com/p/create-a-3d-portal-diorama-ue5/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的红色传送门与周边环境。",
+          "source": "https://www.artstation.com/artwork/XJmvm0",
+          "src": "content/monthly/2026-05/1a11606eec8a182b.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Whispy Medieval House｜让木、瓦和苔藓共用一套手绘语言",
+      "label": "中世纪小屋 · RGBA 材质混合",
+      "topic": "场景表面与光照",
+      "metadata": "Josephine Svärd · UE／Substance · 作者拆解 · 2026-05-03 15:26（北京时间）拆解发布",
+      "summary": "作者先烘 Trim Sheet 与平铺贴图，用程序遮罩取得基础明暗，再手绘关键边缘。UE 材质层读取 RGBA splat map 来安排不同的覆盖效果。",
+      "value": "先用灰度检查木板、瓦片和基座的明暗关系。把苔藓作为独立通道分布在两套模块上，对照接缝处是否连续。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/whispy-medieval-house/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者作品中的小屋表面叠层和整体照明。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/05/Medieval-House.jpg",
+          "src": "content/monthly/2026-05/f3e666347566a031.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Arcane 风格角色｜从雕刻表面过渡到动画镜头",
+      "label": "Arcane 风格 · 角色 LookDev",
+      "topic": "角色表面与织物",
+      "metadata": "J Hill · ZBrush／Blender · 制作分享 · 2026-05-06 21:45（北京时间）原文发布",
+      "summary": "作者用 ZBrush 制作风格化角色，接着在 Blender 里完成动画镜头。作为 LookDev 案例，适合对照同一脸部在转头和侧光下的色块、笔触和轮廓。",
+      "value": "先给头部做一段短转台，锁定背景和曝光，比较静帧与活动时哪些笔触会消失，哪些面部边缘应在贴图阶段保留。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=n25NSsKLfoA"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者视频展示的风格化角色。",
+          "source": "https://i.ytimg.com/vi/n25NSsKLfoA/maxresdefault.jpg",
+          "src": "content/monthly/2026-05/c0138632a64dab8e.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "程序化刺绣｜把文字和图案转换成有方向的针脚",
+      "label": "Substance Designer · 刺绣",
+      "topic": "角色表面与织物",
+      "metadata": "Sydney Saphira · Substance Designer · 入门教程 · 2026-04-25 02:00（北京时间）拆解发布",
+      "summary": "作者把字形和自定义图案做成面料刺绣，在自动 Mask to Paths 与手工样条之间选择。该过程允许图案和针脚方向独立调整，便于复用到不同面料。",
+      "value": "选一组带急转弯的字母，比较自动路径和手工样条在转角处的针脚密度，再换侧光检查丝线方向。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=6qEWl4eHTOE"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者示例中的针脚、图形和毛衣面料。",
+          "source": "https://i.ytimg.com/vi/6qEWl4eHTOE/maxresdefault.jpg",
+          "src": "content/monthly/2026-05/993024591140166f.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "移动端车漆｜把颗粒、环境反射和 Fresnel 分层",
+      "label": "Unity URP · 移动车漆",
+      "topic": "透明介质与表面反射",
+      "metadata": "Peter Hann · Unity 6 URP／Amplify Shader Editor · 作者实验 · 2026-04-16 05:26（北京时间）原文发布",
+      "summary": "作者把漆面颗粒、立方反射贴图、Fresnel 与可选底色接进同一个移动端 Carpaint Shader。可观察正视时的涂装色与斜视时的亮边怎样各自保留。",
+      "value": "先关掉颗粒只看底色和反射，再在运动镜头中逐步加入颗粒，检查远景是否产生闪烁。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=_3b866OzfRg"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的 Unity URP 车身反射演示。",
+          "source": "https://i.ytimg.com/vi/_3b866OzfRg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGcgZyhnMA8=&rs=AOn4CLABvzoNBrzM01onggiiLJzNkzK0vg",
+          "src": "content/monthly/2026-05/37ed8a29ba725104.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Glass Block｜用立方反射采样给玻璃砖做透视深度",
+      "label": "Glass Block · 砖内伪深度",
+      "topic": "透明介质与表面反射",
+      "metadata": "Mihai Adrian Dragan · UE5／Substance Designer · 进阶拆解 · 2026-04-21 13:58（北京时间）原文发布",
+      "summary": "作者用法线扰动视线向量，分别采样砖块侧壁、背面与遮罩的 Texture Cube，给玻璃砖制造透视和扭曲。砖缝和外缘从面内区域分离，避免位移延伸过去。",
+      "value": "做四块同材质玻璃砖，比较正视和掠射角。调不同扭曲强度，逐步检查砖内空间、砖缝边界与铺满一面墙后的重复。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/glass-block/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的玻璃砖与光线扭曲。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/04/thumbnail23.jpg",
+          "src": "content/monthly/2026-05/9c8e42cfcf18292b.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Substrate 冰湖｜分别调反光顶层与下方裂纹",
+      "label": "冰湖 · 透射与视差",
+      "topic": "透明介质与表面反射",
+      "metadata": "DigitalRealm · UE5.7 Substrate · 中级教程 · 2026-05-12 19:27（北京时间）拆解发布",
+      "summary": "演示把透明冰面和下方视差层分开，使用透射颜色、Mean Free Path、表面粗糙度与高度信息控制厚度感。裂隙和反光按各自的尺度组织。",
+      "value": "在一块小平面上对比关闭视差、打开视差和再加表面法线三版。低视角先判断反光是否像冰面，再观察内部图形的深度。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=l6lio6KyoxY"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原教程中的冰面与视差层案例。",
+          "source": "https://i.ytimg.com/vi/l6lio6KyoxY/maxresdefault.jpg",
+          "src": "content/monthly/2026-05/cc78c8af6462cd1f.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "粒子母材质｜单独调接触软化、纹理和背面颜色",
+      "label": "Unity VFX · 粒子母材质",
+      "topic": "透明介质与表面反射",
+      "metadata": "Denierux · Unity · 社区教学材质 · 2026-04-22 15:34（北京时间）原文发布",
+      "summary": "作者公开个人使用的 VFX 母材质，整合 Depth Fade、纹理偏移与旋转、正反面颜色以及自定义顶点数据。原帖明确这是练习用 Shader，适合单项理解和拆解。",
+      "value": "给一张粒子四边形添加正反两色与 Depth Fade，分别与平面及立体几何相交。确认接触软化和纹理运动可以独立调整。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/master-material-vfx-free-use-unity/30824"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在社区原帖中嵌入的环形效果演示封面。",
+          "source": "https://i.ytimg.com/vi/BmrJeTGBcJA/maxresdefault.jpg",
+          "src": "content/monthly/2026-05/d733b9ea05cae8e7.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "本期案例最可复用的办法是按观察角度验收材质。玻璃砖从正视到掠射要维持砖缝和内部深度，刺绣在侧光下才看得出针脚走向，车漆颗粒则需要在移动与远景下确认不会闪烁。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "本期回查了 ArtStation 合集、YouTube 作者视频、Real Time VFX、Games Artist 作者拆解及 X 检索结果。Pinterest 历史检索本轮未能核实原作。部分 ArtStation 页本次返回访问限制，对应日期和配图沿用此前核实的合集记录。",
+      "sources": []
+    }
+  ]
+}

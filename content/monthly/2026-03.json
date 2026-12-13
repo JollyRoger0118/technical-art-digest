@@ -1,0 +1,264 @@
+{
+  "month": "2026-03",
+  "title": "3 月材质与渲染月报",
+  "start": "2026-02-15",
+  "end": "2026-03-14",
+  "intro": "从植被叶簇和岸线到茅草屋顶、发束与海浪，本期选了能看出尺度控制的案例。草木的形状要在远处成立，细纹理和表面反射则要在靠近后发挥作用。",
+  "cover": "content/monthly/2026-03/2e1a64ad0e82a7df.webp",
+  "gallery": "content/monthly/2026-03/30a6e8a90051fd0d.webp",
+  "recommendations": [
+    {
+      "title": "Highguard · 叶簇与断裂",
+      "reason": "把树的破坏状态、叶簇遮罩与 Nanite 几何放在同一套预算里看。",
+      "itemId": "04"
+    },
+    {
+      "title": "PAR · 昼夜与海岸",
+      "reason": "树冠透射、地表融合和昼夜色可以分别测试，再接到同一视觉设定。",
+      "itemId": "03"
+    },
+    {
+      "title": "海浪 · 色相与密度",
+      "reason": "波浪的颜色、密度和边缘透明有明确的控制对象。",
+      "itemId": "09"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "卡通发束｜让绘制方向和模型分束保持一致",
+      "label": "Blender · 卡通发束与绘制",
+      "topic": "角色与表面细节",
+      "metadata": "Asuto · Blender／Ucupaint · 作者制作拆解 · 2026-02-24 18:59（北京时间）原文发布",
+      "summary": "作者从建模、Ucupaint 纹理绘制到网格优化说明一种卡通发束制作方法。样张可以对照发组的大形与表面笔触，观察颜色怎样支持转面。",
+      "value": "先做三束不同弯曲的头发，统一主高光形状，轮流改变视角。检查发组末端走向和绘制的高光是否连续。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=HGKYUWI44lQ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的卡通头发模型。",
+          "source": "https://i.ytimg.com/vi/HGKYUWI44lQ/maxresdefault.jpg",
+          "src": "content/monthly/2026-03/9f7ba5c8804df917.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Jumanji Board｜用真实旧物参考底材和凹槽积尘",
+      "label": "Jumanji · 旧棋盘与积尘",
+      "topic": "角色与表面细节",
+      "metadata": "Marie Boisnard · Substance Painter／道具制作 · 作者拆解 · 2026-02-21 16:01（北京时间）拆解发布",
+      "summary": "作者从古董市场采集参考，把较细划痕和凹槽裂纹留给纹理层，较大的造型仍由几何决定。棋盘最强的粗糙度变化放在容易积尘的裂缝和刻槽，部分遮罩从底色层复用。",
+      "value": "在棋盘一角先做三层底材、积尘和划痕，固定照明看每种表面的反光宽度，再在同样尺度上对比贴花与真实几何。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/jumanji-board/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者制作的棋盘与周边材质道具。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/02/marie-boisnard-10_thumb_ga.jpg",
+          "src": "content/monthly/2026-03/34bf2c587edc9cfb.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "PAR｜把昼夜色、树冠透射与靠岸波浪交给各自材质",
+      "label": "PAR · 昼夜与海岸",
+      "topic": "场景表面、植被与天空",
+      "metadata": "Viacheslav Gedich · Unreal Engine 5 · 作者技术美术整理 · 2026-02-25（北京时间）原文发布",
+      "summary": "作者公开了程序化太阳星空、树冠透射、海浪和地面融合等方法，还整理了远近变化时的分级描边。案例适合看同一视觉设定如何贯穿天空、植被和岸线。",
+      "value": "做一个包括树冠和岸边的样段，分别看白天、逆光与入夜后的轮廓。先让三处材质各自可验收，再测试全局调色会不会吃掉细节。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/1NJvLK"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在项目合集展示的 UE 场景。",
+          "source": "https://www.artstation.com/artwork/1NJvLK",
+          "src": "content/monthly/2026-03/2f6054627c549729.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Highguard｜让可破坏树木的叶簇参照 Nanite 几何成本",
+      "label": "Highguard · 叶簇与断裂",
+      "topic": "场景表面、植被与天空",
+      "metadata": "Jobye-Kyle Karmaker · Houdini／UE／Nanite · 作者拆解 · 2026-02-17（北京时间）拆解发布",
+      "summary": "树木用多个状态实现破坏，叶簇则用 Houdini 把透明图案切成可作为不透明几何的形状。作者还介绍了 Nanite 与阴影代理的分工，以及按树组复用来控制制作量。",
+      "value": "对同一个枝簇比较遮罩卡片和切割几何，在斜视角、逆光与断裂状态下检查轮廓。用代表性密度记录 overdraw 与几何成本。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/JrLOrn"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 Highguard 植被项目里展示的树组。",
+          "source": "https://www.artstation.com/artwork/JrLOrn",
+          "src": "content/monthly/2026-03/06f6251734123d86.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Dream Lake｜在地表材质里给大规模 PCG 明确分区",
+      "label": "Dream Lake · 草地与材质 ID",
+      "topic": "场景表面、植被与天空",
+      "metadata": "Xiaopeng Shen／Lucy · Gaea／UE5 PCG · 作者案例 · 2026-03-12（北京时间）原文发布",
+      "summary": "山体起伏来自 Gaea，高比例场景资产由 PCG 散布。作者用材质 ID 分开四张 PCG 图，植被与石块经过重新贴图，再用样条贴花整理最终的地面交界。",
+      "value": "先做含近岸、草坡和裸岩的地形样片，以材质 ID 控制不同覆盖规则。固定相机比较贴花开启前后的岸线连续性。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/x3gbvY"
+        }
+      ],
+      "images": [
+        {
+          "caption": "Dream Lake 原作的湖岸和远处地形。",
+          "source": "https://www.artstation.com/artwork/x3gbvY",
+          "src": "content/monthly/2026-03/93409e0f5654cfa1.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "GPU Infinite Grass｜给草地扩展 Terrain 与曲面遮罩",
+      "label": "Unity · GPU 草地遮罩",
+      "topic": "场景表面、植被与天空",
+      "metadata": "RED_SIM · Unity Terrain／实时植被 · X 版本记录 · 2026-02-25 01:27（北京时间）v1.1.0 更新",
+      "summary": "v1.1.0 增加 Unity Terrain 支持，改进 Surface Mask Shader 和表面配置，并允许在不同朝向的表面绘制草地。作者的样张可用于观察坡面、边缘和地形密度变化。",
+      "value": "做一段山坡与一段近竖直表面，用同一遮罩测试草的取向和边缘密度。记录草地稀疏处的地表融合与远景闪烁。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://x.com/RED_SIM/status/2026348251805262069"
+        },
+        {
+          "label": "作者产品页",
+          "url": "https://redsim.booth.pm/items/7997362"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 X 发布的版本演示图。",
+          "source": "https://pbs.twimg.com/media/HB8I2PiWIAI-bk-?format=webp&name=large",
+          "src": "content/monthly/2026-03/f82f1062d24a24a5.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "程序化茅草屋顶｜先控制铺设方向和层距",
+      "label": "Designer · 茅草屋顶",
+      "topic": "场景表面、植被与天空",
+      "metadata": "OONiel · Substance Designer · 中级节点分享 · 2026-03-06 23:00（北京时间）原文发布",
+      "summary": "作者用 Designer 做第一套茅草屋顶并分享关键节点。材质球和屋面样片中，沿屋檐的叠层、参差边缘和细密草纤维可以分开观察。",
+      "value": "先用直线束和简单高度层做三排屋面，检查从远处是否能读到铺设方向，再增加细纤维和不齐边缘。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=FP65eUIn22I"
+        }
+      ],
+      "images": [
+        {
+          "caption": "程序化茅草材质球及屋面演示。",
+          "source": "https://i.ytimg.com/vi/FP65eUIn22I/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAGi85f_Aw4I7e7GzQYY4OoEIOCoAQ==&rs=AOn4CLCegvDK6wlBuP9QAihFK6XK0WUTGQ",
+          "src": "content/monthly/2026-03/3599aed9689d3a4e.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Ghibli 风格云｜用材质实例调晴天与日落云层",
+      "label": "UE5 · 画风云层",
+      "topic": "场景表面、植被与天空",
+      "metadata": "GraphicLine · UE5 · 中级场景材质教程 · 2026-02-25 17:18（北京时间）拆解发布",
+      "summary": "教程从天空与云材质开始，不使用现成的商城素材，之后用材质实例展示晴天和日落状态。可以对照云底形状、层间亮度与暖色天光的关系。",
+      "value": "在同一天空背景依次切三个云层参数组合，比较云底厚度和日落时的剪影，检查暖边是否把云面明暗抹平。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=EEOCGB0Qbgs"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原教程的风格化云与天空样片。",
+          "source": "https://i.ytimg.com/vi/EEOCGB0Qbgs/maxresdefault.jpg",
+          "src": "content/monthly/2026-03/aff51209853eb111.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "风格化海浪｜分开调边缘衰减与水体密度",
+      "label": "海浪 · 色相与密度",
+      "topic": "水体与动态效果",
+      "metadata": "Rinban Academy · 风格化实时水效果 · 教学演示 · 2026-03-13（北京时间）原文发布",
+      "summary": "作者用色相和饱和度组织冷暖变化，并通过边缘颜色衰减及透明度、密度曲线保持半写实水体的厚度。效果同时保留清楚的浪形与运动节奏。",
+      "value": "先只画水体颜色和半透明边缘，再在一段快速翻卷的浪上检查密度曲线。改变背景亮度看浪的剪影是否还成立。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/EzkobK"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的半写实风格化波浪效果。",
+          "source": "https://www.artstation.com/artwork/EzkobK",
+          "src": "content/monthly/2026-03/941b8e20f20a5db5.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Captain’s Fate｜把水旋涡和悬空剑能量的着色分开",
+      "label": "Captain’s Fate · 水旋涡与悬剑",
+      "topic": "水体与动态效果",
+      "metadata": "ZZmei · UE5／Niagara · 社区效果展示 · 2026-03-06 22:55（北京时间）原文发布",
+      "summary": "作者用 Niagara 与自定义 Shader 制作悬剑周围的魔法能量、环绕水带和下方旋涡。成片把旋涡底座与上方亮色效果保持在不同位置，能作为多效叠层的对照。",
+      "value": "先只用两道水带搭运动方向，把主体高亮限制在剑周围。拉远到游戏距离时，要能单独认出水流的轴和发光物的轮廓。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/captains-fate-unreal-engine-vfx-scene/30532"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在社区帖子里公开的实时效果成图。",
+          "source": "https://realtimevfx.com/uploads/default/optimized/3X/8/8/88a684ad11284d64fcfb6d7c7c437b1d0e229f86_2_500x500.jpeg",
+          "src": "content/monthly/2026-03/1e676087cc5be91d.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "植被与动态水面都依赖不止一种尺度。草地的地形遮罩决定分布，树的叶簇和断裂状态决定轮廓，波浪的密度与透明度负责近处观感。先用一个视角固定中远景的大形，再分别测试逆光与近景细节。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "本期查阅了 ArtStation 作者原帖索引、X 版本记录、YouTube、Real Time VFX 和 Games Artist。部分 ArtStation 详情本次访问受限，沿用此前核实的日期和原作图片。Pinterest 没有核实出本期可追溯的作品首发或新拆解。",
+      "sources": []
+    }
+  ]
+}

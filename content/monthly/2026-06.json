@@ -1,0 +1,260 @@
+{
+  "month": "2026-06",
+  "title": "6 月材质与渲染月报",
+  "start": "2026-05-15",
+  "end": "2026-06-14",
+  "intro": "六月这批把纹理和着色的职责分得很清楚：砖面靠高度和粗糙度，卡通角色靠可控的明暗形状，天空裂隙则靠 UV 扭曲与独立的粒子亮度。",
+  "cover": "content/monthly/2026-06/e3509836d11df58c.webp",
+  "gallery": "content/monthly/2026-06/0163df38b647bcec.webp",
+  "recommendations": [
+    {
+      "title": "Moss 2 · 天空裂隙",
+      "reason": "VR 天空裂隙的扭曲、漂浮物、光泽分开处理，给出了具体的双目取舍。",
+      "itemId": "09"
+    },
+    {
+      "title": "Emerald Tiles · 碎裂釉面",
+      "reason": "可逐层学习碎裂釉面、砂浆、碎屑和画面色泽怎样组合。",
+      "itemId": "07"
+    },
+    {
+      "title": "Guilty Gear · 二维明暗",
+      "reason": "用角色转面分析为什么稳定的卡通明暗需要独立的着色控制。",
+      "itemId": "02"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Arlinoe｜先用灰模区分金属重量、布料与皮肤",
+      "label": "Arlinoe · 盔甲与布料",
+      "topic": "角色材质与绘画笔触",
+      "metadata": "Nikita Vasilkov · UE5／Substance Painter／XGen · 作者拆解 · 2026-05-23 14:18（北京时间）拆解发布",
+      "summary": "作者把角色转入 UE5 呈现，用九套纹理集试验细节分配，同时用 XGen 制作散开的头发。制作高模时先在灰模里判断金属、皮革与布料的体积，较细的损伤留给 Painter。",
+      "value": "先用灰材质做半身轮廓对照，再上颜色和粗糙度。检查高光里哪种材料仍像塑料，并找出实际上应由轮廓或表面尺度解决的部分。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/arlinoe/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原拆解中角色盔甲、服装和毛发的完成效果。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/05/thumb.jpg",
+          "src": "content/monthly/2026-06/dbd1aef03d495c0e.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Guilty Gear 着色学习｜在 3D 转面中保留 2D 阴影形状",
+      "label": "Guilty Gear · 二维明暗",
+      "topic": "角色材质与绘画笔触",
+      "metadata": "Noggi · Blender／NPR · 作者技术研究 · 2026-05-18 00:00（北京时间）研究视频发布",
+      "summary": "作者参照 Arc System Works 的公开分享和社区已复现的 Shader，在 Blender 中分析角色看起来像 2D 的原因。对照角色在不同角度的明暗和剪影，可判断哪些换光变化应该服从风格设定。",
+      "value": "给一个头像设定固定的明暗分段，再改变主灯和角色朝向。检查鼻梁、眼窝和发束的阴影线在哪些角度失去画面意图。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=tWcaQ3gCbUU"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者视频中的 3D 模型与动画式着色对照。",
+          "source": "https://i.ytimg.com/vi/tWcaQ3gCbUU/maxresdefault.jpg",
+          "src": "content/monthly/2026-06/ee41840690bd4601.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Painterly Normals｜把手绘色块转成受光的表面细节",
+      "label": "Painter · 笔触法线",
+      "topic": "角色材质与绘画笔触",
+      "metadata": "Aysu Hoscan · Substance Painter · 作者工具演示 · 2026-06-08 01:27（北京时间）原文发布",
+      "summary": "工具从底色信息产生切线空间法线细节，也允许手动绘出笔触再转为法线。自动与手动画法的结果可用强度、软硬和底色影响来调节。",
+      "value": "选已有锐利阴影的贴图，在一侧用自动法线，另一侧手动补笔触。移动灯光，检查有没有将画进底色的硬阴影误当成浮雕。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=j_Z6o5hGWzs"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的手绘笔触和法线变化。",
+          "source": "https://i.ytimg.com/vi/j_Z6o5hGWzs/maxresdefault.jpg",
+          "src": "content/monthly/2026-06/0e028ed1f9674eab.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "The Kingdom Below｜把地表混合和空间亮暗一起验收",
+      "label": "Kingdom Below · 地表叠层",
+      "topic": "场景表面与光照",
+      "metadata": "Lea Seiler · Houdini／环境材质 · 团队场景 · 2026-05-15（北京时间）原文发布",
+      "summary": "作者负责团队挑战中的地表材质叠层、部分程序化资产、特效和灯光。项目可作为现成对照，研究如何用材质分区支持场景的路径与主要造型。",
+      "value": "用一块地面和两类覆盖材质做主通道，分别看材质混合、照明和特效开启前后的路径可读性。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/8B2BxG"
+        }
+      ],
+      "images": [
+        {
+          "caption": "团队场景成品，复用作者发布的原图。",
+          "source": "https://www.artstation.com/artwork/8B2BxG",
+          "src": "content/monthly/2026-06/1713c20c448ade02.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "后苏联街区材质｜让平铺地面与碎砖过渡自然",
+      "label": "后苏联街区 · 地表碎屑",
+      "topic": "场景表面与光照",
+      "metadata": "Elias Chirkov · Houdini／UE5 · 材质研究 · 2026-05-19（北京时间）原文发布",
+      "summary": "作者为街区制作了一组可平铺 PBR 材质，部分基于个人摄影测量。碎砖和散落物由 Houdini 工具生成，并在 UE5 中和配套地表混合。",
+      "value": "用同一地面在墙根、门口和开阔地各放一种碎屑密度。比较平铺贴图与实体碎块的轮廓，避免用均匀散布冲淡边界。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/a0vZ1J"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者公布的街区材质研究配图。",
+          "source": "https://www.artstation.com/artwork/a0vZ1J",
+          "src": "content/monthly/2026-06/dc4651340678813a.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Dorado｜用风格化材质和照明组织可行走街区",
+      "label": "Dorado · 风格化街区",
+      "topic": "场景表面与光照",
+      "metadata": "Victor Castaño González · UE5 · 作者案例 · 2026-05-26（北京时间）原文发布",
+      "summary": "作者为可行走街区自制模块化建筑、植被、材质和 Shader，并用照明强化《守望先锋》式色彩与可读性。成品可以从街区尺度看墙面、屋瓦与路面的图形层次。",
+      "value": "选择一处街角，固定各模块接缝，用统一底材做远景对照，再只调整光照和关键部位的贴花来区分主路径。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/vbvXmO"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的 Dorado 风格化街区画面。",
+          "source": "https://www.artstation.com/artwork/vbvXmO",
+          "src": "content/monthly/2026-06/5ef61f2014d06aad.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Emerald Tiles｜让釉面破裂后仍读得出整块砖",
+      "label": "Emerald Tiles · 碎裂釉面",
+      "topic": "程序化表面与流动",
+      "metadata": "Max Eno · Substance Designer／Unreal Engine · 作者拆解 · 2026-05-16 18:09（北京时间）拆解发布",
+      "summary": "作者根据砂浆、砖面裂纹与碎片散布构造程序化高度，使用曲率、AO 和噪声得到粗糙度。完成后在 UE 中叠加扭曲和可调节的遮罩。",
+      "value": "把砖、裂纹与露灰砂浆分三层做成灰材质，先以掠射光看形体，再赋釉色。铺大面积后检查裂纹方向和釉面反光是否重复。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/emerald-tiles/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者渲染的翡翠色砖面和破碎区域。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/05/maxenothumbnail.jpg",
+          "src": "content/monthly/2026-06/ee94cdd73ca8a66f.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Flow Map｜给贴图的流向一张可以涂绘的控制图",
+      "label": "Flow Map · 可绘流水",
+      "topic": "程序化表面与流动",
+      "metadata": "MeshBites · Painter／Krita／UE5 · 中级教程 · 2026-06-07 11:41（北京时间）拆解发布",
+      "summary": "作者演示在 Painter 和 Krita 中制作流向图，并说明切线、UV、贴图精度和导入配置的关系。相同方法可以控制液体、水面反射或能量纹理沿指定方向运动。",
+      "value": "在一张河道平面上画直流与回旋两块区域，先用箭头纹理核对切线方向，再比较 8 位与 16 位的缓慢流速。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=YMP6UGKgVZQ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "教程中作者用于解释流动纹理的示例。",
+          "source": "https://i.ytimg.com/vi/YMP6UGKgVZQ/maxresdefault.jpg",
+          "src": "content/monthly/2026-06/5640f352b5ed051d.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Moss 2 天空裂隙｜在 VR 中用 UV 扭曲组织天空材质",
+      "label": "Moss 2 · 天空裂隙",
+      "topic": "程序化表面与流动",
+      "metadata": "jlazzaro／Polyarc · 实时 VR 渲染 · 作者拆解 · 2026-06-09 07:52（北京时间）拆解发布",
+      "summary": "作者把天空扭曲放到天空盒的 UV 里，并把大部分裂隙视觉元素留在独立面片上，避免全屏都承担额外复杂度。漂浮碎片用 Unlit 网格粒子，由 Shader 补亮面和阴影，朝裂隙靠近时变亮。",
+      "value": "先以静止天空与一个发光裂隙测试双目稳定性，再逐步加独立碎片和扭曲，确认远离裂隙的天空保持干净。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/jlazzaro-introduction-and-vfx-breakdowns-from-polyarc-games/31069/2"
+        }
+      ],
+      "images": [
+        {
+          "caption": "社区拆解中作者发布的裂隙演示封面。",
+          "source": "https://i.ytimg.com/vi/TSZCEmVSlZA/maxresdefault.jpg",
+          "src": "content/monthly/2026-06/aeb391a3d2741b5d.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Flamethrower｜用 Designer 贴图与 Shader 取得火焰喷射感",
+      "label": "UE 喷火 · 纹理驱动",
+      "topic": "程序化表面与流动",
+      "metadata": "Aap · Unreal Engine 5／Substance Designer · 社区作品 · 2026-05-26 22:24（北京时间）原文发布",
+      "summary": "受制作条件限制，作者只用 Designer 纹理和 Shader 构建火焰效果。演示中喷射主体有清晰的方向性，外围余火和深色烟团在后段散开。",
+      "value": "先用主体色块定喷射范围与发射方向，再提高余火的速度差。分别检查短按与持续喷射时，前端轮廓和末端消散是否一致。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/flamethrower-unreal-engine-5/30985"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在社区发布的喷火效果演示。",
+          "source": "https://realtimevfx.com/uploads/default/original/3X/1/7/17dd68aa14b748c451ec17624d08c5ec1b9f8a22.gif",
+          "src": "content/monthly/2026-06/a4731bfd5301afeb.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "本期案例共同强调在正确的环节控制效果。角色阴影的形状可以由风格规则确定，地砖裂纹先落在高度图，流动纹理需要可检查的方向数据。VR 天空又展示了把局部效果放回单独图层在制作和性能上都更好判断。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "本期回查了 ArtStation 合集、Unity 官方 X 原帖、YouTube 作者视频、Real Time VFX 和 Games Artist 作者拆解。部分 ArtStation 页本次访问受限，日期与本地原图沿用此前核实的记录。Pinterest 试查到的相关图钉指向较早的作品，未核实到本期作者原作。",
+      "sources": []
+    }
+  ]
+}

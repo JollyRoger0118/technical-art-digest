@@ -1,0 +1,260 @@
+{
+  "month": "2026-09",
+  "title": "9 月材质与渲染月报",
+  "start": "2026-08-15",
+  "end": "2026-09-14",
+  "intro": "从手绘画面的色块、可追踪的机械眼到会留下痕迹的雪地，这期最值得对照的是材质怎样在空间、光照和镜头距离变化时保持辨识度。",
+  "cover": "content/monthly/2026-09/eb2bc9105c410e83.webp",
+  "gallery": "content/monthly/2026-09/6c6166af61f19d81.webp",
+  "recommendations": [
+    {
+      "title": "Mecha’Thun · 机械眼",
+      "reason": "无贴图机械眼把追视、内部层次和镜头稳定性拆成了可单测的环节。",
+      "itemId": "10"
+    },
+    {
+      "title": "凯尔特饰面 · 浮雕铜绿",
+      "reason": "复杂花纹、铜绿和微损伤有清楚的制作顺序，容易转用到场景饰面。",
+      "itemId": "07"
+    },
+    {
+      "title": "沙漠绿洲 · 水位与风沙",
+      "reason": "同一绿洲把河岸、植被、风沙和雾联动起来，便于研究环境状态变化。",
+      "itemId": "04"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "风格化角色渲染重建｜将逐材质受光放到角色前向 Pass",
+      "label": "风格化角色混合管线",
+      "topic": "角色着色",
+      "metadata": "Trace Yang · Unreal Engine · 进阶原文 · 2026-09-08 03:21（北京时间）原文发布",
+      "summary": "作者让普通场景继续用延迟着色，角色颜色在单独的前向 Pass 合成。脸部 SDF 根据主光在脸部空间的方向查表，发丝高光还需要视线和发束方向，因此保留这些数据直到真正求值。",
+      "value": "用同一角色测试转头、移动主光和场景遮挡。分别检查脸影边界、发丝高光和角色边缘，再决定是否值得改变项目渲染路径。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://traceyang.com/2026/09/08/stylized-character-hybrid-rendering/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者文章的角色渲染调试图。",
+          "source": "https://traceyang.com/wp-content/uploads/2026/09/charforward-b12e7b9157c72be0b243.png",
+          "src": "content/monthly/2026-09/3e6e95462fc06434.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Harvey｜粗麻、皮肤和羽毛怎样放进同一角色",
+      "label": "Harvey · 粗麻与皮肤",
+      "topic": "角色着色",
+      "metadata": "Anna Cerutti · Substance Painter／Marmoset · 作者拆解 · 2026-08-20 04:20（北京时间）拆解发布",
+      "summary": "作者用织纹 alpha 和细薄噪声把粗麻纤维做进雕刻层，在 Painter 里用旧麻袋得到的遮罩表现破边，并在小孔处补出皮肤。脸部底色依靠手绘血色层，材质之间仍能保留鲜明区分。",
+      "value": "做一小块破口布料，分别给布面、散开的纤维和内侧皮肤设颜色与粗糙度。先用中性光验收，再换主灯方向检查破边是否仍可读。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/breakdown-how-to-design-a-scarecrow-turned-human-character"
+        }
+      ],
+      "images": [
+        {
+          "caption": "角色全身与面部近景，布料、皮肤和发束的尺度不同。",
+          "source": "https://cdn.80.lv/api/upload/meta/49789/images/6a83c8a2ab2e0/contain_1200x630.jpg",
+          "src": "content/monthly/2026-09/251ae97bcbc38ec0.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "灯芯绒英雄外套｜校色扫描与纤维高度各负责一层",
+      "label": "灯芯绒 · 扫描与纤维",
+      "topic": "角色着色",
+      "metadata": "Joseph Deese／Render Ready · UE5／Substance Painter · 作者制作记录 · 2026-08-22 03:40（北京时间）原文发布",
+      "summary": "团队用与 UE5 标准角色尺寸匹配的可摆姿实体模特拍摄外套，并以白平衡后的漫反射图给材质做颜色基准。灯芯绒的纵向绒道和接缝另外建立高分辨率高度，并烘焙纤维微阴影。",
+      "value": "挑一段有接缝的灯芯绒，在相同曝光下对比纯底色、加粗糙度变化、加纤维高度三个版本。远景先看条纹方向，近景再决定是否保留微阴影。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/building-a-hero-garment-from-real-world-data"
+        }
+      ],
+      "images": [
+        {
+          "caption": "外套的形体与表面细节对照。",
+          "source": "https://cdn.80.lv/api/upload/meta/49807/images/6a865970e1e36/contain_1200x630.jpg",
+          "src": "content/monthly/2026-09/680d39417b2dcc49.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "沙漠绿洲｜让水位、植被分布和风沙状态一致",
+      "label": "沙漠绿洲 · 水位与风沙",
+      "topic": "环境状态与实时特效",
+      "metadata": "Mark Kistanov · Houdini／Unreal Engine · 作品拆解 · 2026-08-30（北京时间）原文发布",
+      "summary": "作者在 Houdini 生成地形，UE PCG 按水距、坡度和高度散布绿洲植被。潮汐、沙暴、风和雾进入同一环境控制，原帖记录了河岸水网格逐帧重建的取舍。",
+      "value": "截取一段河岸，先把岸边湿痕、植被分布和水位各自调通，再比较潮位变化前后二者的衔接。优先解决视线可及的水陆交界。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/41XrEq"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者作品中干旱地貌与绿洲水面的对照。",
+          "source": "https://www.artstation.com/artwork/41XrEq",
+          "src": "content/monthly/2026-09/09b48f06c5d5ac03.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "交互雪地｜先写积雪痕迹，再加扬起的雪粉",
+      "label": "交互雪地 · 足迹",
+      "topic": "环境状态与实时特效",
+      "metadata": "Gee Zyy Games · Unity／VFX Graph · 作者演示 · 2026-08-18 18:51（北京时间）原文发布",
+      "summary": "作者把角色接触写入 Render Texture，再由雪地材质响应轨迹。VFX Graph 补上角色着地时的雪粉，工程同时提供不同网格密度的雪地演示。",
+      "value": "在同一小块雪地上分别用低密与高密网格走一次，再停下。对照凹痕边缘、轨迹连续性和粒子是否遮住主要接触信息。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=7Ewc1qsyZQQ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "Unity 实时雪地的路径与凹陷演示。",
+          "source": "https://i.ytimg.com/vi/7Ewc1qsyZQQ/maxresdefault.jpg",
+          "src": "content/monthly/2026-09/83fd1ff1c6042420.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "风格化海战水体｜把发光水面和攻击飞溅分开",
+      "label": "海战水体 · 虹彩折射",
+      "topic": "环境状态与实时特效",
+      "metadata": "Jinsung Chun · Unreal Engine／Niagara · 在制作品 · 2026-08-18 09:27（北京时间）原文发布",
+      "summary": "作者在同一系列里研究海面波峰、虹彩折射与水下焦散。水体由自定义 Shader 表达，战斗中的飞溅、涟漪和环境水泡用 Niagara 独立组织。",
+      "value": "用一段简单的技能碰撞先确定波峰剪影和命中点，再分别开启飞溅与折射。同一镜头的接触位置应在颜色变化之后仍然明确。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/stylized-water-ocean-combat-vfx-work-in-progress/31478"
+        }
+      ],
+      "images": [
+        {
+          "caption": "社区作者贴出的波峰与飞溅在制图。",
+          "source": "https://realtimevfx.com/uploads/default/optimized/3X/4/6/46232ad6ce0eff5eaf9b8ef6e55c64800a347d31_2_533x500.jpeg",
+          "src": "content/monthly/2026-09/398a6d4313212021.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Celtic Ornaments｜让铜绿停在该有的位置",
+      "label": "凯尔特饰面 · 浮雕铜绿",
+      "topic": "程序化表面与道具",
+      "metadata": "Daniil Kazantsev · Substance Designer／ZBrush／Blender · 作者拆解 · 2026-08-30 15:16（北京时间）拆解发布",
+      "summary": "凯尔特结的高低关系先按主形、次级浮雕和缺口组织，再加细噪声及微损伤。作者把颜色保持在相近亮度，用更高的氧化区粗糙度和比较干净的凸缘突出铜绿与基材。",
+      "value": "做一块只有三层高度的浮雕，先上同色铜材看侧光，再叠加凹处氧化，确认纹样在阴影中仍可识别。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/celtic-runes/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者渲染的圆形浮雕与铜绿表面。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/08/daniil-kazantsev-untitled-camera-2-002.jpg",
+          "src": "content/monthly/2026-09/bd15f87e081ace24.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Slash Pine｜松树皮的深沟和细碎边缘",
+      "label": "Slash Pine · 松树皮",
+      "topic": "程序化表面与道具",
+      "metadata": "Jolly Grove · Substance Designer · 中级节点拆解 · 2026-08-24 22:30（北京时间）拆解发布",
+      "summary": "作者用自己的 Designer 图说明松树皮纹理怎样搭起来。样张最清楚的特征是纵向深沟与大小不一的碎片边缘，可以作为地表、树干材质里区分大形与微细节的参照。",
+      "value": "先只保留槽沟和大块树皮的高度，用斜光检查方向与尺度。确定远看还能识别之后，再增加碎边和细噪声。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=Bn4dXMnf8zU"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者拆解封面的松树皮材质表面。",
+          "source": "https://i.ytimg.com/vi/Bn4dXMnf8zU/maxresdefault.jpg",
+          "src": "content/monthly/2026-09/1e0ef089a2cf764d.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Blender 绘画感材质｜在 Shader 里保留大色块",
+      "label": "Blender · 绘画滤波",
+      "topic": "程序化表面与道具",
+      "metadata": "SouthernShotty · Blender Shader Editor · 中级教程 · 2026-09-05 23:30（北京时间）拆解发布",
+      "summary": "教程做了一个受 Kuwahara 类滤波启发的程序化材质，把细碎纹理压成较大的色块，同时保留可识别的形状。效果放在材质节点内，可单独给某个对象使用。",
+      "value": "用一张既有明显轮廓又有均匀噪点的贴图做前后对照，测试滤波强度和距离变化。检查眼睛、衣褶之类的细边有没有随噪点一起丢失。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=AVf8bPOulkI"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者对比同一角色使用绘画式材质前后的画面。",
+          "source": "https://i.ytimg.com/vi/AVf8bPOulkI/maxresdefault.jpg",
+          "src": "content/monthly/2026-09/11eca6d6f75a913e.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Mecha’Thun｜可追视的无贴图机械眼",
+      "label": "Mecha’Thun · 机械眼",
+      "topic": "程序化表面与道具",
+      "metadata": "Antony Naumovic · Unreal Engine／Substance Painter · 进阶拆解 · 2026-09-12 22:39（北京时间）原文发布",
+      "summary": "机械眼用 SDF 和数学噪声产生内部图案，自建 UV 与虚拟平面用来取得深度感。平面根据材质参数传入的世界位置转向目标。外壳则通过不同明度层的粗糙度分区保留绘画感。",
+      "value": "用一个球或封闭眼眶做外控凝视点。分别移动观察相机与目标位置，检查内部层次是否稳定、追视是否越过边缘。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/mechathun/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者渲染的机械角色及发光眼部结构。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/09/antony-naumovic-mechathunstill1antonynaumovic-1.jpg",
+          "src": "content/monthly/2026-09/d2eff9b6710ace03.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "本期最容易移植的做法是先锁定大尺度视觉特征，再单测高频细节。松树皮先有深沟，铜饰先有清晰的浮雕，灯芯绒先认得出纵向纤维。交互雪地和机械眼则说明，材质要在运动中可靠，需要准备可单独验证的输入，例如接触轨迹和凝视目标。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "历史补档以作品首发或作者拆解的发布日期为准。选题查阅了 ArtStation 合集、X 作者帖、YouTube、Real Time VFX、Games Artist、80 Level、工作室技术博客与既有技术周报，并将通讯与「渲染发现」当作线索。部分 ArtStation 详情页本次返回 403，使用此前按作品核实过的合集记录和本地原图。部分历史资料索引无法打开，Pinterest 搜索未取得可追溯的本期原作，未据其转载日期收录。",
+      "sources": []
+    }
+  ]
+}

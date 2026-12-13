@@ -1,0 +1,260 @@
+{
+  "month": "2026-07",
+  "title": "7 月材质与渲染月报",
+  "start": "2026-06-15",
+  "end": "2026-07-14",
+  "intro": "本期从火山夜景、海岛与港镇到卡通角色，选择了能同时说明表面处理和整体视觉组织的案例。重点看材质在尺度变化和运动中还有哪些信息可读。",
+  "cover": "content/monthly/2026-07/e6d3163f49413ffe.webp",
+  "gallery": "content/monthly/2026-07/db076fb69cef7687.webp",
+  "recommendations": [
+    {
+      "title": "Frostpunk 2 · 城市火山",
+      "reason": "火山系统的烟、熔岩、碎屑、热扭曲和落灰可独立验收，远景仍有清晰形状。",
+      "itemId": "08"
+    },
+    {
+      "title": "Substrate Toon · 卡通节点",
+      "reason": "能直接对照材质 Ramp、各向异性、轮廓和高光对卡通画面的影响。",
+      "itemId": "02"
+    },
+    {
+      "title": "Crimson Path · 石面与投影沙层",
+      "reason": "RGB 遮罩、投影沙层和破碎石边可以按建筑模块复用。",
+      "itemId": "06"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "风格化皮肤｜在 Unity URP 里保住面部明暗分界",
+      "label": "Unity URP · 角色皮肤",
+      "topic": "角色着色",
+      "metadata": "Yuzi Chu · Unity URP · 作者效果展示 · 2026-07-09（北京时间）原文发布",
+      "summary": "作者公开了 Unity URP 的风格化皮肤效果。画面适合观察主光越过脸颊和鼻梁时的分界，以及肤色变化是否保持角色表情清楚。",
+      "value": "用同一个头部设定正、侧、逆三种灯位，逐档调整影色和亮部范围，记录最容易丢掉形状的角度。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://uzuz428.artstation.com/projects/5enDR1"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原帖中的风格化角色皮肤样图。",
+          "source": "https://uzuz428.artstation.com/projects/5enDR1",
+          "src": "content/monthly/2026-07/22b00c687efbc9c9.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Substrate Toon｜按材质控制影色、边缘高光和阴影排线",
+      "label": "Substrate Toon · 卡通节点",
+      "topic": "角色着色",
+      "metadata": "Proj Prod · UE5.8 Substrate · 中级演示 · 2026-06-16 16:00（北京时间）原文发布",
+      "summary": "作者使用实验性 Toon 节点编辑漫反射与高光 Ramp、Fresnel 混合及各向异性，并用 Toon Profile 讨论曲线、纹理与阴影排线。角色示例可以对照扁平受光与增加高光细节的两种方向。",
+      "value": "给角色脸、发和饰件各用一组 Ramp，再在同一主光下调整高光范围。用三种相机距离检查排线有无过细，以及高光是否盖过脸部。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=t5rfc56Do94"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的 Substrate Toon 角色和节点效果。",
+          "source": "https://i.ytimg.com/vi/t5rfc56Do94/maxresdefault.jpg?v=6a40c280",
+          "src": "content/monthly/2026-07/3a3979c58d14515a.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "风格化树风场｜给树冠和枝干不同运动权重",
+      "label": "风格化树木 · 风场",
+      "topic": "场景表面与形变",
+      "metadata": "Nikki Lemon · UE5 · 作者演示 · 2026-06-16（北京时间）原文发布",
+      "summary": "作者展示风格化树木的实时风动。视频适合从画面区分整体摆动和树冠局部晃动，再看风增强时轮廓能否保持。",
+      "value": "在同一模型上先实现树冠和枝干两个运动区域，再给相邻树自定义相位偏移。用远镜头检查树群是否仍能各自成形。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://lowpolylemon.artstation.com/projects/98vvRN"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者项目中的风格化树木演示。",
+          "source": "https://lowpolylemon.artstation.com/projects/98vvRN",
+          "src": "content/monthly/2026-07/37ca669f0bb25465.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Port Town｜用可变体建筑保住港镇的色块层次",
+      "label": "Port Town · 港镇色块",
+      "topic": "场景表面与形变",
+      "metadata": "Jakub Bazyluk · Blender Geometry Nodes · 作者案例 · 2026-07-01（北京时间）原文发布",
+      "summary": "作者把加勒比风格小镇从日练扩成完整环境，并用 Geometry Nodes 尝试生成建筑与场景变化。成品可观察墙、屋顶和小道具颜色怎样维持统一主调。",
+      "value": "先做两个建筑轮廓和三种墙面色组，再随机组合窗门与顶层。用俯视与街道视角确认随机颜色不会冲淡建筑分组。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/Z0gkXZ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的加勒比风格半程序化港镇。",
+          "source": "https://www.artstation.com/artwork/Z0gkXZ",
+          "src": "content/monthly/2026-07/a55c761a7b41265d.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Unknown Island｜用手绘的植物底色补足简单草叶几何",
+      "label": "Unknown Island · 植被色块",
+      "topic": "场景表面与形变",
+      "metadata": "Lili Bruijn · UE5／Designer／3DCoat · 作者拆解 · 2026-06-20 15:10（北京时间）拆解发布",
+      "summary": "作者复用 Designer 的平铺砂地与苔藓，通过 alpha 面片表现草叶。先在 Painter 里做植物底色，再在 3DCoat 手绘阴影和小细节，反复回到 UE 核对。",
+      "value": "让同一丛草跨过明暗交界，先看纯底色，再看加入手绘阴影的结果。检查在全阴影里的叶片是否仍有足够色差。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/unkown-island/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的 Unknown Island 环境与植物表现。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/06/lili-bruijn-highresscreenshot00071.jpg",
+          "src": "content/monthly/2026-07/d4777466519a41cf.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "The Crimson Path｜用统一材质叠层复用破损石构件",
+      "label": "Crimson Path · 石面与投影沙层",
+      "topic": "场景表面与形变",
+      "metadata": "David Szieber · UE／Substance Designer · 作者拆解 · 2026-07-09 14:14（北京时间）拆解发布",
+      "summary": "作者给破损边缘分组，便于输出石料损伤遮罩，并以平铺纹理和 RGB 遮罩维持整个环境的一致性。材质提供自上而下的投影沙层及各贴图调节。",
+      "value": "摆出完整石柱和破损墙体，把同一套材质赋给两者。先核对破边遮罩，再开启投影沙层检查竖面和水平面是否各自合理。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/the-crimson-path/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的红色路径场景，含石材与表面覆盖。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/07/thumb01crimsonpath.jpg",
+          "src": "content/monthly/2026-07/e6699a861f466a44.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "写实崖壁材质｜先定大形再扩出可共用的石材变体",
+      "label": "崖壁 · 程序化材质变体",
+      "topic": "场景表面与形变",
+      "metadata": "Vincent Dérozier／The Gnomon Workshop · Designer／UE · 教程公开介绍 · 2026-07-10 00:59（北京时间）拆解发布",
+      "summary": "课程用 Designer 标准节点从零组织写实崖壁，并将基础材质扩成统一的变体合集。公开演示强调大形、层次与细节的比例，完整培训包含更详细的节点步骤。",
+      "value": "只做三组岩层宽度和错位，用单色灰材质拼一段崖壁。把镜头拉远检查层理方向，再改善近景缺口与噪声。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=IY1bQtn7p-k"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在课程原视频中展示的崖壁材质。",
+          "source": "https://i.ytimg.com/vi/IY1bQtn7p-k/maxresdefault.jpg",
+          "src": "content/monthly/2026-07/0a948e266f456c9e.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Frostpunk 2 火山｜给熔岩、烟和落灰不同的运动层",
+      "label": "Frostpunk 2 · 城市火山",
+      "topic": "实时材质特效",
+      "metadata": "Adam Dyląg · Unreal Engine／Niagara · 作者拆解 · 2026-07-10（北京时间）拆解发布",
+      "summary": "主 Niagara 系统分出熔岩飞溅、翻滚烟雾、碎屑源与飘带，热扭曲和城镇落灰也各自控制。作者注明火山网格与熔岩材质由团队其他成员制作。",
+      "value": "在远景锁好火山轮廓与亮区后，依次打开喷溅、热扭曲和落灰。让大尺度烟形与小碎屑在同一个镜头里有可辨别的节奏。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/Ao9Qoy"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者发布的火山喷发场景。",
+          "source": "https://www.artstation.com/artwork/Ao9Qoy",
+          "src": "content/monthly/2026-07/e9f2a7692954a54c.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Unity 2D 像素水｜让水线在物体入水时有局部响应",
+      "label": "像素水 · 交互水线",
+      "topic": "实时材质特效",
+      "metadata": "SpeedTutor · Unity URP · 教程演示 · 2026-07-07 23:37（北京时间）拆解发布",
+      "summary": "作者演示 2D 像素水的表面变化和物体浮在水上的响应。这类做法适用于平台游戏里的水、岩浆和酸池，水线与碰撞反馈可以一起验收。",
+      "value": "分别用静物和高速落体触发水线，检查扰动传播有没有覆盖太远，并让波高量化与像素步进保持一致。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=2Y-IQl_ybaI"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原教程的交互像素水示例。",
+          "source": "https://i.ytimg.com/vi/2Y-IQl_ybaI/maxresdefault.jpg",
+          "src": "content/monthly/2026-07/1728427b76022bf1.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Mario 道具箱｜让透明壳、内部圆点和 Fresnel 各占一层",
+      "label": "Mario 道具箱 · 透明发光",
+      "topic": "实时材质特效",
+      "metadata": "Rengifs · UE5／3ds Max · 社区拆解 · 2026-07-09 18:19（北京时间）原文发布",
+      "summary": "作者复刻道具箱时翻转部分面以显示内侧，并把内部点阵、Fresnel 描边和展示标识分开控制。原帖有拆解步骤和 Shader Complexity 检视。",
+      "value": "用一个立方体先单测内点阵，再叠轮廓和符号。转动镜头，判断什么时候不能继续升亮轮廓，否则会盖住箱内信息。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/mario-item-box-ue5/31282"
+        }
+      ],
+      "images": [
+        {
+          "caption": "社区作者展示的道具箱效果。",
+          "source": "https://realtimevfx.com/uploads/default/original/3X/2/a/2a7efa7df563ca4ff8fc3b368afd53e08c859bb9.gif",
+          "src": "content/monthly/2026-07/802191a12431cdb9.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "本期作品都要在运动中保留可识别形状。火山先定大尺度烟形，城市与崖壁先定可复用的表面尺度，卡通角色则先锁定影色分界。调参时先固定镜头与光源，再逐一增加高光、顶点运动和表面扰动。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "本期回查了 ArtStation 合集、YouTube 作者视频、Real Time VFX、Games Artist 和 X 的历史检索结果。部分 ArtStation 详情本轮受限，日期及原作配图沿用既有核验记录。Pinterest 未核实到符合本期时段的原作。",
+      "sources": []
+    }
+  ]
+}

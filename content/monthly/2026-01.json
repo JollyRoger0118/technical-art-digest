@@ -1,0 +1,268 @@
+{
+  "month": "2026-01",
+  "title": "1 月材质与渲染月报",
+  "start": "2025-12-15",
+  "end": "2026-01-14",
+  "intro": "本期从水下关卡的材质与照明，看到马赛克、锤纹金属和二维风格光影。各案例用不同的手段分出大块明暗和表面细节，适合放在一起对照。",
+  "cover": "content/monthly/2026-01/e616181bd3b6f75d.webp",
+  "gallery": "content/monthly/2026-01/e07e519867c49453.webp",
+  "recommendations": [
+    {
+      "title": "The Deep · 水下全局光",
+      "reason": "Quest 上的水下主材质、WPO 和全局灯光能放在同一场景里看。",
+      "itemId": "03"
+    },
+    {
+      "title": "Cat Mosaic · 单砖损伤",
+      "reason": "能按块控制瓷片的倾斜、裂纹、倒角和缝隙。",
+      "itemId": "06"
+    },
+    {
+      "title": "UE Toon · 发束和轮廓",
+      "reason": "手把手拆角色的眉毛、发丝高光与阴影，并讲到多角色参数怎么隔离。",
+      "itemId": "04"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Kelp Forest｜让藻叶、鱼流和水下光共享一个方向",
+      "label": "Kelp Forest · 海藻林",
+      "topic": "环境材质与水下光",
+      "metadata": "Audrey Brooks · Houdini · 作者作品 · 2025-12-18（北京时间）原文发布",
+      "summary": "作者在 Houdini 制作海藻林，复用原有藻类材质与 Megascans。鱼从镜头外发射并沿曲线转向，鱼群走向和前景藻叶的密度能分别调整。",
+      "value": "固定水下相机，先只摆出前后两组藻叶，再让鱼从亮部游进暗部，比较藻叶明暗、厚度和鱼群方向能不能共同说明水域纵深。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/wrkWJY"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的海藻林与鱼群作品画面。",
+          "source": "https://www.artstation.com/artwork/wrkWJY",
+          "src": "content/monthly/2026-01/651d80f5439aa10c.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Mysterious Forest House｜用树冠、岩面和屋内亮区分出林间层次",
+      "label": "林间小屋 · 层次布光",
+      "topic": "环境材质与水下光",
+      "metadata": "Estelle Martin · Houdini／SpeedTree／Unreal Engine · 作者作品 · 2025-12-21（北京时间）原文发布",
+      "summary": "作者用 Houdini 制作房屋、用 SpeedTree 制作树木，在 UE 中结合散布植被和 Megascans 岩石完成布景与灯光。成图适合观察林下暗色、岩面反光与屋前亮区各自的比例。",
+      "value": "把同一镜头暂时转成灰度，看树冠、房屋和地表能否区分，再以少量颜色强化房屋的空间焦点。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/y4r8RJ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的林间小屋与植被布景。",
+          "source": "https://www.artstation.com/artwork/y4r8RJ",
+          "src": "content/monthly/2026-01/a6d6e87b5a08dc09.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "The Deep: Beyond the Reef｜用主材质和全局灯光组织水下关卡",
+      "label": "The Deep · 水下全局光",
+      "topic": "环境材质与水下光",
+      "metadata": "Emmalyn Rynard · Meta Quest 实时场景 · 作者拆解 · 2026-01-07（北京时间）拆解发布",
+      "summary": "作者负责水下环境从搭建到最终布光，说明了主材质、全局照明 Blueprint、鱼群与 WPO 动态系统的关系。团队用 RenderDoc 检查性能，角色附近和远处的水下画面可以沿同一规则控制。",
+      "value": "用两种相机距离检查水下同一片珊瑚，分别调统一照明和单个局部材质，把材质色、运动及主要焦点的贡献分开。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/4NnQP4"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在作品中展示的水下环境。",
+          "source": "https://www.artstation.com/artwork/4NnQP4",
+          "src": "content/monthly/2026-01/151467c73a7ac2f9.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "UE Toon｜把眉毛、发束高光和轮廓光拆开",
+      "label": "UE Toon · 发束和轮廓",
+      "topic": "角色与风格化着色",
+      "metadata": "Songji · UE5.6 · 中级 Shader 拆解 · 2025-12-22 23:01（北京时间）原文发布",
+      "summary": "作者用自定义 Toon Shader 演示眉毛、头发高光、发影和轮廓光。示例通过 MPC 传灯光和头部旋转，又指出多角色可用 DMI 单独传每人的头部方向，或者评估 Custom Primitive Data 的批量表现。",
+      "value": "把同一角色复制两份并转向相反，先检查共享参数时的高光，再改成独立方向，验证两颗头的发影能否分别响应。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=oel9k1eej14"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的视频封面展示角色发束与轮廓光。",
+          "source": "https://i.ytimg.com/vi/oel9k1eej14/maxresdefault.jpg",
+          "src": "content/monthly/2026-01/d1bffa627ba87fd1.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Painterly Shader｜让颜色以笔触形状跨过曲面",
+      "label": "UE5 · 绘画感着色",
+      "topic": "角色与风格化着色",
+      "metadata": "Maya Khalil · UE5 · 作者实验 · 2025-12-19 04:51（北京时间）原文发布",
+      "summary": "作者参考 Gabriel De Laubier 的拆解，展示 Unreal 中的绘画式着色与材质图。样例可以观察笔触造成的边缘变化如何叠到球体的大块受光上。",
+      "value": "用球体和带细小倒角的物件测试同一材质，观察笔触是否在掠射面过度拉伸，再决定哪些近景面积适合保留较高强度。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=gf4_V41c-_E"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的绘画着色材质图和样球。",
+          "source": "https://i.ytimg.com/vi/gf4_V41c-_E/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGsgayhrMA8=&rs=AOn4CLBpZ-vSu9p9akEs2wWzO2O1gSgXyw",
+          "src": "content/monthly/2026-01/1ec05beb564b5d8d.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Cat Mosaic Tile｜让每块瓷片各有高低、朝向和破损",
+      "label": "Cat Mosaic · 单砖损伤",
+      "topic": "程序化与写实表面",
+      "metadata": "Katai Ishi · Substance Designer／Marmoset · 作者拆解 · 2025-12-20 18:02（北京时间）拆解发布",
+      "summary": "作者以图案 alpha 建立砖形，再用 Flood Fill、梯度与 Bevel 赋予各片倾斜、厚度和缺角。裂纹只分布在部分砖块上，最终用 Height Blend 建立泥土与砖面的关系。",
+      "value": "先用一条边框做十几块瓷片，暂时固定颜色，只调倒角、整体倾斜和破坏比例，用侧光检查拼图是否仍可读。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/cat-mosaic-tile/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者制作的动物图案、碎瓷和填缝成品。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2025/12/FinalRender_02.jpg",
+          "src": "content/monthly/2026-01/9299013a46690f95.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Japanese Knife｜用同一锤纹遮罩驱动颜色与粗糙度",
+      "label": "日式厨刀 · 钢面锤纹",
+      "topic": "程序化与写实表面",
+      "metadata": "Oriol Salom · Substance Painter／Marmoset · 作者拆解 · 2026-01-07 00:47（北京时间）拆解发布",
+      "summary": "作者从 Voronoi 形状经模糊得到可调整的刀面锤纹，并用锚点在颜色和粗糙度中重新取用同一遮罩。木柄另做底色、受损和表面反光。",
+      "value": "先用大面光在钢片上扫一遍，观察成品里反光峰值能否强调锤纹。调不同纹路尺寸之后，再决定木柄应保留多少高光。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/japanese-knife/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的道具材质渲染，展示锤纹钢面与木柄。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/01/artsy-render.jpg",
+          "src": "content/monthly/2026-01/a216233da01418a6.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Unity 2D Outline｜给透明图案统一描边",
+      "label": "Unity 2D · 透明图描边",
+      "topic": "实时材质特效",
+      "metadata": "Mirza Beig · Unity 6.2 URP／Shader Graph · X 与 GitHub · 2025-12-22 17:16（北京时间）示例仓库创建",
+      "summary": "作者 12 月 15 日在 X 展示 Shader Graph 的描边结果，12 月 22 日公开了适用于透明图像与纹理的示例仓库。适合用来验收不规则图案的内外边缘和细小空洞。  ·",
+      "value": "对一张细线图和一张有孔洞的图各试三档边宽，然后改变屏幕显示尺寸，查看断线、糊边和内圈是否可接受。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://x.com/TheMirzaBeig/status/2000433146517414161"
+        },
+        {
+          "label": "GitHub 项目",
+          "url": "https://github.com/MirzaBeig/2D-Outlines"
+        },
+        {
+          "label": "源码公开帖",
+          "url": "https://x.com/TheMirzaBeig/status/2003123646597046593"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者 X 原帖中的 2D 描边与 Shader Graph。",
+          "source": "https://pbs.twimg.com/media/G8L21qCWsAAZCVy?format=webp&name=large",
+          "src": "content/monthly/2026-01/2ed87e4c9618b6ba.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Unity 伪体积烟｜用六向光照给面片烟加明暗",
+      "label": "Unity · 六向受光烟雾",
+      "topic": "实时材质特效",
+      "metadata": "PolyToots · Unity 6 Shader Graph／Blender · 中级教程 · 2025-12-15 21:30（北京时间）拆解发布",
+      "summary": "作者用六向着色让粒子面片产生接近体积受光的观感，随后演示从 Blender 烟雾模拟烘焙相应贴图。能对照灯光方向、Sprite 形状和烟雾整体厚度。",
+      "value": "把同一张烟雾面片放到正光和逆光下，对比无光照图与六向图。检查光转到侧面时烟边的薄处与中心暗部。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=XqYqNhAjBjE"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者教程中的伪体积烟和点光演示。",
+          "source": "https://i.ytimg.com/vi/XqYqNhAjBjE/maxresdefault.jpg",
+          "src": "content/monthly/2026-01/8ab48cbcd0e98ca6.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Impact Frames｜把高反差剪影控制在命中的短时段",
+      "label": "Impact Frames · 高反差",
+      "topic": "实时材质特效",
+      "metadata": "Lush／Veffects · Unreal Engine · 社区拆解 · 2026-01-13 23:25（北京时间）原文发布",
+      "summary": "作者参考社区的黑白冲击帧，并在工具中加入径向冲击波、LUT、反相、对比度和亮度调整。帖中 Unreal 版已有演示，Unity 版本当时仍在准备。",
+      "value": "只在一次命中的短几帧开启高反差并逐帧回看。比较反相、线性提亮和加入冲击波时，哪些区域应该保持剪影。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/easy-impact-frames-for-unreal-engine-and-unity/30252"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的冲击帧和颗粒剪影演示。",
+          "source": "https://realtimevfx.com/uploads/default/optimized/3X/6/7/679a1a8a899cf459c3ba22dc9dfb8ef5c6931b9e_2_690x388.jpeg",
+          "src": "content/monthly/2026-01/59c2c1a9c38cc5eb.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "本期较有效的做法都让着色信息保持可分离。水下空间先有整体方向，局部材质再补层次；马赛克和锤纹金属先明确高度组织，再让颜色和反射沿同一结构变化。对于轮廓和冲击帧，固定相机并单独切换材质贡献，比一次把所有对比度叠满更容易验收。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "查阅了作者 X 原帖与 GitHub、YouTube、Real Time VFX、Games Artist 和既有 ArtStation 合集。部分 ArtStation 详情页本次受限，沿用已核验日期与原图。雪材质相关 ArtStation 分享追溯到 2025 年 11 月的原文，因此不计入本期。Pinterest 试查到的相关图钉未能核实为本期原作。",
+      "sources": []
+    }
+  ]
+}

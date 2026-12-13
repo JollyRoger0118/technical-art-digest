@@ -1,0 +1,260 @@
+{
+  "month": "2026-10",
+  "title": "10 月材质与渲染月报",
+  "start": "2026-09-15",
+  "end": "2026-10-14",
+  "intro": "这期把画面里的几种光分开看：一块块亮起的马赛克、逐像素绘制的夜景高光、发光却不该承担所有间接光的灯具，以及表面纹理下的冰晶层次。",
+  "cover": "content/monthly/2026-10/50b07c3a8acdb218.webp",
+  "gallery": "content/monthly/2026-10/bc16f530db7d2420.webp",
+  "recommendations": [
+    {
+      "title": "Living Mural · 交互马赛克",
+      "reason": "把受光判定做到砖块级，适合借鉴到像素墙、机关地板和动画拼贴。",
+      "itemId": "03"
+    },
+    {
+      "title": "Substrate · 风格化冰晶",
+      "reason": "同一套冰晶表现同时出现在小型晶簇和冰湖，便于对照近景材质与大面积水面的读法。",
+      "itemId": "08"
+    },
+    {
+      "title": "KPop Demon Hunters · 刺绣",
+      "reason": "用刺绣方向图解释舞台服装的扫光，也交代了材质如何扩成群演变体。",
+      "itemId": "02"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Serie｜在角色源文件里追踪手绘贴图到最终着色",
+      "label": "Serie · 手绘角色",
+      "topic": "角色材质与服装",
+      "metadata": "Mani Salguero · Blender／Substance Painter · LookDev 文件分享 · 2026-10-07 18:06（北京时间）资料报道",
+      "summary": "作者以《葬送的芙莉莲》的 Serie 为例，发布了含 Shader 的 Blender 文件、Painter 工程与讲解。资料把绘制过程和最终着色分开呈现，适合对照眼部、头发、皮肤各自的色调与明暗边缘。",
+      "value": "用同一张正面截帧比较 Painter 贴图与 Blender 渲染。记录哪些阴影和色块已经画进贴图，哪些才由场景主光形成。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/explore-stylized-lookdev-pipeline-with-serie-from-frieren-as-example"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的 Serie 角色造型与表面细节。",
+          "source": "https://cdn.80.lv/api/upload/meta/50535/images/6ac619a11aae9/contain_1200x630.jpg",
+          "src": "content/monthly/2026-10/d0fa682f569799fc.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "KPop Demon Hunters｜让舞台高光读出刺绣的走线",
+      "label": "KPop Demon Hunters · 刺绣",
+      "topic": "角色材质与服装",
+      "metadata": "Sony Pictures Imageworks／Adobe · Substance 3D · 团队采访 · 2026-10-02（原文标注日期）团队采访",
+      "summary": "团队对韩服和舞台装使用 Sampler 的刺绣滤镜，把各向异性高光方向图与法线、高度、粗糙度及颜色交给着色。群演服装以程序化流程复用底层结构，再扩出颜色和纹样变体。",
+      "value": "做一个有两组走线方向的刺绣徽章，在条形灯下转动布面。对比有无方向图的高光扫过情况，再把徽章换到第二种布底上。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://blog.adobe.com/en/publish/2026/10/02/kpop-demon-hunters-how-sony-pictures-imageworks-used-adobe-creating-global-phenomenon"
+        }
+      ],
+      "images": [
+        {
+          "caption": "Adobe 原采访采用的 Netflix 舞台剧照。",
+          "source": "https://blog.adobe.com/en/publish/2026/10/02/media_18fbbe28cb1a77b7bc8630269e8e95cbd9b411b27.jpg?width=1200&format=pjpg&optimize=medium",
+          "src": "content/monthly/2026-10/d9220bb3f91cae73.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Living Mural｜让光按整块马赛克跳变",
+      "label": "Living Mural · 交互马赛克",
+      "topic": "风格化表面与灯光",
+      "metadata": "Oday Abuzaeed · Unreal Engine／Substance 3D · 作者作品 · 2026-10-11（北京时间）原文发布",
+      "summary": "作者让平面马赛克具有三轴受光。当光斑覆盖瓷片达到约 25% 时，整块才变亮，让光扫过画面时保持瓷片的整体感。地面花朵也按块做开合互动。",
+      "value": "做一面 10×10 的拼贴墙，用扫过的光对照逐像素渐变与逐块阈值。先在远景看是否读得出图案，再检查阈值附近会不会跳闪。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/Z0l6KG"
+        }
+      ],
+      "images": [
+        {
+          "caption": "ArtStation 合集保存的原作画面。",
+          "source": "https://www.artstation.com/artwork/Z0l6KG",
+          "src": "content/monthly/2026-10/32552f973bdcd34f.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Painted Edges｜沿网格边缘画一条可磨损的色带",
+      "label": "Painted Edges · 笔触边缘",
+      "topic": "风格化表面与灯光",
+      "metadata": "RafaSC · Unreal Engine 5 · 作者演示 · 2026-09-21 23:30（北京时间）原文发布",
+      "summary": "作者把手绘感边带封成可叠到现有材质上的材质函数，宽度、颜色和磨损可单独调。示例依赖倒角或平滑法线，作者注明 Path Tracer 不兼容。",
+      "value": "用同一个纸盒做硬边和一段倒角两版，固定相机拉近拉远，观察色带连续性及 TAA 下的稳定性。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=gOgoqDILd-Q"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的边缘色带与磨损演示。",
+          "source": "https://i.ytimg.com/vi/gOgoqDILd-Q/maxresdefault.jpg",
+          "src": "content/monthly/2026-10/d145ba59e3b36f1f.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Glitch Hunt｜给像素画手绘高光与 Bloom 的信息",
+      "label": "Glitch Hunt · 像素光照",
+      "topic": "风格化表面与灯光",
+      "metadata": "Early Sun · Unity · 开发日志 · 2026-10-01 01:01（北京时间）原文发布",
+      "summary": "团队为赛博朋克像素场景单独制作动态照明，同时逐像素手绘高光和 Bloom 数据。亮面形状可以随美术表达调整，夜景中的招牌与受光表面也能分别控制。",
+      "value": "用一张场景贴图和两盏可移动灯，制作小块高光遮罩。比较直接整张图片 Bloom 与只让关键像素发光时的轮廓可读性。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=JjBkznEKVII"
+        }
+      ],
+      "images": [
+        {
+          "caption": "Early Sun 官方展示的 Glitch Hunt 游戏画面。",
+          "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966400/db640d4f03e24d2f226d02c2a5f143cfe9c47f90/ss_db640d4f03e24d2f226d02c2a5f143cfe9c47f90.1920x1080.jpg?t=1795445613",
+          "src": "content/monthly/2026-10/600963c2c7dc8518.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Lumen 室内降噪｜把视觉发光与照明贡献拆开",
+      "label": "Lumen · 室内发光",
+      "topic": "风格化表面与灯光",
+      "metadata": "Aleksander Goryachev · UE5／Lumen · 作者拆解 · 2026-10-02 01:04（北京时间）拆解发布",
+      "summary": "案例从自发光面亮度和面积排查噪声，并把窗外发光平面和负责布光的局部灯分开。作者讨论了屏幕空间追踪怎样继续读取画面里很亮的像素，并演示窗框阴影与顶灯的调整。",
+      "value": "固定曝光与镜头，把小而亮的发光面分别设为可见、参与间接光和由灯补照。对比暗区噪声、窗框投影和出画后的变化。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/suppressing-noise-without-sacrificing-lighting-quality-when-using-unreal-engine-s-lumen"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者示例中使用局部光源组织的室内画面。",
+          "source": "https://cdn.80.lv/api/upload/meta/50446/images/6abe56cac0718/contain_1200x630.jpg",
+          "src": "content/monthly/2026-10/cb6b0a44d26ed9a2.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Vintage Tin Canister｜用粗糙度让旧印花金属成立",
+      "label": "旧锡罐 · 印花与锈迹",
+      "topic": "表面细节与透明介质",
+      "metadata": "Hosun Lee · Substance Designer／Painter／Marmoset · 作者拆解 · 2026-10-09 04:08（北京时间）拆解发布",
+      "summary": "作者先在 Designer 建立遮罩，再到 Painter 叠加底材、印花和受环境影响的磨损。文章用底色与粗糙度的直方图监控范围，避免色彩与反光变化堆在同一层。",
+      "value": "在同一面罐身做干净印花、磨损印花和裸露金属，用一盏条形光扫过。尽量先通过高光轮廓来分辨三者，再增加颜色对比。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/vintage-tin-canister/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原文中的复古锡罐成品。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/10/Canister-Project-Goal-01.jpg",
+          "src": "content/monthly/2026-10/43cbf84577f220ec.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "风格化 Substrate 冰晶｜从晶簇铺到冰湖",
+      "label": "Substrate · 风格化冰晶",
+      "topic": "表面细节与透明介质",
+      "metadata": "Marco Rangel · UE5.8 Substrate／Houdini · 作者演示 · 2026-09-30 23:46（北京时间）原文发布",
+      "summary": "作者展示用 Substrate 搭建的实时冰材质，样片包括由 Houdini 生成的晶体与冰湖。晶簇图能看到亮轮廓、冷色内部和裂纹之间的分工，公布内容以效果与实时控制为主。",
+      "value": "把同一冰材质分别放到尖晶体和低坡度冰面，比较可见裂纹与亮边。根据视角分别设置尺度和强度，检查亮纹会不会压住体积。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=H8s7yIB0oew"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的蓝色晶簇，显示内部纹理和边缘亮度。",
+          "source": "https://i.ytimg.com/vi/H8s7yIB0oew/maxresdefault.jpg",
+          "src": "content/monthly/2026-10/e3451431d2c6c031.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Unity Planet Shader｜用材质表现行星的球面和边缘",
+      "label": "Unity · 行星材质",
+      "topic": "表面细节与透明介质",
+      "metadata": "Emperon · Unity Shader Graph · 中级教程 · 2026-10-06 07:12（北京时间）拆解发布",
+      "summary": "作者在 Shader Graph 中搭建行星材质，提供演示使用的星球贴图入口。成片里亮面地表、暗面与掠射角边缘三处可分别观察，适合入手做远景星球的第一版外观。",
+      "value": "固定一盏方向光绕球体旋转，分别检查昼夜边界与外圈亮度。从远处看时让边缘仅起强调作用，确认地表色块仍可见。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=9poA4xsUa5o"
+        }
+      ],
+      "images": [
+        {
+          "caption": "教程画面中的行星球面与边缘高光。",
+          "source": "https://i.ytimg.com/vi/9poA4xsUa5o/maxresdefault.jpg",
+          "src": "content/monthly/2026-10/72d8e745416f50dd.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Houdini 写实瀑布｜把主水流、白水与水雾分出去调",
+      "label": "Houdini · 写实瀑布",
+      "topic": "表面细节与透明介质",
+      "metadata": "Arbaz Malik · Houdini／Solaris／Karma · 进阶工程拆解 · 2026-10-12 20:42（北京时间）原文发布",
+      "summary": "作者公开了包含不同特效层以及 Solaris、Karma 渲染设置的 HIP 工程。可对照主瀑布的水束、落水后的白水和不同位置的水雾，再看这些层在最终镜头里怎样交叠。",
+      "value": "先渲染没有水雾的水柱，再逐层开白水与雾，逐项检查落水位置、体积与高光；用短镜头测试每层贡献。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/how-to-create-realistic-waterfall-vfx-in-houdini"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的水流、白水和瀑底雾效。",
+          "source": "https://cdn.80.lv/api/upload/meta/50603/images/6accd5c535ff8/contain_1200x630.jpg",
+          "src": "content/monthly/2026-10/faf7487f9ef4292d.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "几项风格化工作把能否读出表面建立在光的控制粒度上。马赛克按块响应，刺绣按纤维方向扫光，像素场景按色块挑发光部位。用低成本的固定镜头逐层开关，往往能在材质细化前发现多余的光泽或颜色。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "历史补档以作品首发或作者拆解的发布日期为准。选题查阅了 ArtStation 合集、X 作者帖、YouTube、Real Time VFX、Games Artist、80 Level、工作室技术博客与既有技术周报，并将通讯与「渲染发现」当作线索。部分 ArtStation 详情页本次返回 403，使用此前按作品核实过的合集记录和本地原图。部分历史资料索引无法打开，Pinterest 搜索未取得可追溯的本期原作，未据其转载日期收录。",
+      "sources": []
+    }
+  ]
+}

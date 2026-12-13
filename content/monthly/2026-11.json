@@ -1,0 +1,260 @@
+{
+  "month": "2026-11",
+  "title": "11 月材质与渲染月报",
+  "start": "2026-10-15",
+  "end": "2026-11-14",
+  "intro": "本期把皮肤、积雪、枯枝地表、瀑布和晶体特效放在一起，重点看经过美术选择的表面层次怎样保留在角色转面、环境换季和远近镜头中。",
+  "cover": "content/monthly/2026-11/ebc566f3c57b62b9.webp",
+  "gallery": "content/monthly/2026-11/17869a0d26eef59f.webp",
+  "recommendations": [
+    {
+      "title": "Adorable Adventures · 瀑布",
+      "reason": "同一条瀑布有视距和穿行对照，能看清交叉水幕、飞溅与镜头水滴各自该做多少。",
+      "itemId": "08"
+    },
+    {
+      "title": "Sumzap · 卡通皮肤散射",
+      "reason": "用同一角色对比四种散射方案，便于对照在哪里需要透感、哪里必须保住 Toon 分界。",
+      "itemId": "01"
+    },
+    {
+      "title": "森林地表 · 根系与落叶",
+      "reason": "根系生长方式、多层地面覆盖和可平铺约束在同一个 Designer 案例里得到说明。",
+      "itemId": "04"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Sumzap Toon SSS｜用同一个角色比较四种皮肤散射",
+      "label": "Sumzap · 卡通皮肤散射",
+      "topic": "角色皮肤与服装",
+      "metadata": "Sumzap 工程团队 · Unity URP／Unity Toon Shader · 进阶对照 · 2026-10-20 09:00（北京时间）原文发布",
+      "summary": "团队对比屏幕空间模糊、纹理空间扩散、预积分和基于厚度的近似透射，再用遮罩和分阶强度让散射贴合 Toon 画面。遮罩能把透感限制在耳缘、面颊等需要的部位，保留清楚的明暗边界。",
+      "value": "给同一角色正面与侧逆光各拍一组，用无散射、厚度透射和带透射遮罩三版对照。重点看耳朵和脸颊亮起时，脸部影色是否还能识别。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://tech.sumzap.co.jp/entry/toon-shader-subsurface-scattering"
+        }
+      ],
+      "images": [
+        {
+          "caption": "Sumzap 原文中同一角色的 SSS 对照。",
+          "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/s/sumzap_engineer/20260907/20260907152003.png",
+          "src": "content/monthly/2026-11/d28fc634a757e4d9.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Substrate Skin｜把皮肤散射、两层反射和绒毛拆开",
+      "label": "Substrate · 皮肤与微绒",
+      "topic": "角色皮肤与服装",
+      "metadata": "Ben Cloward · UE Substrate · 作者 X 技术帖 · 2026-10-22 23:03（北京时间）原文发布",
+      "summary": "作者在 X 说明教程把皮肤外观分成表面下散射、双瓣反射和 Fuzz。双瓣反射有利于分别控制比较集中的亮部与宽柔的光泽，微绒进一步调节掠射角表现。",
+      "value": "用同一主光转动头部，顺序切换散射、第二反射瓣和 Fuzz，分别看面颊肤色、鼻梁高光宽度和轮廓。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://x.com/BenCloward/status/2113285211995992257"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者 X 原帖的 Substrate 皮肤教程卡片。",
+          "source": "https://pbs.twimg.com/card_img/2131065130070740992/jS7dreSK?format=jpg&name=medium",
+          "src": "content/monthly/2026-11/68a3b9c192fe8696.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Galatea｜用月光同时验收皮肤、蕾丝与织物",
+      "label": "Galatea · 月光角色",
+      "topic": "角色皮肤与服装",
+      "metadata": "Alex Borkovskiy · Painter／Marmoset／Arnold · 作者拆解 · 2026-11-10 13:47（北京时间）拆解发布",
+      "summary": "作者把发卡、蕾丝 alpha 和不同表面分开管理，皮肤的颜色与粗糙度按 Arnold 中的 SSS 表现调整。从月光角色的多个视角可以对照发丝剪影、细密蕾丝和亮色皮肤怎样共存。",
+      "value": "同一角色先用中性布光辨认面料，再用冷色侧光测试。检查皮肤、布面及蕾丝在亮度接近时，能否只靠光泽和剪影区分。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/making-an-ethereal-moonlight-inspired-fantasy-character-in-3d"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原采访的角色远景、肖像和侧面组合。",
+          "source": "https://cdn.80.lv/api/upload/meta/50913/images/6aedd8f856ae5/contain_1200x630.jpg",
+          "src": "content/monthly/2026-11/14fc2b86912dc056.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "森林地表｜让根长出分支，再平铺泥土和落叶",
+      "label": "森林地表 · 根系与落叶",
+      "topic": "场景表面与季节",
+      "metadata": "Zeqi Mu · Substance Designer／UE · 作者拆解 · 2026-10-19 21:03（北京时间）拆解发布",
+      "summary": "作者用 Scatter Splines on Splines 形成树根的分叉，叠加多种土壤与植物层，控制过于醒目的形状以减轻重复。展示阶段可对照材质球，并在 UE 中加入 Nanite 位移及苜蓿叶散射遮罩。",
+      "value": "先做只有主根、细根和土底的平铺样本，检查四块拼接的重复，再加入苔藓、枯叶等小层。用远景和近景分别验收。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/making-realistic-tileable-forest-floor-material-using-substance-3d-designer-s-nodes"
+        }
+      ],
+      "images": [
+        {
+          "caption": "森林地表材质球，根系、苔叶与土壤层可分辨。",
+          "source": "https://cdn.80.lv/api/upload/meta/50633/images/6acfb6609d999/contain_1200x630.jpg",
+          "src": "content/monthly/2026-11/57856ecdc353047c.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "覆盖材质｜让同一资产积雪、长苔并随物体局部融化",
+      "label": "覆盖材质 · 积雪与融化",
+      "topic": "场景表面与季节",
+      "metadata": "RafaSC · UE5 · 作者演示 · 2026-10-24 17:11（北京时间）原文发布",
+      "summary": "作者展示把积雪、苔藓或落叶叠到现有表面，并提供运行时天气与跟随物体的融化区。小屋与树林的演示适合对照覆盖厚度、面积和局部变化的关系。",
+      "value": "挑一个有坡屋顶和竖墙的模块，先定积雪该停留的表面，再移动一个融雪物体。检查融雪圈边缘在跨资产与入镜时是否自然。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=3PSU6XCZ6zU"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示覆盖材质切换前后的房屋与植被。",
+          "source": "https://i.ytimg.com/vi/3PSU6XCZ6zU/maxresdefault.jpg",
+          "src": "content/monthly/2026-11/02f1234687169085.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Shar Temple｜用一组紫石、金嵌线和贴花扩成整座神殿",
+      "label": "Shar Temple · 材质套件",
+      "topic": "场景表面与季节",
+      "metadata": "Mandar Warde · UE5／Substance Designer · 作者拆解 · 2026-11-13 19:35（北京时间）拆解发布",
+      "summary": "作者用少量平铺材质、Trim 与 Decal 构造大部分场景，只对关键资产保留独特纹理。紫色石材、地面金线、大圆形构件和红色植被从材质与布景两方面维持视觉识别。",
+      "value": "取一个拱门、楼梯和地台，用同一套石墙与金嵌线拼三种构件。记录重复最明显的区段，再决定哪里需要独特贴花。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://80.lv/articles/building-real-time-temple-environment-in-ue5-inspired-by-baldur-s-gate-3"
+        }
+      ],
+      "images": [
+        {
+          "caption": "神殿场景及地面装饰细节。",
+          "source": "https://cdn.80.lv/api/upload/meta/51009/images/6af6e08d560cc/contain_1200x630.jpg",
+          "src": "content/monthly/2026-11/304c0b11c761f47d.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Physics Scatter｜先让碎石真正堆起来，再烘成材质",
+      "label": "Physics Scatter · 碎石堆积",
+      "topic": "场景表面与季节",
+      "metadata": "Gilad3D · Substance Designer · 中级教程 · 2026-11-09 02:18（北京时间）拆解发布",
+      "summary": "教程从导入不同岩石和纹理开始，用散布和物理模拟让碎片在地面堆积，之后烘焙结果回 Designer。后半部分还展示堆叠节点、散布遮罩和逐对象变化。",
+      "value": "用三种碎片在同一区域分别做普通随机散布和物理解算。比较接触、朝向、交叠与边缘，再判断该用真实网格还是平铺图。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=EKj001mEhJw"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 Designer 中制作的碎石堆积示例。",
+          "source": "https://i.ytimg.com/vi/EKj001mEhJw/maxresdefault.jpg",
+          "src": "content/monthly/2026-11/2ee5f61c5659068f.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Adorable Adventures｜用交叉面片做有体积的瀑布",
+      "label": "Adorable Adventures · 瀑布",
+      "topic": "水火与结晶特效",
+      "metadata": "Simon Trümpler · 实时游戏特效 · 作者迭代记录 · 2026-10-21（北京时间）原文发布",
+      "summary": "瀑布主体用交叉面片与滚动纹理取得厚度感，落水点用环形水波和飞溅补表现，穿行时再加镜头水滴。作者展示不同观察距离的迭代，并讨论控制 overdraw。",
+      "value": "用两层交叉面片做水幕原型，绕到侧面并从内部穿过。优先看水束剪影是否成立，再加底部飞溅和近镜水滴。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/31E68D"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原作者发布的瀑布和场景展示。",
+          "source": "https://www.artstation.com/artwork/31E68D",
+          "src": "content/monthly/2026-11/8308bfedec8f9587.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Crystal Rose｜让晶体烟和发光束各有轮廓",
+      "label": "Crystal Rose · 冰晶烟",
+      "topic": "水火与结晶特效",
+      "metadata": "Denierux · Maya／Amplify Shader Editor · 社区作者拆解 · 2026-10-27 21:55（北京时间）拆解发布",
+      "summary": "作者用滚动纹理搭主体，把附加纹理与溶解结合成晶体烟，并在其他招式里控制晶面的朝向、显隐和扭曲。原帖能并排查看技能目标、分层与最终颜色。",
+      "value": "只做一道发光束和一缕晶体烟，停在消散中段，核对烟是否还保有晶体边缘。再用轻微扭曲验证它会不会抢过主光束。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/crystal-rose-aurelion-fan-art-breakdown/31934"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者放在社区拆解中对照的 Crystal Rose 技能画面。",
+          "source": "https://realtimevfx.com/uploads/default/optimized/3X/e/1/e1a0873a26334cb431a3a39efc67459afa153f6c_2_517x294.jpeg",
+          "src": "content/monthly/2026-11/59c75d8ee0bc01ee.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Gears of War: E-Day｜用分区组织火焰、烟与余烬",
+      "label": "Gears of War · 环境火焰",
+      "topic": "水火与结晶特效",
+      "metadata": "Christian Harding · 实时环境特效 · 作者作品 · 2026-11-14（北京时间）原文发布",
+      "summary": "作者展示大面积火焰、烟雾和余烬的环境画面，并记录发射器数量与过绘的成本。团队用分区工具组织火区，作者说明这样可以减少大量冗余发射器。",
+      "value": "先搭两个火区，分别按每团火和按区启动发射器。对照火焰密度、镜头可见范围与重叠层数，再看能否在保住背景火势的同时缩减发射器。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/G1kV8N"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原作中用火光和烟雾分出前后空间的场景。",
+          "source": "https://www.artstation.com/artwork/G1kV8N",
+          "src": "content/monthly/2026-11/29162400bb8d82c2.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "这个周期里，皮肤、积雪和森林地表都把有区分度的效果限制在特定区域。角色用透射遮罩保住卡通影色，场景以积雪层与主体材质分别验收，水火特效按观察距离或空间分区分配密度。先决定哪些变化应当只出现在局部，较容易控制后续叠层与成本。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "历史补档以作品首发或作者拆解的发布日期为准。选题查阅了 ArtStation 合集、X 作者帖、YouTube、Real Time VFX、Games Artist、80 Level、工作室技术博客与既有技术周报，并将通讯与「渲染发现」当作线索。部分 ArtStation 详情页本次返回 403，使用此前按作品核实过的合集记录和本地原图。部分历史资料索引无法打开，Pinterest 搜索未取得可追溯的本期原作，未据其转载日期收录。",
+      "sources": []
+    }
+  ]
+}

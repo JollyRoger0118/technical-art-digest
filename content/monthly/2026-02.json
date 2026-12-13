@@ -1,0 +1,264 @@
+{
+  "month": "2026-02",
+  "title": "2 月材质与渲染月报",
+  "start": "2026-01-15",
+  "end": "2026-02-14",
+  "intro": "这期的半透明塑料、动态照明玻璃、绒面和卡通排线适合并读。相似的体积观感可能来自表面节点、几何结构或透视关系，测试时要固定灯光和相机从不同角度对照。",
+  "cover": "content/monthly/2026-02/3781b8529a64e2cd.webp",
+  "gallery": "content/monthly/2026-02/be86b4f0de9d055e.webp",
+  "recommendations": [
+    {
+      "title": "Atomic Purple · 半透明紫壳",
+      "reason": "透明紫壳让外表磨损、注塑纹和内部零件同时可见。",
+      "itemId": "04"
+    },
+    {
+      "title": "Unity URP · 动态灯光下的玻璃",
+      "reason": "在动态灯光下比较基础玻璃的折射、表面明暗和背景可读性。",
+      "itemId": "07"
+    },
+    {
+      "title": "Blender · 视差绒面",
+      "reason": "用材质视差表达绒毛，适合评估贴近与掠射角的颗粒层次。",
+      "itemId": "03"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "Arcane 风格皮肤｜用程序节点把笔触与色温组织进皮肤",
+      "label": "Blender · 手绘感皮肤",
+      "topic": "角色皮肤与风格纹理",
+      "metadata": "Comfee Mug · Blender · 中级节点教程 · 2026-01-23 01:30（北京时间）拆解发布",
+      "summary": "作者逐个解释用于皮肤的纹理节点组，以及怎样在视口合成中预览效果。整个皮肤外观用程序材质建立，可在不同模型上调整色块和细节。",
+      "value": "用中性模型在固定曝光下分别启用肤色变化和较细的笔触，换侧光查看哪部分有助于肌肉转面，哪部分应该减弱。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=hXgflY8NAOo"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的程序化风格皮肤表面。",
+          "source": "https://i.ytimg.com/vi/hXgflY8NAOo/maxresdefault.jpg?v=697223dc",
+          "src": "content/monthly/2026-02/59b8778f64b499ba.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Epic 漫画墨线｜用单向与交叉排线组织阴影",
+      "label": "Epic · 漫画交叉排线",
+      "topic": "角色皮肤与风格纹理",
+      "metadata": "Unreal Engine Animation Hub · UE 材质 · 中级官方教程 · 2026-01-24 01:01（北京时间）拆解发布",
+      "summary": "教程沿用系列此前构建的风格化材质，加入用于单向排线与交叉排线的纹理。不同的线密度能在保留物体形状的同时表达明暗变化。",
+      "value": "给同一角色设置一层单线和一层交叉线，拉远相机对比摩尔纹、静止阴影边界和运动时排线的稳定性。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=rpmm3PPxJzM"
+        }
+      ],
+      "images": [
+        {
+          "caption": "Epic 示例中的黑白排线角色。",
+          "source": "https://i.ytimg.com/vi/rpmm3PPxJzM/maxresdefault.jpg",
+          "src": "content/monthly/2026-02/3c2ac3a742c33c2b.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Fluffy Shader｜用视差股线给绒面做近景层次",
+      "label": "Blender · 视差绒面",
+      "topic": "角色皮肤与风格纹理",
+      "metadata": "Robin Janowsky／MrRolord · Blender · 作者实验 · 2026-01-30 16:43（北京时间）原文发布",
+      "summary": "作者的 Parallax Strand Shader 在材质中模拟成束的绒毛，并在毯子、座椅和包覆织物上演示。正面能读到纤维密度，侧面适合观察厚度错觉和轮廓边界。",
+      "value": "用球面和一块厚坐垫在同样灯光下比较绒毛长度与掠射角，再决定哪些轮廓处需要真正的几何纤维。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=ozJih6ibQ4I"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的绒面交界与视差纤维。",
+          "source": "https://i.ytimg.com/vi/ozJih6ibQ4I/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gTCgrMA-i85f_Aw4Ilt7xywYY4OoEIOCoAQ==&rs=AOn4CLBo7WhTE9ZwygsLRlTo_mHU3k3a1w",
+          "src": "content/monthly/2026-02/44265c9f20a09ae7.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Atomic Purple Game Boy Color｜给半透紫壳保住注塑与磨砂细节",
+      "label": "Atomic Purple · 半透明紫壳",
+      "topic": "硬表面与装饰材质",
+      "metadata": "Thibault Miniou · Painter／Designer／Marmoset · 作者拆解 · 2026-02-01 20:28（北京时间）拆解发布",
+      "summary": "作者用自制 alpha 与 Designer 节点做壳体法线，叠加合模线、注塑痕迹和细颗粒。多次试验后只为塑料壳输出法线与粗糙度贴图，和其他表面分别管理。",
+      "value": "先调壳体厚度感与内部部件亮度，再打开模具边和粗糙度微变化。观察外壳反光会不会让内部零件完全消失。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/ap-game-boy-color/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原作品的 Atomic Purple 半透明外壳和内构件。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/01/1-4.jpg",
+          "src": "content/monthly/2026-02/00f2d1d8300f8b4a.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Japanese Mosaic｜让图案嵌进灰泥的连续表面",
+      "label": "Japanese Mosaic · 灰泥与镶嵌",
+      "topic": "硬表面与装饰材质",
+      "metadata": "Elizaveta Ivanova · Substance Designer／Blender · 作者拆解 · 2026-02-09 23:36（北京时间）拆解发布",
+      "summary": "作者先用主遮罩和边缘检测做镶嵌形状，再结合 Bevel、Height Blend 与 Flood Fill 梯度调整灰泥和边缘高低。花岗岩感颗粒在底色层中降低图案的平整感。",
+      "value": "分别渲染正光与斜光，检查镶嵌与灰泥是彼此接合还是单纯贴在表面。先压住缝隙高度，再用细颗粒强化质地。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/japanese-mosaic/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的装饰马赛克与灰泥。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/02/image_01.jpg",
+          "src": "content/monthly/2026-02/e442cd9106d6991a.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Stylized Rock Study｜用 Unlit 预览审视手绘石块的大色面",
+      "label": "岩石 · 手绘色块",
+      "topic": "硬表面与装饰材质",
+      "metadata": "Gen Amos · Marmoset Toolbag · 作者材质研究 · 2026-01-30 04:55（北京时间）原文发布",
+      "summary": "作者用一组风格化岩石练习手绘材质，采用 Marmoset 的 Unlit 预览来检查底色表现。成品可观察石面转折如何通过形体与色面相互支持。",
+      "value": "用灰色背景比较 Unlit 与实时打光两版，确认识别棱角需要的是更大的色块或明暗边界，再加苔藓和细节。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/stylized-rock-study/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在 Unlit 视图中展示的岩石组。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/01/final_01.jpg",
+          "src": "content/monthly/2026-02/eefe70a10c9b5328.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Unity 受光玻璃｜用动态灯光检查折射的辨识度",
+      "label": "Unity URP · 动态灯光下的玻璃",
+      "topic": "硬表面与装饰材质",
+      "metadata": "Mirza Beig · Unity 6.2 URP · X 作者示例与图文教程 · 2026-01-29 10:41（北京时间）拆解发布",
+      "summary": "作者在 X 发布受光玻璃与折射演示，并附逐步图文。样例采用动态照明，适合看亮边和背后的颜色如何随灯与几何位置改变。",
+      "value": "在玻璃后放黑白条纹与一盏移动灯，先验收折射方向，再调照片般反光的强度。看多层透明叠加时背景信息是否仍明确。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://x.com/TheMirzaBeig/status/2016703233486451115"
+        },
+        {
+          "label": "作者图文教程",
+          "url": "https://x.com/TheMirzaBeig/status/2016702324576579644"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者 X 帖的动态光环境玻璃演示。",
+          "source": "https://pbs.twimg.com/amplify_video_thumb/2016702449537671169/img/S5_HCCV7vIz9qpaK?format=webp&name=large",
+          "src": "content/monthly/2026-02/922fa6ad8ea7d070.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Stylized Water Explorations｜同一套水体在动漫、热带和沼泽间换风格",
+      "label": "风格化水体 · 四种材质",
+      "topic": "水体与动态特效",
+      "metadata": "Anthony D. · Unreal Engine／Blueprint · 作者研究 · 2026-02-12（北京时间）原文发布",
+      "summary": "作者为河流、瀑布与网格湖海探索 Blueprint 和样条控制，并提供多种包括动漫、热带和沼泽的材质变化。2 月 12 日发布的是原作，后续补传的视频另有日期。",
+      "value": "用一段短河道对照水深色、表面流向和岸边泡沫，先锁定共同的几何与运动，再换三种外观。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/RKvbeA"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者作品中的风格化水体样例。",
+          "source": "https://www.artstation.com/artwork/RKvbeA",
+          "src": "content/monthly/2026-02/6141f6f8dd6fdf50.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Magic Fire｜用蓝色自发光让森林里的火焰保持层次",
+      "label": "森林魔火 · 蓝色发光",
+      "topic": "水体与动态特效",
+      "metadata": "Lëwan Charreyron · Houdini／Karma／Nuke · 作者作品 · 2026-01-17（北京时间）原文发布",
+      "summary": "作者制作森林里的魔法火焰，用 Karma 渲染并在 Nuke 中合成。成品把集中发亮的蓝色火芯、地面淡蓝受光和外围森林暗部分开安排。",
+      "value": "把同一帧拆成火焰自发光、照向近景的补光和镜头泛光三层，依次去掉一层，检查火焰主体和森林远近是否还清楚。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/vbGwga"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的森林魔火成品画面。",
+          "source": "https://www.artstation.com/artwork/vbGwga",
+          "src": "content/monthly/2026-02/f3cb463367defd68.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Distortion Shield｜让扭曲与分层亮线共同界定球面",
+      "label": "扭曲盾 · 分层弧线",
+      "topic": "水体与动态特效",
+      "metadata": "Elias Ayberk · 实时材质效果 · 社区原帖 · 2026-02-14 05:14（北京时间）原文发布",
+      "summary": "作者展示以扭曲为基础的护盾效果，并说明可调整为声波或气泡。样片的亮线、半透明球面与背景扭曲可以分别识别，适合做防护类效果的视觉参照。",
+      "value": "先在格子背景前做低强度扭曲，再加球面局部的亮线。移动背景与摄像机，检查盾面是否会遮掉目标的主要轮廓。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/distortion-shield/30428"
+        }
+      ],
+      "images": [
+        {
+          "caption": "社区原帖的动态扭曲盾效果。",
+          "source": "https://realtimevfx.com/uploads/default/original/3X/8/d/8dac61fa532db6c9bb9f6f44bc6d0a6cd44ccfd3.gif",
+          "src": "content/monthly/2026-02/b643b832d41a36bb.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "两条透明材质案例让内部可见度成为可测条件。手持机需要同时读到外壳与内构件，场景玻璃要在不同光位保有折射。绒面和交叉排线则都需要换镜头距离检查，避免细节在远处混成杂点。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "查阅了 ArtStation、作者 X 帖与图文、YouTube、Real Time VFX 和 Games Artist。ArtStation 部分历史详情本次受限，作品时间和本地原图沿用已核实记录。Pinterest 试查图钉未能核实为这一期的作者原作。",
+      "sources": []
+    }
+  ]
+}

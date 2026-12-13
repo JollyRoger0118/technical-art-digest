@@ -1,0 +1,260 @@
+{
+  "month": "2026-08",
+  "title": "8 月材质与渲染月报",
+  "start": "2026-07-15",
+  "end": "2026-08-14",
+  "intro": "本期关注有状态变化的表面。植被生长、屋顶换季和积雪位移用到可独立验收的控制数据，透明玻璃和虹彩卡面则能看出材质如何随观察角改变常规色彩。",
+  "cover": "content/monthly/2026-08/2c67bf7e9ebc9410.webp",
+  "gallery": "content/monthly/2026-08/92098fed98ed64cc.webp",
+  "recommendations": [
+    {
+      "title": "WoodLand Pizzeria · 四季",
+      "reason": "一套手绘资产跨越昼夜和季节，能够为风格化换季场景提供对照。",
+      "itemId": "02"
+    },
+    {
+      "title": "After Us · 植被生长",
+      "reason": "高速生长、风动和远景 LOD 同时成立，值得研究顶点数据怎样交给现场控制。",
+      "itemId": "01"
+    },
+    {
+      "title": "实时积雪 · 表面与雪雾",
+      "reason": "雪面位移、粒子搬运和雪雾是分工明确的几个表现层。",
+      "itemId": "04"
+    }
+  ],
+  "items": [
+    {
+      "id": "01",
+      "title": "After Us｜把高速生长与风动信息烘进树的顶点",
+      "label": "After Us · 植被生长",
+      "topic": "场景材质与生长",
+      "metadata": "Edu Galan · Houdini／UE · 作者拆解 · 2026-08-03（北京时间）拆解发布",
+      "summary": "作者为树木高速生长制作表面与顶点 Shader，把生长和风的信息烘到顶点色与 UV，再从 Houdini HDA 接入引擎蓝图。远景的树叶用 impostor 与 LOD 控制成本。",
+      "value": "把发芽、主干生长、树冠展开各自设成可单测的状态，在远近切换时检查树的生长阶段是否同步。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/Jw9JR0"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者作品中的树木生长表现。",
+          "source": "https://www.artstation.com/artwork/Jw9JR0",
+          "src": "content/monthly/2026-08/e36a9d0816f5937a.webp"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "WoodLand Pizzeria｜让手绘材质跟着场景换季",
+      "label": "WoodLand Pizzeria · 四季",
+      "topic": "场景材质与生长",
+      "metadata": "EanWinnie · Substance Designer／Unreal Engine · 作者案例 · 2026-08-04（北京时间）原文发布",
+      "summary": "作者在 Designer 中把手绘材质参数化，以 UE PCG、三向投射和雪 Shader 搭建冬季版本。作品同时展示昼夜和季节变化，可观察屋顶、植被与地面的颜色如何联动。",
+      "value": "先对一面屋檐和邻接地面做冬夏两版，固定镜头比较积雪边界和手绘色块。在夜景下再检查雪和墙面的亮度关系。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/P4momL"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者贴出的风格化餐馆场景。",
+          "source": "https://www.artstation.com/artwork/P4momL",
+          "src": "content/monthly/2026-08/8b55f9cfc688da15.webp"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Withered Tree Vine｜用多种树皮给缠绕枯藤做连续变化",
+      "label": "枯藤 · 多层树皮",
+      "topic": "场景材质与生长",
+      "metadata": "Xiao Ming · SpeedTree／Painter／Marmoset · 作者拆解 · 2026-08-04 14:27（北京时间）拆解发布",
+      "summary": "作者先通过交错的木质结构建立缠绕感，在 Marmoset 烘焙 AO 等基础图，再用多种扫描树皮打破平铺重复。颜色用来保持粗藤内外侧、纹理过渡和枯死表面的辨识度。",
+      "value": "选三段转折朝向不同的枝条，用同一灯光对照树皮混合前后。看贴图方向会不会与几何生长方向冲突。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/withered-tree-vine/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的枯藤资产和缠绕表面。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/08/3.jpg",
+          "src": "content/monthly/2026-08/fb55eaa0b72adfa9.webp"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "实时积雪｜把位移面、被搬运的雪和腾起的雪雾分开",
+      "label": "实时积雪 · 表面与雪雾",
+      "topic": "场景材质与生长",
+      "metadata": "Dima Serebrennikov · Unity URP／HLSL · 社区技术拆解 · 2026-07-30 21:44（北京时间）原文发布",
+      "summary": "作者在 URP Shader 中用细分和遮罩位移表现雪面，并加了法线处理和闪粉。雪粒搬运和雾云则作为不同层，和被压低的雪面一起构成动态反馈。",
+      "value": "用一个球压过雪地，先只开雪面位移，再依次观察雪粉和雪雾。跟踪相机时检查近处细节是否挡住痕迹的连续形状。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://realtimevfx.com/t/realtime-snow-with-vfx-but-not-only-vfx/31375"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者在实时特效社区上传的积雪实验画面。",
+          "source": "https://realtimevfx.com/uploads/default/optimized/3X/d/e/de03952c48896cfed68f9fba7bffbfcc2d1fad84_2_690x388.jpeg",
+          "src": "content/monthly/2026-08/e3e881e2184a424d.webp"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Grimwood District｜用嵌入污垢、表层积尘和新污迹分出年代",
+      "label": "Grimwood · 模块积灰",
+      "topic": "建筑材质与表面磨损",
+      "metadata": "Mario Fernández · Unreal／Painter／Designer · 作者拆解 · 2026-07-28 04:13（北京时间）拆解发布",
+      "summary": "作者按底色、嵌入污垢、表层污垢和近期污迹组织道具表面。建筑模块共用可调底色、粗糙度、程序遮罩和逐实例变化的主材质，重复结构用 Trim Sheet。",
+      "value": "先做一面脏墙和一个主要道具，用相同流程做两段不同使用频率的区域。固定光位检查污垢尺度是否体现环境使用历史。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://gamesartist.co.uk/grimwood-district/"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的街区模块、道具与夜间光照。",
+          "source": "https://gamesartist.co.uk/wp-content/uploads/2026/07/Image_01B.jpg",
+          "src": "content/monthly/2026-08/321304fdaf511b6e.webp"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Stucco｜把抹刀痕与细砂噪点分配给不同尺度",
+      "label": "Stucco · 抹刀痕与颗粒",
+      "topic": "建筑材质与表面磨损",
+      "metadata": "Zant · Substance Designer · 中级节点拆解 · 2026-08-03 18:00（北京时间）拆解发布",
+      "summary": "作者逐节点解释水泥抹面的高度混合，分开构建有方向的抹刀痕、大块噪声、斑点与细条纹。最后从高度生成法线，再单独组织底色渐变。",
+      "value": "先上方向性大纹理，拿掉微噪声看斜光，再逐档打开细砂。做一张实际立面尺寸的平铺测试以检查痕迹长度。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=I8D-uHpQPpQ"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者展示的可平铺抹灰材质样张。",
+          "source": "https://i.ytimg.com/vi/I8D-uHpQPpQ/maxresdefault.jpg",
+          "src": "content/monthly/2026-08/367d3cd9f01ae410.webp"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Diablo 风格 UI 法球｜让界面容器读出液面与纵深",
+      "label": "UI 法球 · 表面与纵深",
+      "topic": "透明介质与特效",
+      "metadata": "Alex Sterneckert · UI 效果拆解 · 2026-07-30（北京时间）原文发布",
+      "summary": "作者用 Diablo 风格法球展示界面效果，适合观察容器内的体积、边缘高亮与填充变化。评价时可以把一眼能认出的外形与近距离可见的内部运动分开。",
+      "value": "用球形遮罩做一个双色资源法球，分别测试低值与高值、中性背景与复杂战斗背景，再决定哪些内部细节应该减弱。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/yAbQl5"
+        }
+      ],
+      "images": [
+        {
+          "caption": "原作者的 Diablo 风格 UI 法球配图。",
+          "source": "https://www.artstation.com/artwork/yAbQl5",
+          "src": "content/monthly/2026-08/5f24a414a890c0da.webp"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Prismatic Card｜让防伪色带随观察角度移动",
+      "label": "Unity · 棱彩卡面",
+      "topic": "透明介质与特效",
+      "metadata": "Egor Parfenov · Unity URP／HDRP · 设置教程 · 2026-07-22 02:12（北京时间）拆解发布",
+      "summary": "教程展示给卡面、标签和其他平面道具应用全息与虹彩材质。示例适合检查背景色、角度显色与卡面图案的分工。",
+      "value": "用一张浅底和一张深底的卡各做同一图案，转动到正视与掠射角。让棱彩强化层次，同时保持名称和分类图标清楚。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=Cxb3T4PuTcw"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者演示的棱彩卡面和角度色差。",
+          "source": "https://i.ytimg.com/vi/Cxb3T4PuTcw/maxresdefault.jpg",
+          "src": "content/monthly/2026-08/37f44cb737711aa4.webp"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "风格化玻璃｜用 Fresnel 三段色移勾出透明轮廓",
+      "label": "玻璃 · 三段 Fresnel 色移",
+      "topic": "透明介质与特效",
+      "metadata": "Whatever I Want Channel · UE 材质图 · 效果演示 · 2026-08-04 12:17（北京时间）原文发布",
+      "summary": "作者通过三段 Fresnel 色移突出玻璃边缘，用自发光切换到更亮的风格。透明区域和轮廓可分别观察，便于控制主体形状与色彩重心。",
+      "value": "用圆柱、带倒角方块和球三个模型看边缘色移，保持同一种材质参数。开启自发光后对照形状是否还清楚。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.youtube.com/watch?v=w5l1-Q9RUuA"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的 Fresnel 玻璃效果和材质节点展示。",
+          "source": "https://i.ytimg.com/vi/w5l1-Q9RUuA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGE4gVyhlMA-i85f_Aw4I8c7F0wYY4OoEIOCoAQ==&rs=AOn4CLC4CazCtx0C42VGHTZkqYTOxcmHgg",
+          "src": "content/monthly/2026-08/443677b6acf75f3b.webp"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Niagara Dynamic Mesh｜让粒子驱动连续的能量面",
+      "label": "Niagara · 动态能量面",
+      "topic": "透明介质与特效",
+      "metadata": "Nguyen Tan Sang · UE5／Niagara · 作者实验 · 2026-08-14（北京时间）原文发布",
+      "summary": "作者在 Niagara 中演示粒子运动驱动网格顶点，让表面随粒子连续变形。适合观察需要一整片面参与变形的能量膜或波面。",
+      "value": "先让四边形网格的顶点追随一圈粒子，固定相机检查交叠、折面与生灭时的突跳，再补发光和噪声。",
+      "sources": [
+        {
+          "label": "原文",
+          "url": "https://www.artstation.com/artwork/V8gwyX"
+        }
+      ],
+      "images": [
+        {
+          "caption": "作者的 Niagara 实时动态网格演示。",
+          "source": "https://www.artstation.com/artwork/V8gwyX",
+          "src": "content/monthly/2026-08/dff755f625518f8f.webp"
+        }
+      ]
+    }
+  ],
+  "trend": [
+    {
+      "text": "积雪、树木生长和换季质感都能拆成表面主材质与状态输出两层。抹灰墙与枯藤仍需要先解决大尺度形状，再补微小粗糙度变化。卡面和玻璃的角度型高光最适合在多背景和多形状下同时检查。",
+      "sources": []
+    }
+  ],
+  "audit": [
+    {
+      "text": "本期回查了 ArtStation、YouTube、Real Time VFX 与 Games Artist 的可核实原文。X 历史检索部分请求限流，Pinterest 未核实到本期原作。部分 ArtStation 页的发布日期和原图来自此前核实的作品合集。",
+      "sources": []
+    }
+  ]
+}
