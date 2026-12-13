@@ -49,11 +49,12 @@
   height: clamp(190px, 21vw, 310px);
 }
 .edition-art .mosaic { min-height: 0; height: 100%; }
-.mosaic { grid-template-rows: none; grid-auto-rows: minmax(0, 1fr); }
-.mosaic-cell:first-child { grid-column: 1; grid-row: 1; }
-.mosaic-cell:first-child:nth-last-child(4) { grid-row: 1 / span 2; }
-.mosaic-cell:first-child:nth-last-child(5) { grid-row: 1 / span 3; }
-.mosaic-cell:first-child:nth-last-child(2) { grid-column: 1 / -1; }
+.mosaic { position: relative; grid-template-rows: none; grid-auto-rows: minmax(0, 1fr); }
+.mosaic-pending { position: absolute; inset: 0 auto auto 0; width: 1px; height: 1px; opacity: 0; }
+.mosaic-cell:nth-child(1 of .mosaic-cell) { grid-column: 1; grid-row: 1; }
+.mosaic-cell:nth-child(1 of .mosaic-cell):nth-last-child(3 of .mosaic-cell) { grid-row: 1 / span 2; }
+.mosaic-cell:nth-child(1 of .mosaic-cell):nth-last-child(4 of .mosaic-cell) { grid-row: 1 / span 3; }
+.mosaic-cell:nth-child(1 of .mosaic-cell):nth-last-child(1 of .mosaic-cell) { grid-column: 1 / -1; }
 .mosaic-cell ~ .mosaic-placeholder { display: none; }
 .mosaic-placeholder { grid-row: 1; padding: 18px; font-size: clamp(18px, 3vw, 30px); }
 .monthly-cover { background: #101610; overflow: hidden; }

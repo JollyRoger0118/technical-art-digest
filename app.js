@@ -17,7 +17,7 @@ function mosaic(issue, eager = false) {
   const recommended = issue.recommendations.map(pick => issue.items.find(item => item.title === pick.title));
   const picks = [...new Set([...recommended, ...issue.items])].filter(item => item?.image).slice(0, 4);
   return `<div class="mosaic" aria-hidden="true">${picks.map(item => `
-    <div class="image-frame mosaic-cell"><img src="${esc(item.image)}" alt="" loading="${eager ? 'eager' : 'lazy'}" onerror="this.parentElement.remove()"></div>`).join('')}
+    <div class="image-frame mosaic-pending"><img src="${esc(item.image)}" alt="" loading="${eager ? 'eager' : 'lazy'}" onload="this.parentElement.classList.replace('mosaic-pending','mosaic-cell')" onerror="this.parentElement.remove()"></div>`).join('')}
     <div class="mosaic-placeholder">${esc(issue.title)}</div></div>`;
 }
 const issueLabel = issue => `${issue.start} — ${issue.end}`;
