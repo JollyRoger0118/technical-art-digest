@@ -9,6 +9,7 @@ import { promisify } from "node:util";
 const run = promisify(execFile);
 const root = fileURLToPath(new URL("../", import.meta.url));
 const output = path.join(root, "content", "monthly");
+const noteDirectory = path.join("Worknotes", "010渲染月报");
 const monthPattern = /^\d{4}-(0[1-9]|1[0-2])$/;
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
 const issueNames = /^渲染材质月报 (\d{4}-\d{2})\.md$/;
@@ -99,7 +100,7 @@ async function exportImage(vault, relative, temporary, assetDir, width) {
   const source = await fs.realpath(path.resolve(vault, relative));
   const inVault = path.relative(vault, source);
   required(inVault && !inVault.startsWith("..") && !path.isAbsolute(inVault)
-    && /^Worknotes[\\/](001渲染学习|011技术周报|012技术日报)[\\/]/u.test(inVault)
+    && inVault.startsWith(path.join(noteDirectory, "渲染月报附件") + path.sep)
     && /\.(png|jpe?g|webp|gif)$/i.test(source), "Unexpected attachment outside report folders");
   const bytes = await fs.readFile(source);
   const fingerprint = createHash("sha256").update(`v1:${width}:`).update(bytes).digest("hex").slice(0, 16);
@@ -154,7 +155,7 @@ async function validate() {
 
 async function sync(vaultArg, requested) {
   const vault = await fs.realpath(vaultArg);
-  const notes = path.join(vault, "Worknotes", "011技术周报");
+  const notes = path.join(vault, noteDirectory);
   const months = requested.length ? [...new Set(requested)] :
     (await fs.readdir(notes)).flatMap(name => name.match(issueNames)?.[1] ?? []);
   required(months.length && months.every(month => monthPattern.test(month)), "Supply at least one valid note month");
