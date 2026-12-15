@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
   "title": "12 月材质与渲染月报",
-  "start": "2026-12-01",
-  "end": "2026-12-13",
-  "intro": "扩查 X、Pinterest、YouTube 和实时特效社区后，本期精选 12 个材质案例。首发和拆解日期分别标注。看图时可以留意光源转向后哪些细节会变，镜头拉远后哪些特征还在，以及哪些参数值得交给美术单独控制。",
-  "cover": "content/monthly/2026-12/e05bc2b111ecc3e3.webp",
+  "start": "2026-11-15",
+  "end": "2026-12-14",
+  "intro": "本期保留 12 个主案例，补入 11 月的角色织物与植被拆解，以及 12 月 14 日的石砖对照。对照图可以帮助判断换光、改变视角或拉远镜头之后，哪些细节仍然成立。",
+  "cover": "content/monthly/2026-12/845f694a839d4ad2.webp",
   "gallery": "content/monthly/2026-12/b35be3f45934029a.webp",
   "recommendations": [
     {
@@ -30,12 +30,16 @@
       "label": "Mouth · 手绘受光",
       "topic": "角色着色",
       "metadata": "Andres Castañeda · 12 月 2 日首发 · Unreal Engine 5 · 带节点图",
-      "summary": "牙齿、红色肉面和灰蓝外皮保持各自的画笔质感。作者让材质参与实时受光与投影，再叠加 MatCap、假轮廓光和描边。",
-      "value": "固定曝光，对同一个头雕轮流打正光与侧逆光。先关掉 MatCap 和假轮廓光看贴图与阴影，再逐层恢复，检查高光有没有盖住关键笔触。",
+      "summary": "牙齿、红色肉面和灰蓝外皮保持各自的画笔质感。作者让材质参与实时受光与投影，再叠加 MatCap、假轮廓光和描边。  横向对照：财津大睦／Sumzap 于 11 月 20 日 09:00（北京时间）发布 Unity 卡通织物拆解。作者用遮罩分开控制拉伸与厚度，按视角改变透肤程度，并让高光沿纤维方向呈带状变化。Mouth 要保住手绘笔触，织物则需要用视角变化表现纤维。",
+      "value": "固定曝光，对同一个头雕轮流打正光与侧逆光。先关掉 MatCap 和假轮廓光看贴图与阴影，再逐层恢复，检查高光有没有盖住关键笔触。 对织物补做旋转相机测试，分别关闭角度透肤和各向异性高光，看哪一层主导掠射质感。",
       "sources": [
         {
           "label": "作品原帖",
           "url": "https://www.artstation.com/artwork/vDR5Aa"
+        },
+        {
+          "label": "Sumzap 工作室原文",
+          "url": "https://tech.sumzap.co.jp/entry/toon-character-tights-wet-expression"
         }
       ],
       "images": [
@@ -48,6 +52,11 @@
           "caption": "作者公布的 UE 材质图，可对照节点组与材质球效果。",
           "source": "https://cdna.artstation.com/p/assets/images/images/104/486/634/large/andres-castaneda-unrealenginematerialgraph.jpg?1796130640",
           "src": "content/monthly/2026-12/e2e9db385cbf72fc.webp"
+        },
+        {
+          "caption": "Sumzap 的卡通织物样张，可观察深色织物与肤色的过渡。",
+          "source": "https://cdn-ak.f.st-hatena.com/images/fotolife/s/sumzap_engineer/20261022/20261022144145.png",
+          "src": "content/monthly/2026-12/be0a8b6cac96f6fd.webp"
         }
       ]
     },
@@ -83,8 +92,8 @@
       "label": "Cliffside Beach · 海崖叠层",
       "topic": "场景表面",
       "metadata": "Siarra Garza · 11 月 21 日作品首发，12 月 8 日作者拆解 · UE5／Substance",
-      "summary": "作者在 Painter 打包曲率、AO 和厚度，再用这些信息控制边缘、裂缝与裸岩的材质变化。苔藓有基于世界位置的控制，复制岩块时还会更换宏观法线，减少大轮廓相同带来的重复感。",
-      "value": "摆三块同模岩石，分别比较只用基础纹理、叠宏观法线、再加入局部苔藓三种状态。先在远景检查重复，再走近判断裂缝和边缘细节是否仍自然。",
+      "summary": "作者在 Painter 打包曲率、AO 和厚度，再用这些信息控制边缘、裂缝与裸岩的材质变化。苔藓有基于世界位置的控制，复制岩块时还会更换宏观法线，减少大轮廓相同带来的重复感。  ·  横向对照：Peter Strahle 于 11 月 25 日发布《Trollheim: Gnomes》的 UE5 Nanite 植被拆解。团队按植被、树和建筑建立共享 UDIM 图集与主材质，减少同类对象的 Shading Bins，同时保留外观变化。作者展示了前后调试视图，未提供可直接比较的帧时数据。",
+      "value": "摆三块同模岩石，分别比较只用基础纹理、叠宏观法线、再加入局部苔藓三种状态。先在远景检查重复，再走近判断裂缝和边缘细节是否仍自然。 在植被样区用同一机位对照独立材质和共享图集，分别记下 Shading Bins、GPU 帧时与贴图变化，验证是否值得合并。",
       "sources": [
         {
           "label": "作品原帖",
@@ -93,6 +102,10 @@
         {
           "label": "作者拆解",
           "url": "https://gamesartist.co.uk/cliffside-beach/"
+        },
+        {
+          "label": "Trollheim 制作拆解",
+          "url": "https://real-mrbeam.github.io/2026/11/25/Preemptive-UDIM-Atlases.html"
         }
       ],
       "images": [
@@ -105,6 +118,16 @@
           "caption": "原文提供的 RGB 遮罩混合前后对照。",
           "source": "https://gamesartist.co.uk/wp-content/uploads/2026/12/before-vs-after-RGB-mask-blends.png",
           "src": "content/monthly/2026-12/7df74c4226891639.webp"
+        },
+        {
+          "caption": "作者的 Nanite 调试视图，合并前部分植被由多个 Shading Bins 绘制。",
+          "source": "https://real-mrbeam.github.io/assets/Pasted%20image%2020261112080603.png",
+          "src": "content/monthly/2026-12/cc237b4ffced1b62.webp"
+        },
+        {
+          "caption": "作者展示合并后的森林调试图，同类树木与植被的分组更统一。",
+          "source": "https://real-mrbeam.github.io/assets/UnrealEditor_QkwwWbu198.png",
+          "src": "content/monthly/2026-12/c6ea30c24b2a0239.webp"
         }
       ]
     },
@@ -210,8 +233,8 @@
       "label": "红峡谷岩 · 程序化层理",
       "topic": "程序化表面与硬表面",
       "metadata": "Elie Paquiet · 12 月 2 日、12 月 9 日首发 · Substance Designer → Unreal Engine",
-      "summary": "作者用全程序化材质分别制作海岸岩与红峡谷岩。成品可对照海岸岩的暗色凹坑和较圆的侵蚀外观，以及红峡谷岩偏暖的色带和清楚的斜向层理。原帖确认制作工具，视觉拆分来自成品观察。",
-      "value": "先用灰材质只看凹坑和层理的尺度、方向与间距，再添加色带。最后转动同一盏面光，验证两种岩性在灰度下还能否区分。",
+      "summary": "作者用全程序化材质分别制作海岸岩与红峡谷岩。成品可对照海岸岩的暗色凹坑和较圆的侵蚀外观，以及红峡谷岩偏暖的色带和清楚的斜向层理。原帖确认制作工具，视觉拆分来自成品观察。  ·  横向对照：Nico Jay 于 12 月 14 日 22:08（北京时间）发布 Stone Floor Material Set，把较粗糙的小石块路面与较平整的大石板摆在一起，并在作者描述中注明公开了高度和颜色的拆解。ArtStation 的公开项目条目可核实首发和作者说明，未核实具体制作用软件。",
+      "value": "先用灰材质只看凹坑和层理的尺度、方向与间距，再添加色带。最后转动同一盏面光，验证两种岩性在灰度下还能否区分。 铺地可以用同样的灰材质练习。先只改块径和高度振幅，再恢复颜色；保留近景斜光和远景俯视两张对照，分别检查起伏和重复。",
       "sources": [
         {
           "label": "海岸岩原帖",
@@ -220,6 +243,10 @@
         {
           "label": "红峡谷岩原帖",
           "url": "https://www.artstation.com/artwork/JwDkkm"
+        },
+        {
+          "label": "Nico Jay 作品原帖",
+          "url": "https://www.artstation.com/artwork/8vrJmR"
         }
       ],
       "images": [
@@ -232,6 +259,11 @@
           "caption": "红峡谷岩材质球，斜层随轮廓和高光连续展开。",
           "source": "https://cdna.artstation.com/p/assets/covers/images/104/563/820/large/elie-paquiet-elie-paquiet-00-vignette.jpg?1796330904",
           "src": "content/monthly/2026-12/3634af8bf008427a.webp"
+        },
+        {
+          "caption": "Nico Jay 的公开项目封面，展示石砖铺装及其表面高低变化。",
+          "source": "https://cdnb.artstation.com/p/assets/covers/images/104/852/197/20261214081016/small_square/nico-jay-nico-jay-floor01.jpg?1797257416",
+          "src": "content/monthly/2026-12/b78ce39e6a49a520.webp"
         }
       ]
     },
@@ -370,6 +402,15 @@
     }
   ],
   "audit": [
+    {
+      "text": "完整周期补核。 复核工作室原文、作者博客、ArtStation 官方公开项目列表、X、YouTube、Pinterest 和 Real Time VFX。Nico Jay 的详情页返回 403，首发时间、作者描述和配图从 ArtStation 公开项目条目及原站 CDN 核实。部分既有 ArtStation 详情页本轮也返回 403，保留先前公开作者记录和已复核的图源。12 月 15 日北京时间发布的项目留待下一期。",
+      "sources": [
+        {
+          "label": "ArtStation 公开项目列表",
+          "url": "https://www.artstation.com/projects.json?page=1&sorting=trending&dimension=all&per_page=50"
+        }
+      ]
+    },
     {
       "text": "检索范围。 抽查了 ArtStation 公开 Trending 的 16 个分页，按北京日期筛选、按作品 ID 去重后有 770 个 12 月样本。另查了 X 公开创作者时间线与原帖、Pinterest 图钉出站链接、YouTube 近期视频、Real Time VFX 社区、作者博客和原创拆解。ArtStation 部分项目详情返回 403，可核对的项目使用公开作者描述和原帖配图。卡牌沿用此前核实的原帖记录，本期再次检查了配图。  ·  · 此前 ArtStation 月报",
       "sources": [
